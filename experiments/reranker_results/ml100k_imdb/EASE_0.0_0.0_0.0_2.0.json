@@ -1,0 +1,36 @@
+{
+  "model": "EASE",
+  "timestamp": "2026-06-08T11:51:45.116868Z",
+  "alpha": {
+    "consumer": 0.0,
+    "provider": 0.0,
+    "upstream": 0.0,
+    "system": 2.0
+  },
+  "seed": 42,
+  "k": 10,
+  "candidate_size": 500,
+  "keep_fraction": null,
+  "advantaged_group_id": 1,
+  "group_ndcg_preranking": {
+    "1": 0.14790603854787956,
+    "2": 0.1392688385868588
+  },
+  "metrics": {
+    "recall@10": 0.04255915053520756,
+    "precision@10": 0.03927813163481953,
+    "ndcg@10": 0.04889905878404768,
+    "genderndcg@10": 0.004184988492322593,
+    "genderrecall@10": 0.009350094239482,
+    "provideritemcoverage@10": 0.24345953122678204,
+    "providermeanexposure@10": 6.346484454713379,
+    "upstreamitemcoverage@10": 0.22649662963841263,
+    "upstreammeanexposure@10": 5.136944673061751,
+    "systemitemcoverage@10": 0.5143282279792587,
+    "systemmeanexposure@10": 40.92001087814265,
+    "systemginiindex@10": 0.4199889038598716,
+    "giniindex@10": 0.933746355777079,
+    "shannonentropy@10": 4.972265975954127,
+    "tailpercentage@10": 0.4358811040339703
+  }
+}

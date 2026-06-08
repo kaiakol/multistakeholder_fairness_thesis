@@ -1,0 +1,132 @@
+Fri 01 May 2026 10:55:31 INFO  ['c:/Users/kaiak/Master/dataset/experiments/run_recbole.py']
+Fri 01 May 2026 10:55:31 INFO  
+General Hyper Parameters:
+gpu_id = 0
+use_gpu = True
+seed = 2020
+state = INFO
+reproducibility = True
+data_path = ../dataset/output/recbole\book-crossing
+checkpoint_dir = saved
+show_progress = True
+save_dataset = False
+dataset_save_path = None
+save_dataloaders = False
+dataloaders_save_path = None
+log_wandb = False
+
+Training Hyper Parameters:
+epochs = 300
+train_batch_size = 2048
+learner = adam
+learning_rate = 0.001
+train_neg_sample_args = {'distribution': 'uniform', 'sample_num': 1, 'alpha': 1.0, 'dynamic': False, 'candidate_num': 0}
+eval_step = 1
+stopping_step = 10
+clip_grad_norm = None
+weight_decay = 0.0
+loss_decimal_place = 4
+
+Evaluation Hyper Parameters:
+eval_args = {'split': {'RS': [0.7, 0.1, 0.2]}, 'order': 'RO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}
+repeatable = False
+metrics = ['Recall', 'Precision', 'NDCG', 'GiniIndex', 'ShannonEntropy', 'TailPercentage', 'ItemCoverage']
+topk = [10]
+valid_metric = Recall@10
+valid_metric_bigger = True
+eval_batch_size = 4096
+metric_decimal_place = 4
+
+Dataset Hyper Parameters:
+field_separator = 	
+seq_separator =  
+USER_ID_FIELD = user_id
+ITEM_ID_FIELD = item_id
+RATING_FIELD = rating
+TIME_FIELD = timestamp
+seq_len = None
+LABEL_FIELD = label
+threshold = None
+NEG_PREFIX = neg_
+load_col = {'inter': ['user_id', 'item_id', 'rating'], 'item': ['item_id', 'title', 'author', 'year', 'publisher', 'category'], 'user': ['user_id', 'age', 'age_group', 'location']}
+unload_col = None
+unused_col = None
+additional_feat_suffix = None
+rm_dup_inter = None
+val_interval = None
+filter_inter_by_user_or_item = True
+user_inter_num_interval = [0,inf)
+item_inter_num_interval = [0,inf)
+alias_of_user_id = None
+alias_of_item_id = None
+alias_of_entity_id = None
+alias_of_relation_id = None
+preload_weight = None
+normalize_field = None
+normalize_all = None
+ITEM_LIST_LENGTH_FIELD = item_length
+LIST_SUFFIX = _list
+MAX_ITEM_LIST_LENGTH = 50
+POSITION_FIELD = position_id
+HEAD_ENTITY_ID_FIELD = head_id
+TAIL_ENTITY_ID_FIELD = tail_id
+RELATION_ID_FIELD = relation_id
+ENTITY_ID_FIELD = entity_id
+benchmark_filename = None
+
+Other Hyper Parameters: 
+worker = 0
+wandb_project = recbole
+shuffle = True
+require_pow = False
+enable_amp = False
+enable_scaler = False
+transform = None
+reg_weight = 250.0
+numerical_features = []
+discretization = None
+kg_reverse_r = False
+entity_kg_num_interval = [0,inf)
+relation_kg_num_interval = [0,inf)
+MODEL_TYPE = ModelType.TRADITIONAL
+tail_ratio = 0.8
+MODEL_INPUT_TYPE = InputType.POINTWISE
+eval_type = EvaluatorType.RANKING
+single_spec = True
+local_rank = 0
+device = cpu
+valid_neg_sample_args = {'distribution': 'uniform', 'sample_num': 'none'}
+test_neg_sample_args = {'distribution': 'uniform', 'sample_num': 'none'}
+
+
+Fri 01 May 2026 10:55:32 INFO  book-crossing
+The number of users: 4421
+Average actions of users: 16.137454710144926
+The number of items: 6103
+Average actions of items: 11.678629957391019
+The number of inters: 71263
+The sparsity of the dataset: 99.73588065213755%
+Remain Fields: ['user_id', 'item_id', 'rating', 'age', 'age_group', 'location', 'title', 'author', 'year', 'publisher', 'category']
+Fri 01 May 2026 10:55:32 INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'uniform', 'sample_num': 1, 'alpha': 1.0, 'dynamic': False, 'candidate_num': 0}]
+Fri 01 May 2026 10:55:32 INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'RS': [0.7, 0.1, 0.2]}, 'order': 'RO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+Fri 01 May 2026 10:55:39 INFO  EASE()
+Trainable parameters: 1
+Fri 01 May 2026 10:55:40 INFO  FLOPs: 0.0
+Fri 01 May 2026 10:55:43 INFO  epoch 0 training [time: 0.58s, train loss: 0.0000]
+Fri 01 May 2026 10:55:50 INFO  epoch 0 evaluating [time: 6.97s, valid_score: 0.085900]
+Fri 01 May 2026 10:55:50 INFO  valid result: 
+recall@10 : 0.0859    precision@10 : 0.0125    ndcg@10 : 0.0533    giniindex@10 : 0.8992    shannonentropy@10 : 6.3358    tailpercentage@10 : 0.1061    itemcoverage@10 : 0.5181
+Fri 01 May 2026 10:55:50 INFO  Saving current: saved\EASE-May-01-2026_10-55-40.pth
+Fri 01 May 2026 10:55:50 INFO  Loading model structure and parameters from saved\EASE-May-01-2026_10-55-40.pth
+Fri 01 May 2026 10:55:58 INFO  The running environment of this training is as follows:
++-------------+----------------+
+| Environment |     Usage      |
++=============+================+
+| CPU         |    11.10 %     |
++-------------+----------------+
+| GPU         |   0.0 / 0.0    |
++-------------+----------------+
+| Memory      | 0.59 G/15.37 G |
++-------------+----------------+
+Fri 01 May 2026 10:55:58 INFO  best valid : OrderedDict([('recall@10', 0.0859), ('precision@10', 0.0125), ('ndcg@10', 0.0533), ('giniindex@10', 0.8992), ('shannonentropy@10', 6.3358), ('tailpercentage@10', 0.1061), ('itemcoverage@10', 0.5181)])
+Fri 01 May 2026 10:55:58 INFO  test result: OrderedDict([('recall@10', 0.0858), ('precision@10', 0.0237), ('ndcg@10', 0.068), ('giniindex@10', 0.8977), ('shannonentropy@10', 6.3464), ('tailpercentage@10', 0.1074), ('itemcoverage@10', 0.5252)])

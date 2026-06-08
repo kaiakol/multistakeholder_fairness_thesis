@@ -1,0 +1,37 @@
+# RecBole dataset config for MovieLens 100k + IMDb metadata
+# Update data_path if you run from a different working directory.
+dataset: ml100k_imdb
+data_path: ../dataset/output/recbole
+
+field_separator: "\t"
+seq_separator: "|"
+USER_ID_FIELD: user_id
+ITEM_ID_FIELD: item_id
+RATING_FIELD: rating
+TIME_FIELD: timestamp
+val_interval:
+  rating: "[4,inf)"
+
+load_col:
+  inter: ["user_id", "item_id", "rating", "timestamp"]
+  item:
+    [
+      "item_id",
+      "title",
+      "year",
+      "genres",
+      "director_id_list",
+      "writer_id_list",
+      "tmdb_id",
+      "producer_id_list",
+      "system_id_list",
+      "production_id_list",
+      "actor_id_list",
+    ]
+  user: ["user_id", "age", "gender", "occupation", "zip"]
+
+eval_args:
+  split: { "RS": [0.7, 0.1, 0.2] }
+  order: TO #time order splitting
+  group_by: user #ensures users in test set are also in training set
+  mode: full

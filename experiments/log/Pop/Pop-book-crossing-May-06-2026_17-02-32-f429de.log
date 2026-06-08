@@ -1,0 +1,131 @@
+Wed 06 May 2026 17:02:32 INFO  ['c:/Users/kaiak/Master/dataset/experiments/run_recbole.py']
+Wed 06 May 2026 17:02:32 INFO  
+General Hyper Parameters:
+gpu_id = 0
+use_gpu = True
+seed = 2020
+state = INFO
+reproducibility = True
+data_path = ../dataset/output/recbole\book-crossing
+checkpoint_dir = saved
+show_progress = True
+save_dataset = False
+dataset_save_path = None
+save_dataloaders = False
+dataloaders_save_path = None
+log_wandb = False
+
+Training Hyper Parameters:
+epochs = 300
+train_batch_size = 2048
+learner = adam
+learning_rate = 0.001
+train_neg_sample_args = {'distribution': 'uniform', 'sample_num': 1, 'alpha': 1.0, 'dynamic': False, 'candidate_num': 0}
+eval_step = 1
+stopping_step = 10
+clip_grad_norm = None
+weight_decay = 0.0
+loss_decimal_place = 4
+
+Evaluation Hyper Parameters:
+eval_args = {'split': {'RS': [0.7, 0.1, 0.2]}, 'order': 'RO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}
+repeatable = False
+metrics = ['Recall', 'Precision', 'NDCG', 'AgeNDCG', 'AgeRecall', 'ProviderItemCoverage', 'ProviderMeanExposure', 'UpstreamItemCoverage', 'UpstreamMeanExposure', 'SystemItemCoverage', 'SystemMeanExposure', 'SystemGiniIndex', 'ItemCoverage', 'GiniIndex', 'ShannonEntropy', 'TailPercentage']
+topk = [10]
+valid_metric = Recall@10
+valid_metric_bigger = True
+eval_batch_size = 4096
+metric_decimal_place = 4
+
+Dataset Hyper Parameters:
+field_separator = 	
+seq_separator =  
+USER_ID_FIELD = user_id
+ITEM_ID_FIELD = item_id
+RATING_FIELD = rating
+TIME_FIELD = timestamp
+seq_len = None
+LABEL_FIELD = label
+threshold = None
+NEG_PREFIX = neg_
+load_col = {'inter': ['user_id', 'item_id', 'rating'], 'item': ['item_id', 'title', 'author', 'year', 'publisher', 'category'], 'user': ['user_id', 'age', 'age_group', 'location']}
+unload_col = None
+unused_col = None
+additional_feat_suffix = None
+rm_dup_inter = None
+val_interval = {'rating': '[7,inf)'}
+filter_inter_by_user_or_item = True
+user_inter_num_interval = [0,inf)
+item_inter_num_interval = [0,inf)
+alias_of_user_id = None
+alias_of_item_id = None
+alias_of_entity_id = None
+alias_of_relation_id = None
+preload_weight = None
+normalize_field = None
+normalize_all = None
+ITEM_LIST_LENGTH_FIELD = item_length
+LIST_SUFFIX = _list
+MAX_ITEM_LIST_LENGTH = 50
+POSITION_FIELD = position_id
+HEAD_ENTITY_ID_FIELD = head_id
+TAIL_ENTITY_ID_FIELD = tail_id
+RELATION_ID_FIELD = relation_id
+ENTITY_ID_FIELD = entity_id
+benchmark_filename = None
+
+Other Hyper Parameters: 
+worker = 0
+wandb_project = recbole
+shuffle = True
+require_pow = False
+enable_amp = False
+enable_scaler = False
+transform = None
+numerical_features = []
+discretization = None
+kg_reverse_r = False
+entity_kg_num_interval = [0,inf)
+relation_kg_num_interval = [0,inf)
+MODEL_TYPE = ModelType.TRADITIONAL
+tail_ratio = 0.8
+MODEL_INPUT_TYPE = InputType.POINTWISE
+eval_type = EvaluatorType.RANKING
+single_spec = True
+local_rank = 0
+device = cpu
+valid_neg_sample_args = {'distribution': 'uniform', 'sample_num': 'none'}
+test_neg_sample_args = {'distribution': 'uniform', 'sample_num': 'none'}
+
+
+Wed 06 May 2026 17:02:33 INFO  book-crossing
+The number of users: 4421
+Average actions of users: 13.298790230540972
+The number of items: 6103
+Average actions of items: 9.552713559599935
+The number of inters: 58262
+The sparsity of the dataset: 99.78406576420917%
+Remain Fields: ['user_id', 'item_id', 'rating', 'age', 'age_group', 'location', 'title', 'author', 'year', 'publisher', 'category']
+Wed 06 May 2026 17:02:33 INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'uniform', 'sample_num': 1, 'alpha': 1.0, 'dynamic': False, 'candidate_num': 0}]
+Wed 06 May 2026 17:02:33 INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'RS': [0.7, 0.1, 0.2]}, 'order': 'RO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+Wed 06 May 2026 17:02:33 INFO  Pop()
+Trainable parameters: 1
+Wed 06 May 2026 17:02:33 INFO  FLOPs: 1
+Wed 06 May 2026 17:02:36 INFO  epoch 0 training [time: 0.44s, train loss: 0.0000]
+Wed 06 May 2026 17:02:40 INFO  epoch 0 evaluating [time: 4.20s, valid_score: 0.028000]
+Wed 06 May 2026 17:02:40 INFO  valid result: 
+recall@10 : 0.028    precision@10 : 0.0037    ndcg@10 : 0.0173    agendcg@10 : 0.0079    agerecall@10 : 0.0097    provideritemcoverage@10 : 0.0015    providermeanexposure@10 : 4.0577    upstreamitemcoverage@10 : 0.0039    upstreammeanexposure@10 : 10.6514    systemitemcoverage@10 : 0.005    systemmeanexposure@10 : 10.3951    systemginiindex@10 : 0.9874    itemcoverage@10 : 0.0026    giniindex@10 : 0.9983    shannonentropy@10 : 2.3756    tailpercentage@10 : 0.0
+Wed 06 May 2026 17:02:40 INFO  Saving current: saved\Pop-May-06-2026_17-02-33.pth
+Wed 06 May 2026 17:02:40 INFO  Loading model structure and parameters from saved\Pop-May-06-2026_17-02-33.pth
+Wed 06 May 2026 17:02:46 INFO  The running environment of this training is as follows:
++-------------+----------------+
+| Environment |     Usage      |
++=============+================+
+| CPU         |     9.00 %     |
++-------------+----------------+
+| GPU         |   0.0 / 0.0    |
++-------------+----------------+
+| Memory      | 0.43 G/15.37 G |
++-------------+----------------+
+Wed 06 May 2026 17:02:46 INFO  best valid : OrderedDict([('recall@10', 0.028), ('precision@10', 0.0037), ('ndcg@10', 0.0173), ('agendcg@10', 0.0079), ('agerecall@10', 0.0097), ('provideritemcoverage@10', 0.0015), ('providermeanexposure@10', 4.0577), ('upstreamitemcoverage@10', 0.0039), ('upstreammeanexposure@10', 10.6514), ('systemitemcoverage@10', 0.005), ('systemmeanexposure@10', 10.3951), ('systemginiindex@10', 0.9874), ('itemcoverage@10', 0.0026), ('giniindex@10', 0.9983), ('shannonentropy@10', 2.3756), ('tailpercentage@10', 0.0)])
+Wed 06 May 2026 17:02:46 INFO  test result: OrderedDict([('recall@10', 0.0244), ('precision@10', 0.0054), ('ndcg@10', 0.016), ('agendcg@10', 0.0003), ('agerecall@10', 0.0023), ('provideritemcoverage@10', 0.0015), ('providermeanexposure@10', 4.2095), ('upstreamitemcoverage@10', 0.0039), ('upstreammeanexposure@10', 11.0317), ('systemitemcoverage@10', 0.005), ('systemmeanexposure@10', 10.7572), ('systemginiindex@10', 0.9874), ('itemcoverage@10', 0.0026), ('giniindex@10', 0.9983), ('shannonentropy@10', 2.3826), ('tailpercentage@10', 0.0)])

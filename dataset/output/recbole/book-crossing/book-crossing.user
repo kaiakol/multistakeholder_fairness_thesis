@@ -1,0 +1,4421 @@
+user_id:token	age:float	age_group:token	location:token
+254	24.0	young	minneapolis, minnesota, usa
+388	35.0	adult	nashville, tennessee, usa
+503	40.0	adult	el centro, california, usa
+505	51.0	adult	washington, dc, usa
+638	20.0	young	san diego, california, usa
+643	23.0	young	grenoble, rhone-alpes, france
+651	26.0	young	interlachen, florida, usa
+709	14.0	young	roanoke, virginia, usa
+735	29.0	young	cortland, new york, usa
+805	34.0	young	sonoma, california, usa
+834	17.0	young	rockville, maryland, usa
+882	23.0	young	berkeley, california, usa
+929	36.0	adult	king of prussia, ,
+1025	33.0	young	maidstone, england, united kingdom
+1075	49.0	adult	hurst, texas, usa
+1129	53.0	adult	bothell, washington, usa
+1131	22.0	young	berkeley, ,
+1155	22.0	young	smyrna, georgia, usa
+1167	25.0	young	milwaukee, wisconsin, usa
+1211	22.0	young	rennes, bretagne, france
+1412	47.0	adult	winston-salem, north carolina, usa
+1435	36.0	adult	st. louis, missouri, usa
+1548	28.0	young	brooklyn, new york, usa
+1585	29.0	young	albuquerque, new mexico, usa
+1674	26.0	young	minneapolis, minnesota, usa
+1733	30.0	young	independence, west virginia, usa
+1848	22.0	young	bellingham, washington, usa
+1903	36.0	adult	hualien, taiwan, taiwan
+2012	34.0	young	bray, wicklow,
+2030	31.0	young	seabeck, washington, usa
+2033	27.0	young	omaha, nebraska, usa
+2139	33.0	young	chesapeake, virginia, usa
+2179	30.0	young	sunderland, massachusetts, usa
+2276	46.0	adult	niskayuna, new york, usa
+2287	35.0	adult	north chili, new york, usa
+2288	30.0	young	spring hill, tennessee, usa
+2313	23.0	young	cincinnati, ohio, usa
+2337	34.0	young	grove city, ohio, usa
+2358	23.0	young	bryan, texas, usa
+2399	32.0	young	kent, ohio, usa
+2766	42.0	adult	frisco, texas, usa
+2977	25.0	young	richland, washington, usa
+3145	34.0	young	austin, texas, usa
+3167	42.0	adult	milwaukee, wisconsin, usa
+3331	60.0	adult	mckeesport, pennsylvania, usa
+3346	20.0	young	tehran, tehran, iran
+3363	29.0	young	knoxville, tennessee, usa
+3371	25.0	young	groveland, massachusetts, usa
+3373	30.0	young	elk grove, california, usa
+3556	68.0	adult	bismarck, north dakota, usa
+3578	25.0	young	halifax, nova scotia, canada
+3719	18.0	young	eielson afb, alaska, usa
+3817	29.0	young	columbia, south carolina, usa
+3827	23.0	young	orlando, florida, usa
+3840	46.0	adult	meriden, connecticut, usa
+3917	25.0	young	toronto, ontario, canada
+4017	48.0	adult	new orleans, louisiana, usa
+4098	30.0	young	mei foo, kowloon, hong kong
+4157	39.0	adult	birmingham, alabama, usa
+4197	61.0	adult	anchorage, alaska, usa
+4334	38.0	adult	rome, lazio, italy
+4385	33.0	young	albq, new mexico, usa
+4622	18.0	young	norfolk, virginia, usa
+4785	30.0	young	litchfield, connecticut, usa
+4795	18.0	young	rochester, new york, usa
+4938	30.0	young	charleston, south carolina, usa
+5037	26.0	young	dodge center, minnesota, usa
+5209	48.0	adult	medford, new jersey, usa
+5385	30.0	young	loomis, california, usa
+5439	66.0	adult	houston, texas, usa
+5499	60.0	adult	lakeland, tennessee,
+5539	32.0	young	austin, texas, usa
+5543	29.0	young	cumberland, maryland, usa
+5582	26.0	young	seattle, washington, usa
+5665	40.0	adult	orlando, florida, usa
+5728	22.0	young	cullowhee, north carolina, usa
+5741	20.0	young	redlands, california, usa
+5903	25.0	young	vienna, vienna, austria
+6073	28.0	young	houston, texas, usa
+6238	38.0	adult	silsden, keighley, west yorkshire, united kingdom
+6251	32.0	young	wahiawa, hawaii, usa
+6323	35.0	adult	wilmington, north carolina, usa
+6333	45.0	adult	san jose, california, usa
+6345	29.0	young	lake geneva, wisconsin, usa
+6431	30.0	young	wylie, texas, usa
+6537	28.0	young	norfolk, ,
+6543	34.0	young	strafford, missouri, usa
+6563	31.0	young	burien, washington, usa
+6564	37.0	adult	lisboa, estremadura, portugal
+6577	62.0	adult	coral springs, florida, usa
+6611	22.0	young	oradea, n/a, romania
+6662	31.0	young	toronto, ontario, canada
+6671	54.0	adult	altoona, wisconsin, usa
+6769	56.0	adult	olympia, washington, usa
+7125	28.0	young	apo, ae, usa
+7134	23.0	young	bothell, washington, usa
+7158	30.0	young	omaha, nebraska, usa
+7283	30.0	young	saint marys, georgia, usa
+7286	28.0	young	pasco, washington, usa
+7312	23.0	young	walnut ridge, arkansas, usa
+7346	49.0	adult	sunnyvale, california, usa
+7352	53.0	adult	houston, texas, usa
+7371	26.0	young	winnipeg, manitoba, canada
+7569	22.0	young	tulsa, , usa
+7620	21.0	young	knoxville, tennessee, usa
+7864	17.0	young	klang, selangor, malaysia
+7887	23.0	young	altoona, pennsylvania, usa
+7913	43.0	adult	mission hills, california, usa
+7958	27.0	young	oeiras, lisbon, portugal
+8067	26.0	young	owings mills, maryland, usa
+8234	44.0	adult	colorado springs, colorado, usa
+8245	31.0	young	torrance, california, usa
+8253	26.0	young	tulsa, oklahoma, usa
+8255	47.0	adult	savage, minnesota, usa
+8284	28.0	young	manchester, kentucky, usa
+8323	48.0	adult	roy, utah, usa
+8362	28.0	young	los angeles, california, usa
+8487	30.0	young	carrollton, texas, usa
+8570	23.0	young	rochester, new york, usa
+8681	34.0	young	orlando, florida, usa
+8801	24.0	young	san francisco, california, usa
+8864	26.0	young	st petersburg, florida, usa
+8870	45.0	adult	austin, texas, usa
+8872	65.0	adult	athens, georgia, usa
+8930	78.0	adult	st. louis, missouri, usa
+8935	35.0	adult	little elm, texas, usa
+8936	18.0	young	elizabeth city, north carolina, usa
+8937	37.0	adult	murphysboro, ,
+8971	27.0	young	berlin, berlin, germany
+9094	14.0	young	albuquerque, new mexico, usa
+9139	17.0	young	mt. pleasant, michigan, usa
+9177	26.0	young	leicester, leicestershire, united kingdom
+9226	27.0	young	kapolei, hawaii, usa
+9227	24.0	young	glendora, california, usa
+9354	30.0	young	albuquerque, new mexico, usa
+9417	26.0	young	whitby, ontario, canada
+9568	44.0	adult	wichita, kansas, usa
+9574	33.0	young	lansing, michigan, usa
+9613	34.0	young	collings lakes, new jersey, usa
+9856	22.0	young	glendale, colorado, usa
+9908	36.0	adult	woodstock, georgia, usa
+10030	66.0	adult	pittsburgh, pennsylvania, usa
+10118	44.0	adult	minneapolis, minnesota, usa
+10199	17.0	young	eltham, victoria, australia
+10241	27.0	young	avon, massachusetts, usa
+10315	18.0	young	calgary, alberta, canada
+10354	15.0	young	martinsburg, west virginia, usa
+10560	27.0	young	chicago, illinois, usa
+10819	27.0	young	richmond, kentucky, usa
+11120	58.0	adult	kerava, uusimaa, finland
+11224	51.0	adult	tumwater, washington, usa
+11400	49.0	adult	ottawa, ontario, canada
+11621	40.0	adult	gatineau, quebec, canada
+11629	21.0	young	houston, texas, usa
+11657	25.0	young	cincinnati, ohio, usa
+11687	47.0	adult	orillia, ontario, canada
+11724	42.0	adult	west lawn, pennsylvania, usa
+11788	30.0	young	jenks, oklahoma, usa
+11944	21.0	young	santo tirso, porto, portugal
+11993	37.0	adult	lakewood, colorado, usa
+12100	26.0	young	quezon city, national capital region, philippines
+12154	41.0	adult	pittsburgh, pennsylvania, usa
+12272	18.0	young	ploiesti, prahova, romania
+12348	23.0	young	brighton, massachusetts, usa
+12538	18.0	young	byron, minnesota, usa
+12569	22.0	young	selangor, subang jaya, malaysia
+12619	56.0	adult	parksville, british columbia, canada
+12698	32.0	young	portland, oregon, usa
+12702	31.0	young	valley stream, new york, usa
+12707	37.0	adult	edmonton, alberta, canada
+12784	57.0	adult	detroit, michigan, usa
+12824	18.0	young	long beach, california, usa
+12863	29.0	young	london, england, united kingdom
+12917	24.0	young	moore, oklahoma, usa
+12982	41.0	adult	getxo, vizcaya, spain
+12990	58.0	adult	denver, colorado, usa
+13080	22.0	young	edmonton, alberta, canada
+13093	29.0	young	zaragoza, aragon, spain
+13094	24.0	young	schenectady, new york, usa
+13126	21.0	young	mumbai, maharashtra, india
+13221	45.0	adult	iqaluit, nunavut, canada
+13331	58.0	adult	champaign, illinois, usa
+13518	27.0	young	fishers, indiana, usa
+13552	32.0	young	cordova, tennessee, usa
+13582	29.0	young	lisboa, lisboa, portugal
+13604	51.0	adult	charlotte, north carolina, usa
+13666	54.0	adult	tinley park, illinois, usa
+13850	28.0	young	online, n/a, usa
+13973	18.0	young	las vegas, nevada, usa
+14374	57.0	adult	porter, maine, usa
+14387	35.0	adult	coalville, leicestershire, england, united kingdom
+14456	27.0	young	edmonton, alberta, canada
+14461	31.0	young	aachen, nordrhein-westfalen, germany
+14638	33.0	young	roquemaure, languedoc roussillon, france
+14683	30.0	young	london, ontario, canada
+14744	27.0	young	corry, pennsylvania, usa
+14768	24.0	young	corvallis, oregon, usa
+15021	37.0	adult	lake mary, florida, usa
+15046	25.0	young	sydney, nova scotia, canada
+15049	28.0	young	benbrook, texas, usa
+15135	33.0	young	shreveport, louisiana, usa
+15185	20.0	young	santander, cantabria, spain
+15408	34.0	young	cary, north carolina, usa
+15418	23.0	young	vitoria, álava, spain
+15497	38.0	adult	fresno, california, usa
+15602	21.0	young	cherry hill, new jersey, usa
+15651	23.0	young	springfield, missouri, usa
+15945	36.0	adult	charlotte, north carolina, usa
+15957	27.0	young	sydney, new south wales, australia
+16009	25.0	young	stratford, new jersey, usa
+16106	44.0	adult	albany, california, usa
+16121	37.0	adult	tarrytown, new york, usa
+16155	47.0	adult	kuala lumpur, , malaysia
+16161	28.0	young	cobram, victoria, australia
+16231	32.0	young	kanata, ontario, canada
+16246	32.0	young	kitakyushu, fukuoka, japan
+16383	24.0	young	sheffield, england, united kingdom
+16488	36.0	adult	milwaukee, wisconsin, usa
+16504	28.0	young	kuching, sarawak, malaysia
+16510	28.0	young	louisville, kentucky, usa
+16599	33.0	young	roselle, illinois, usa
+16601	40.0	adult	brewster, new york, usa
+16634	42.0	adult	little rock, arkansas, usa
+16718	29.0	young	houston, texas, usa
+16755	58.0	adult	streetman, texas, usa
+16777	30.0	young	hummelstown, pennsylvania, usa
+16795	47.0	adult	mechanicsville, maryland, usa
+16871	26.0	young	leroy, new york, usa
+16908	55.0	adult	chicago, illinois, usa
+16916	53.0	adult	hackettstown, new jersey, usa
+16949	49.0	adult	cadillac, michigan, usa
+16966	41.0	adult	waterloo, ontario, canada
+16996	23.0	young	stratford, iowa, usa
+16999	48.0	adult	alexandria, virginia, usa
+17046	35.0	adult	lincon, nebraska, usa
+17159	44.0	adult	kewaskum, wisconsin, usa
+17177	67.0	adult	chapel hill, north carolina, usa
+17183	23.0	young	zaragoza, zaragoza, spain
+17190	31.0	young	woodstock, georgia, usa
+17233	54.0	adult	fuquay-varina, north carolina, usa
+17282	38.0	adult	irwin, pennsylvania, usa
+17507	37.0	adult	dublin, dublin, ireland
+17596	31.0	young	brighton & hove, england, united kingdom
+17667	33.0	young	iowa city, iowa, usa
+17763	14.0	young	springfield, missouri, usa
+17859	43.0	adult	roanoke, virginia, usa
+17894	47.0	adult	alabaster, alabama, usa
+17906	61.0	adult	suisun city, california, usa
+17950	32.0	young	puchong, selangor, malaysia
+17970	40.0	adult	chesterland, ohio, usa
+18067	33.0	young	kajang, selangor, malaysia
+18082	38.0	adult	southern, california, usa
+18095	30.0	young	birmingham, alabama, usa
+18155	26.0	young	sydney, new south wales, australia
+18172	36.0	adult	levittown, pennsylvania, usa
+18384	37.0	adult	palma de mallorca, baleares, spain
+18439	38.0	adult	folsom, california, usa
+18979	36.0	adult	huntington beach, california, usa
+19018	25.0	young	aurora, ,
+19085	60.0	adult	menomonie, wisconsin, usa
+19107	45.0	adult	thousand oaks, california, usa
+19362	34.0	young	sunrise, florida, usa
+19503	61.0	adult	lees summit, missouri, usa
+19570	63.0	adult	bolingbrook, illinois, usa
+19573	69.0	adult	stockton, california, usa
+19664	19.0	young	katonah, new york, usa
+19681	44.0	adult	del aire, california, usa
+19972	39.0	adult	mcdonough, georgia, usa
+20005	22.0	young	albuquerque, new mexico, usa
+20034	33.0	young	basel, basel-stadt, switzerland
+20060	48.0	adult	baltimore, maryland, usa
+20106	31.0	young	lancaster, pennsylvania, usa
+20119	51.0	adult	manchester, new hampshire,
+20149	53.0	adult	omaha, nebraska, usa
+20172	27.0	young	saratoga springs, utah, usa
+20180	36.0	adult	sacramento, california, usa
+20201	31.0	young	grove city, ohio, usa
+20250	36.0	adult	moreno valley, california, usa
+20265	29.0	young	tampa, florida, usa
+20336	32.0	young	ballston spa, new york, usa
+20347	45.0	adult	st. lô, normandy, france
+20388	40.0	adult	louisville, colorado, usa
+20561	40.0	adult	baltimore, maryland, usa
+20680	41.0	adult	los angeles, california, usa
+20794	31.0	young	great barrington, massachusetts, usa
+20961	47.0	adult	ottawa, ontario, canada
+20971	20.0	young	sacramento, california, usa
+21011	44.0	adult	san francisco, california, usa
+21031	36.0	adult	alexandria, virginia, usa
+21049	55.0	adult	port townsend, washington, usa
+21202	67.0	adult	chula vista, california, usa
+21207	42.0	adult	friendswood, texas, usa
+21252	28.0	young	duluth, minnesota, usa
+21356	56.0	adult	westwood, new jersey, usa
+21364	32.0	young	san diego, california, usa
+21484	21.0	young	madison, wisconsin, usa
+21576	31.0	young	memphis, tennessee, usa
+21618	24.0	young	atlanta, georgia, usa
+21659	31.0	young	san jose, california, usa
+21875	43.0	adult	tampa, florida, usa
+21930	28.0	young	elk grove, california, usa
+22062	52.0	adult	houston, texas, usa
+22089	25.0	young	brooklyn, new york, usa
+22107	45.0	adult	eagan, minnesota, usa
+22252	38.0	adult	elmhurst, new york, usa
+22338	33.0	young	florissant, missouri, usa
+22365	51.0	adult	castle rock, colorado, usa
+22495	29.0	young	drums, pennsylvania, usa
+22503	18.0	young	short hills, new jersey, usa
+22521	18.0	young	montgomery, alabama, usa
+22625	54.0	adult	lynbrook, new york, usa
+22695	23.0	young	naperville, illinois, usa
+22818	28.0	young	franklin, pennsylvania, usa
+22912	37.0	adult	lake ridge, virginia, usa
+22936	23.0	young	raleigh, north carolina, usa
+22975	30.0	young	belton, texas, usa
+23020	28.0	young	brooklyn, new york, usa
+23070	24.0	young	grand rapids, michigan, usa
+23128	40.0	adult	philadelphia, pennsylvania, usa
+23511	56.0	adult	chapel hill, north carolina, usa
+23547	26.0	young	mcallen, texas, usa
+23571	41.0	adult	burbank, california, usa
+23582	37.0	adult	lake st. louis, missouri, usa
+23619	34.0	young	burlington, vermont, usa
+23659	41.0	adult	hopkinsville, kentucky, usa
+23699	25.0	young	minneapolis, minnesota, usa
+23768	45.0	adult	st. louis, missouri, usa
+23847	36.0	adult	chicago, illinois, usa
+23872	22.0	young	tulsa, oklahoma, usa
+23933	43.0	adult	burleson, texas, usa
+24090	59.0	adult	prospect, connecticut, usa
+24186	36.0	adult	vineland, new jersey, usa
+24194	20.0	young	palos hills, illinois, usa
+24379	25.0	young	brighton, massachusetts, usa
+24391	55.0	adult	lakewood, washington, usa
+24433	37.0	adult	deventer, overijssel, netherlands
+24525	28.0	young	denver, colorado, usa
+24627	36.0	adult	janesville, wisconsin, usa
+24733	32.0	young	oswego, new york, usa
+24846	56.0	adult	kingsburg, california, usa
+24921	29.0	young	higley, arizona, usa
+24933	44.0	adult	long island, new york, usa
+24960	44.0	adult	florence, kentucky, usa
+24995	56.0	adult	ballwin, missouri, usa
+25009	39.0	adult	houston, texas, usa
+25103	29.0	young	somerville, massachusetts, usa
+25216	33.0	young	san diego, california, usa
+25225	55.0	adult	houston, texas, usa
+25253	47.0	adult	manchester, connecticut, usa
+25395	65.0	adult	moyock, north carolina, usa
+25409	31.0	young	la mesa, california, usa
+25533	38.0	adult	derby, derbyshire, united kingdom
+25545	33.0	young	hollsopple, pennsylvania, usa
+25601	41.0	adult	gilbert, arizona, usa
+25827	33.0	young	austin, texas, usa
+25850	50.0	adult	mastic beach, new york, usa
+25996	36.0	adult	cave creek, arizona, usa
+26057	18.0	young	halifax, nova scotia, canada
+26084	21.0	young	tuscaloosa, alabama, usa
+26134	39.0	adult	yorktown heights, new york, usa
+26145	24.0	young	knoxville, tennessee, usa
+26371	65.0	adult	vancouver, british columbia, canada
+26374	40.0	adult	ashland, kentucky, usa
+26487	44.0	adult	winder, georgia, usa
+26516	67.0	adult	victor, montana, usa
+26535	41.0	adult	hickory, mississippi, usa
+26544	37.0	adult	woodbridge, virginia, usa
+26615	31.0	young	new fairfield, connecticut, usa
+26664	15.0	young	adelaide, south australia, australia
+26713	39.0	adult	santa cruz, california, usa
+26756	35.0	adult	willowick, ohio, usa
+26782	54.0	adult	douglas, ,
+26813	28.0	young	città di castello, umbria, italy
+27091	21.0	young	marquette, michigan, usa
+27140	49.0	adult	baltimore, maryland, usa
+27193	29.0	young	watertown, massachusetts, usa
+27204	18.0	young	auburndale, florida, usa
+27265	32.0	young	braga, braga, portugal
+27313	14.0	young	miami, florida, usa
+27317	25.0	young	maplewood, minnesota, usa
+27329	21.0	young	south plainfield, new jersey, usa
+27383	59.0	adult	vancouver, washington, usa
+27472	41.0	adult	bountiful, utah, usa
+27573	44.0	adult	hull, england, united kingdom
+27617	32.0	young	beaverton, ontario, canada
+27740	57.0	adult	san diego, , usa
+27812	33.0	young	long beach, california, usa
+27813	34.0	young	boerne, texas, usa
+27821	25.0	young	milton, new york, usa
+27891	27.0	young	fort smith, arkansas, usa
+27947	28.0	young	lima, ohio, usa
+27956	36.0	adult	galena, ohio, usa
+28016	31.0	young	port clinton, ohio, usa
+28076	25.0	young	kansas city, missouri, usa
+28096	44.0	adult	prescott, arizona, usa
+28150	25.0	young	portland, oregon, usa
+28177	26.0	young	grand rapids, michigan, usa
+28204	61.0	adult	south ohio, nova scotia, canada
+28222	23.0	young	san diego, california, usa
+28255	23.0	young	richmond hill, ,
+28360	15.0	young	oakwood, georgia, usa
+28451	31.0	young	altamonte springs, florida, usa
+28454	50.0	adult	portland, maine, usa
+28492	31.0	young	slough, england, united kingdom
+28523	24.0	young	springfield, missouri, usa
+28543	28.0	young	ipoh, ,
+28591	33.0	young	michie, tennessee, usa
+28592	66.0	adult	ellenton, florida, usa
+28594	18.0	young	thunder bay, ontario, canada
+28634	28.0	young	bad axe, michigan, usa
+28666	31.0	young	irving, texas, usa
+28667	26.0	young	norwood, massachusetts, usa
+28700	61.0	adult	beaverton,, ,
+28731	29.0	young	louisville, kentucky, usa
+28735	58.0	adult	hannover, niedersachsen, germany
+28865	39.0	adult	paoli, pennsylvania, usa
+28938	38.0	adult	asheville, north carolina, usa
+28945	62.0	adult	san francisco, california, usa
+29028	28.0	young	scarsdale, new york, usa
+29259	39.0	adult	mt. airy, , usa
+29306	48.0	adult	haward, california, usa
+29526	26.0	young	knoxville, tennessee, usa
+29570	24.0	young	ljubljana, n/a, slovenia
+29855	53.0	adult	morris, connecticut, usa
+29867	62.0	adult	lynchburg, virginia, usa
+29915	38.0	adult	fullerton, california, usa
+30022	37.0	adult	queens village, new york, usa
+30029	37.0	adult	simi valley, california, usa
+30035	37.0	adult	vancouver, british columbia, canada
+30081	25.0	young	east providence, rhode island, usa
+30210	27.0	young	apple creek, ohio, usa
+30245	41.0	adult	houston, texas, usa
+30261	27.0	young	manchester, missouri, usa
+30273	25.0	young	naples, florida, usa
+30276	49.0	adult	wildwood, new jersey, usa
+30290	29.0	young	portland, oregon, usa
+30319	41.0	adult	artesia, california, usa
+30445	23.0	young	kuala lumpur, ,
+30487	40.0	adult	newbury park, california, usa
+30495	19.0	young	charleston, south carolina, usa
+30531	23.0	young	st. petersburg, florida, usa
+30555	22.0	young	corvallis, oregon, usa
+30594	25.0	young	redding, , usa
+30645	64.0	adult	barstow, illinois, usa
+30711	32.0	young	sydney, new south wales, australia
+30716	23.0	young	new york, new york, usa
+30770	39.0	adult	woodbridge, england, united kingdom
+30806	24.0	young	halifax, nova scotia, canada
+30824	45.0	adult	saint paul, minnesota, usa
+30838	56.0	adult	largo, florida, usa
+30887	38.0	adult	new milford, connecticut, usa
+30898	43.0	adult	richmond, virginia, usa
+30906	31.0	young	minneapolis, minnesota, usa
+30968	65.0	adult	poway, california, usa
+30972	47.0	adult	columbiana, alabama, usa
+30989	55.0	adult	hull, georgia, usa
+31008	29.0	young	london, england, united kingdom
+31158	33.0	young	clyde, ohio, usa
+31226	33.0	young	sofia, n/a, bulgaria
+31250	34.0	young	tulsa, oklahoma, usa
+31315	34.0	young	henryville, indiana, usa
+31343	75.0	adult	mesa, arizona, usa
+31391	38.0	adult	wilmington, massachusetts, usa
+31412	36.0	adult	pottstown, pennsylvania, usa
+31468	33.0	young	yorktown, virginia, usa
+31556	51.0	adult	chula vista, california, usa
+31609	44.0	adult	pinehurst, north carolina, usa
+31714	64.0	adult	georgetown, ontario, canada
+31826	54.0	adult	jasper, missouri, usa
+31900	12.0	young	levittown, new york, usa
+31919	52.0	adult	skokie, illinois, usa
+31948	49.0	adult	sullivan, missouri, usa
+32034	50.0	adult	bush, louisiana, usa
+32087	60.0	adult	elmer, new jersey, usa
+32122	24.0	young	south daytona, florida, usa
+32188	51.0	adult	st. louis, missouri, usa
+32244	30.0	young	new orleans, louisiana, usa
+32250	29.0	young	gta, ontario, canada
+32275	73.0	adult	new bern, , usa
+32329	30.0	young	pipe creek, texas, usa
+32516	44.0	adult	st. rose, louisiana, usa
+32569	19.0	young	richmond hill, ontario, canada
+32599	17.0	young	york, south carolina, usa
+32627	49.0	adult	casper, wyoming, usa
+32641	23.0	young	jamaica plain, massachusetts, usa
+32721	36.0	adult	toulouse, haute-garonne, france
+32773	28.0	young	olathe, kansas, usa
+33036	31.0	young	whitefish bay, wisconsin, usa
+33200	44.0	adult	essex, maryland, usa
+33264	33.0	young	oklahoma city, oklahoma, usa
+33283	26.0	young	winnipeg, manitoba, canada
+33307	29.0	young	zaragoza, zaragoza, spain
+33319	24.0	young	calgary, alberta, canada
+33461	21.0	young	ypsilanti, michigan, usa
+33580	27.0	young	rockwell, north carolina, usa
+33614	36.0	adult	southaven, mississippi, usa
+33656	53.0	adult	prescott valley, arizona, usa
+33681	47.0	adult	san diego, california, usa
+33816	33.0	young	richmond hill, ontario, canada
+33818	29.0	young	winnipeg, manitoba, canada
+33933	35.0	adult	hull, massachusetts, usa
+33974	24.0	young	barnhart, missouri, usa
+33980	18.0	young	oakland, california, usa
+33999	51.0	adult	pittsburgh, pennsylvania, usa
+34075	25.0	young	plano, texas, usa
+34115	37.0	adult	whiting, indiana, usa
+34215	28.0	young	brisbane, queensland, australia
+34300	35.0	adult	burlington, ontario, canada
+34377	54.0	adult	kelowna, british columbia, canada
+34501	46.0	adult	bryant, arkansas, usa
+34600	37.0	adult	brooklin, ontario, canada
+34752	26.0	young	bristow, virginia, usa
+34801	47.0	adult	henderson, nevada, usa
+34987	37.0	adult	omaha, nebraska, usa
+35030	26.0	young	somerville, massachusetts, usa
+35050	33.0	young	west columbia, south carolina, usa
+35081	16.0	young	great falls, virginia, usa
+35148	24.0	young	orlando, florida, usa
+35270	36.0	adult	burlington, connecticut, usa
+35320	24.0	young	melbourne, victoria, australia
+35424	22.0	young	cary, north carolina, usa
+35445	31.0	young	terre haute, indiana, usa
+35704	53.0	adult	kansas city, missouri, usa
+35793	76.0	adult	phoenix, arizona, usa
+35836	34.0	young	rochester, new york, usa
+35841	27.0	young	st. thomas, ontario, canada
+35857	36.0	adult	mentor, ohio, usa
+35865	57.0	adult	calgary, alberta, canada
+35925	22.0	young	portland, oregon, usa
+35998	25.0	young	san francisco, california, usa
+36003	26.0	young	shah alam, selangor, malaysia
+36256	39.0	adult	amarillo, texas, usa
+36299	50.0	adult	austin, texas, usa
+36326	33.0	young	calgary, alberta, canada
+36554	48.0	adult	carrboro, north carolina, usa
+36562	23.0	young	las cruces, new mexico, usa
+36606	39.0	adult	san marcos, california, usa
+36609	32.0	young	zachary, louisiana, usa
+36638	46.0	adult	kfar avram, petach tikvah, israel
+36673	48.0	adult	hudson, new hampshire, usa
+36693	50.0	adult	seattle, washington, usa
+36741	24.0	young	hr. grace, newfoundland, canada
+36801	24.0	young	seattle, washington, usa
+36807	27.0	young	wisconsin rapids, wisconsin, usa
+36811	51.0	adult	rockwell, north carolina, usa
+36817	29.0	young	south hadley, massachusetts, usa
+36836	56.0	adult	raleigh, north carolina, usa
+36839	33.0	young	deland, florida, usa
+36907	39.0	adult	dunnville, ontario, canada
+36938	43.0	adult	saint paul, minnesota, usa
+37168	46.0	adult	bakersfield, california, usa
+37208	30.0	young	mesa, arizona, usa
+37227	27.0	young	hamilton, ohio, usa
+37235	22.0	young	lisboa, n/a, portugal
+37293	41.0	adult	whitehorse, yukon territory, canada
+37310	33.0	young	americus, georgia, usa
+37400	27.0	young	portland, oregon, usa
+37426	55.0	adult	carson city, nevada, usa
+37512	27.0	young	tulsa, oklahoma, usa
+37567	36.0	adult	medway, kent, united kingdom
+37571	28.0	young	itasca, illinois, usa
+37573	33.0	young	los angeles, california, usa
+37623	32.0	young	spring, texas, usa
+37644	18.0	young	sudbury, massachusetts, usa
+37712	23.0	young	cincinnati, ohio, usa
+37817	59.0	adult	bethlehem, pennsylvania, usa
+37874	43.0	adult	williamsburg, virginia, usa
+37968	50.0	adult	roanoke, virginia, usa
+37989	57.0	adult	union city, california, usa
+38023	30.0	young	hayward, california, usa
+38034	26.0	young	ocala, florida, usa
+38091	28.0	young	trenton, michigan, usa
+38281	33.0	young	barcelona, catalunya, spain
+38464	33.0	young	tharston, norwich, england, united kingdom
+38544	34.0	young	newark, delaware, usa
+38590	31.0	young	memphis, tennessee, usa
+38654	17.0	young	kitchener, ontario, canada
+38660	40.0	adult	ottawa, ontario, canada
+38679	52.0	adult	lenexa, kansas, usa
+38703	49.0	adult	greer, south carolina, usa
+38781	31.0	young	kingsville, texas, usa
+38802	23.0	young	helsinki, uusimaa, finland
+38818	28.0	young	leeds, west yorkshire, united kingdom
+38933	37.0	adult	san diego, california, usa
+38950	26.0	young	berlin, berlin, germany
+38991	68.0	adult	cumby, texas, usa
+38995	44.0	adult	woodbine, maryland, usa
+39087	57.0	adult	ann arbor, michigan, usa
+39227	37.0	adult	san diego, california, usa
+39281	45.0	adult	morris plains, new jersey, usa
+39345	47.0	adult	jacksonville, florida, usa
+39353	11.0	young	saint john, new brunswick, canada
+39372	68.0	adult	san marcos, texas, usa
+39396	20.0	young	bonn, nordrhein-westfalen, germany
+39441	26.0	young	boulder, colorado, usa
+39467	35.0	adult	barcelona, catalunya, spain
+39502	56.0	adult	kirkwood, missouri, usa
+39616	38.0	adult	las vegas, nevada, usa
+39646	35.0	adult	fairless hills, pennsylvania, usa
+39662	46.0	adult	little falls, new york, usa
+39705	25.0	young	bel air, maryland, usa
+39773	49.0	adult	miami, florida, usa
+40222	33.0	young	san diego, california, usa
+40415	34.0	young	san francisco, california, usa
+40466	34.0	young	west roxbury, massachusetts, usa
+40511	40.0	adult	wauwatosa, wisconsin, usa
+40612	25.0	young	sterling heights, michigan, usa
+40640	39.0	adult	bowen island, british columbia, canada
+40772	49.0	adult	nashville, tennessee, usa
+40838	54.0	adult	wimberley, texas, usa
+40888	49.0	adult	lethbridge, alberta, canada
+40889	37.0	adult	brainerd, minnesota, usa
+40914	28.0	young	phoenix, arizona, usa
+40922	53.0	adult	pittsboro, north carolina, usa
+40943	40.0	adult	oklahoma city, oklahoma, usa
+41058	25.0	young	alta loma, california, usa
+41084	36.0	adult	orlando, florida, usa
+41086	42.0	adult	san jose, california, usa
+41088	39.0	adult	newton, kansas, usa
+41111	25.0	young	new york, new york, usa
+41123	40.0	adult	houston, texas, usa
+41177	38.0	adult	austin, texas, usa
+41364	34.0	young	north little rock, arkansas, usa
+41425	31.0	young	christchurch, canterbury, new zealand
+41589	51.0	adult	bellingham, washington, usa
+41634	63.0	adult	buffalo, minnesota, usa
+41757	58.0	adult	calgary, alberta, canada
+41760	50.0	adult	simsbury, connecticut, usa
+41781	54.0	adult	clinton twp., michigan, usa
+41911	19.0	young	iasi, n/a, romania
+41985	25.0	young	boston, massachusetts, usa
+42024	25.0	young	san francisco, california, usa
+42093	50.0	adult	fair haven, new jersey, usa
+42099	47.0	adult	st. louis, missouri, usa
+42372	21.0	young	warner robins, georgia, usa
+42408	20.0	young	caldwell, idaho, usa
+42419	33.0	young	west seneca, new york, usa
+42458	47.0	adult	north york, ontario, canada
+42466	38.0	adult	toronto, ontario, canada
+42573	78.0	adult	dallas, ,
+42597	52.0	adult	san pedro, california, usa
+42611	26.0	young	los angeles, california, usa
+42730	25.0	young	spokane, washington, usa
+42780	21.0	young	havre de grace, maryland, usa
+42798	15.0	young	bellevue, nebraska, usa
+42847	71.0	adult	las vegas, nevada, usa
+42914	26.0	young	clarksville, indiana, usa
+42948	42.0	adult	fredericton, ,
+43004	45.0	adult	fresno, california, usa
+43006	29.0	young	portland, maine, usa
+43093	22.0	young	chambersburg, pennsylvania, usa
+43157	22.0	young	windsor, ontario, canada
+43163	21.0	young	kalamazoo, michigan, usa
+43246	36.0	adult	toronto, ontario, canada
+43359	33.0	young	sterling, virginia, usa
+43436	29.0	young	san diego, california, usa
+43481	57.0	adult	bridgewater, connecticut, usa
+43595	23.0	young	warrenton, virginia, usa
+43619	26.0	young	shrewsbury, massachusetts, usa
+43626	41.0	adult	matamoras, pennsylvania, usa
+43687	27.0	young	sacramento, california, usa
+43806	31.0	young	delano, minnesota, usa
+43807	32.0	young	sambro, nova scotia, canada
+43852	27.0	young	gainesville, florida, usa
+43910	43.0	adult	granada hills, california, usa
+44252	28.0	young	fairview, new jersey, usa
+44295	33.0	young	salt lake city, utah, usa
+44296	26.0	young	sydney, new south wales, australia
+44297	22.0	young	christchurch, canterbury, new zealand
+44467	29.0	young	san antonio, texas, usa
+44472	14.0	young	st-sauveur, quebec, canada
+44535	20.0	young	warrensburg, missouri, usa
+44595	39.0	adult	toronto, ontario, canada
+44611	20.0	young	cary, north carolina, usa
+44728	31.0	young	florence, alabama, usa
+44743	29.0	young	new york, new york, usa
+44756	62.0	adult	san diego, california, usa
+44845	29.0	young	dallas, texas, usa
+44852	39.0	adult	spring, texas, usa
+44925	33.0	young	farnborough, england, united kingdom
+44932	42.0	adult	palos verdes peninsula, california, usa
+44985	36.0	adult	coupeville, washington, usa
+45014	25.0	young	tel-aviv, n/a, israel
+45068	36.0	adult	albuquerque, new mexico, usa
+45078	52.0	adult	lawrence, new york, usa
+45113	34.0	young	alderson, west virginia, usa
+45184	35.0	adult	bay point, california, usa
+45230	36.0	adult	cumming, georgia, usa
+45255	35.0	adult	peachtree city, georgia, usa
+45305	33.0	young	monmouth junction, new jersey, usa
+45383	51.0	adult	elizabethtown, pennsylvania, usa
+45391	23.0	young	littleton, colorado, usa
+45416	48.0	adult	lansing, michigan, usa
+45418	51.0	adult	dingmans ferry, pennsylvania, usa
+45557	33.0	young	flossmoor, illinois, usa
+46099	19.0	young	toronto, ontario, canada
+46145	43.0	adult	chardon, ohio, usa
+46154	34.0	young	ann arbor, michigan, usa
+46197	26.0	young	tampere, pirkanmaa, finland
+46258	29.0	young	albany, california, usa
+46269	26.0	young	recife, pernambuco, brazil
+46293	38.0	adult	almonte, ontario, canada
+46389	55.0	adult	pine knoll shores, north carolina, usa
+46398	37.0	adult	san antonio, texas, usa
+46443	14.0	young	asheville, north carolina, usa
+46671	49.0	adult	chery hill, new jersey, usa
+46690	27.0	young	zürich, kanton zürich, switzerland
+46892	35.0	adult	northridge, california, usa
+46909	31.0	young	howell, new jersey, usa
+47117	34.0	young	houston, texas, usa
+47118	42.0	adult	ellensburg, washington, usa
+47127	35.0	adult	wichita, kansas, usa
+47128	33.0	young	elmhurst, illinois, usa
+47152	33.0	young	blair, nebraska, usa
+47276	34.0	young	eugene, oregon, usa
+47279	29.0	young	stillwater, oklahoma, usa
+47512	28.0	young	melzo, lombardia, italy
+47594	52.0	adult	scottsdale, arizona, usa
+47609	34.0	young	lubbock, texas, usa
+47807	31.0	young	cincinnati, ohio, usa
+47856	32.0	young	ottawa, ontario, canada
+47971	40.0	adult	toronto, ontario, canada
+48025	43.0	adult	concordia, missouri, usa
+48037	16.0	young	delaware water gap, pennsylvania, usa
+48217	40.0	adult	portland, oregon, usa
+48268	18.0	young	vienna, vienna, austria
+48355	35.0	adult	florence, arizona, usa
+48494	51.0	adult	lemon grove, california, usa
+48579	24.0	young	cleveland, oklahoma, usa
+48630	34.0	young	n/a, new jersey, usa
+48911	57.0	adult	new orleans, louisiana, usa
+48995	44.0	adult	peoria, arizona, usa
+49109	38.0	adult	west jordan, utah, usa
+49154	41.0	adult	thibodaux, louisiana, usa
+49155	26.0	young	barcelona, ,
+49212	38.0	adult	san francisco, california, usa
+49262	26.0	young	san diego, california, usa
+49392	28.0	young	boston, massachusetts, usa
+49423	26.0	young	deer mountain, utah, usa
+49460	37.0	adult	., kansas, usa
+49526	47.0	adult	mainaschaff, bayern, germany
+49683	23.0	young	houston, texas, usa
+49753	14.0	young	burlington, wisconsin, usa
+49771	35.0	adult	san antonio, texas,
+49842	40.0	adult	staten island, new york, usa
+49900	48.0	adult	catonsville, maryland, usa
+49980	27.0	young	new hartford, new york, usa
+50130	53.0	adult	north charleston, south carolina, usa
+50141	58.0	adult	minneapolis, minnesota, usa
+50193	27.0	young	vancouver, british columbia, canada
+50204	36.0	adult	lebanon, pennsylvania, usa
+50205	62.0	adult	oceanside, california, usa
+50539	42.0	adult	endicott, new york, usa
+50615	29.0	young	point richmond, california, usa
+50650	35.0	adult	woodridge, illinois, usa
+50681	50.0	adult	asheville, north carolina, usa
+50849	52.0	adult	prince albert, saskatchewan, canada
+50859	26.0	young	erin, tennessee, usa
+51082	30.0	young	columbus, ohio, usa
+51100	25.0	young	new braunfels, texas, usa
+51207	35.0	adult	mountain city, tennessee, usa
+51364	40.0	adult	toronto, ontario, canada
+51365	48.0	adult	shelbyville, kentucky, usa
+51386	41.0	adult	adrian, michigan, usa
+51403	32.0	young	frankfurt, , germany
+51450	54.0	adult	lawrenceville, georgia, usa
+51511	25.0	young	amity, oregon, usa
+51526	34.0	young	long beach, california, usa
+51627	24.0	young	orange county, california, usa
+51663	43.0	adult	lakeville, minnesota, usa
+51665	33.0	young	lebanon, pennsylvania, usa
+51803	34.0	young	brantford, ontario, canada
+51805	36.0	adult	mequon, wisconsin, usa
+51856	59.0	adult	wichita,, kansas, usa
+51883	31.0	young	jasper, missouri, usa
+51992	43.0	adult	west fairlee, vermont, usa
+52011	37.0	adult	burlington, ontario, canada
+52141	32.0	young	salt lake city, utah, usa
+52159	49.0	adult	richmond, california, usa
+52199	47.0	adult	houston, texas, usa
+52293	61.0	adult	lombard, illinois, usa
+52350	31.0	young	lisboa, n/a, portugal
+52521	38.0	adult	safety harbor, florida, usa
+52532	36.0	adult	fishers, indiana, usa
+52584	45.0	adult	livermore, california, usa
+52614	33.0	young	toccoa, ga., usa
+52807	38.0	adult	three hills, alberta, canada
+52853	61.0	adult	yuba city, california, usa
+52917	42.0	adult	bellevue, washington, usa
+53042	59.0	adult	wethersfield, connecticut, usa
+53174	29.0	young	orlando, florida, usa
+53220	36.0	adult	fullerton, california, usa
+53256	21.0	young	sterlington, louisiana, usa
+53265	46.0	adult	woodstock, georgia, usa
+53278	34.0	young	toronto, ontario, canada
+53304	52.0	adult	south burlington, vermont, usa
+53365	29.0	young	canal winchester, ohio, usa
+53392	34.0	young	minneapolis, minnesota, usa
+53408	22.0	young	college station, texas, usa
+53414	49.0	adult	minoa, new york, usa
+53418	28.0	young	puyallup, washington, usa
+53520	59.0	adult	ottawa, ontario, canada
+53575	30.0	young	watkins glen, new york, usa
+53590	40.0	adult	thalwil, zurich, switzerland
+53605	17.0	young	davao, davao del sur, philippines
+53614	30.0	young	barreiro, barreiro, portugal
+53628	22.0	young	brest, bretagne, france
+53663	51.0	adult	baltimore, maryland, usa
+53846	55.0	adult	bloomington, indiana, usa
+54005	59.0	adult	lacey, washington, usa
+54193	27.0	young	bartlesville, oklahoma, usa
+54206	24.0	young	philadelphia, pennsylvania, usa
+54283	33.0	young	las vegas, nevada, usa
+54290	35.0	adult	englewood, colorado, usa
+54335	43.0	adult	north haven, connecticut, usa
+54492	34.0	young	san diego, california, usa
+54511	50.0	adult	austin, texas, usa
+54512	47.0	adult	lakewood, colorado, usa
+54547	36.0	adult	bismarck, missouri, usa
+54652	30.0	young	lake charles, louisiana, usa
+54884	33.0	young	nashua, new hampshire, usa
+54898	35.0	adult	pine beach, new jersey, usa
+54911	17.0	young	gridley, california, usa
+55006	34.0	young	calgary, alberta, canada
+55027	44.0	adult	burlington, north carolina, usa
+55065	31.0	young	columbus, mississippi, usa
+55075	33.0	young	seattle, washington, usa
+55142	47.0	adult	austin, texas, usa
+55178	25.0	young	moore, oklahoma, usa
+55187	48.0	adult	torrance, california, usa
+55438	42.0	adult	lexington, kentucky, usa
+55441	32.0	young	wynantskill, new york, usa
+55487	37.0	adult	clearwater, florida, usa
+55490	25.0	young	rapid city, south dakota, usa
+55492	43.0	adult	antioch, illinois, usa
+55493	35.0	adult	chatham, ontario, canada
+55655	70.0	adult	wausau, wisconsin, usa
+55734	37.0	adult	calgary, alberta, canada
+55779	43.0	adult	aubrey, texas, usa
+55789	35.0	adult	pittsburgh, pennsylvania, usa
+55826	24.0	young	singapore, singapore,
+55858	28.0	young	dartmouth, nova scotia, canada
+55892	45.0	adult	plantersville, texas, usa
+55927	17.0	young	roscoe, minnesota, usa
+56157	36.0	adult	florissant, missouri, usa
+56246	37.0	adult	toronto, ontario, canada
+56271	22.0	young	leeds, england, united kingdom
+56272	19.0	young	pickering, ontario, canada
+56315	36.0	adult	slidell, louisiana, usa
+56369	54.0	adult	oakville, ontario, canada
+56391	40.0	adult	tijeras, nm, usa
+56399	63.0	adult	n/a, surrey, united kingdom
+56447	22.0	young	sturgis, michigan, usa
+56554	39.0	adult	rural hall, north carolina, usa
+56623	36.0	adult	allen, texas, usa
+56625	26.0	young	merrifield, minnesota, usa
+56663	22.0	young	seattle, washington, usa
+56856	23.0	young	escondido, california, usa
+56959	52.0	adult	monroe twp., new jersey, usa
+57095	18.0	young	cincinnati, ohio, usa
+57105	32.0	young	roswell, georgia, usa
+57108	38.0	adult	new york, new york, usa
+57124	38.0	adult	hanahan, south carolina, usa
+57200	35.0	adult	spring hill, florida, usa
+57269	52.0	adult	allentown, pennsylvania, usa
+57302	32.0	young	ames, iowa, usa
+57369	63.0	adult	laingsburg, michigan, usa
+57398	39.0	adult	tigard, oregon, usa
+57599	27.0	young	portland, oregon, usa
+57713	52.0	adult	silver spring, maryland, usa
+57725	43.0	adult	wilmington, delaware, usa
+57833	58.0	adult	minneapolis, minnesota, usa
+57920	39.0	adult	huntington beach, california, usa
+57935	19.0	young	minneapolis, minnesota, usa
+57960	26.0	young	blackwood, ,
+58062	52.0	adult	chicago, illinois, usa
+58142	43.0	adult	jonesboro, arkansas, usa
+58255	14.0	young	palmdale, california, usa
+58342	60.0	adult	vista, california, usa
+58351	27.0	young	oconomowoc, wisconsin, usa
+58389	57.0	adult	bowling green, kentucky, usa
+58458	23.0	young	peel, isle of man, united kingdom
+58529	36.0	adult	denver, colorado, usa
+58594	33.0	young	baltimore, maryland, usa
+58612	54.0	adult	douglasville, georgia, usa
+58768	35.0	adult	cold lake, alberta, canada
+58911	58.0	adult	batavia, new york, usa
+58961	34.0	young	allston, massachusetts, usa
+59038	28.0	young	san antonio, texas, usa
+59059	19.0	young	sarasota, florida, usa
+59150	37.0	adult	victoria, british columbia, canada
+59172	36.0	adult	owen sound, ontario, canada
+59180	55.0	adult	philadelphia, pennsylvania, usa
+59189	33.0	young	houston, texas, usa
+59209	41.0	adult	markham, ontario, canada
+59305	27.0	young	san francisco, california, usa
+59499	38.0	adult	washington, dc, usa
+59504	39.0	adult	louisville, kentucky, usa
+59656	53.0	adult	schnellville, indiana, usa
+59727	24.0	young	plano, texas, usa
+59812	48.0	adult	cortlandt manor, new york, usa
+59820	24.0	young	centreville, virginia, usa
+59912	27.0	young	pasadena, california, usa
+59933	66.0	adult	yarmouth, nova scotia, canada
+59971	27.0	young	kingwood, texas, usa
+60029	42.0	adult	vernon, vermont, usa
+60050	40.0	adult	brooklyn, new york, usa
+60079	49.0	adult	macedonia, ohio, usa
+60130	41.0	adult	lowell, arkansas, usa
+60140	48.0	adult	cave creek, arizona, usa
+60244	47.0	adult	alvin, texas, usa
+60263	52.0	adult	middletown, delaware, usa
+60307	46.0	adult	daggett, california, usa
+60337	50.0	adult	st. marys, georgia, usa
+60392	43.0	adult	bardonia, new york, usa
+60427	37.0	adult	basingstoke, england, united kingdom
+60445	31.0	young	houston, texas, usa
+60569	41.0	adult	chardon, ohio, usa
+60621	57.0	adult	edwardsville, illinois, usa
+60707	38.0	adult	manchester, new hampshire, usa
+60797	24.0	young	aberdare, wales, united kingdom
+60858	25.0	young	sacramento, california, usa
+60905	27.0	young	singapore, singapore, singapore
+61028	50.0	adult	charleston, south carolina, usa
+61038	53.0	adult	riverside public library, illinois, usa
+61146	24.0	young	brazil, indiana, usa
+61147	44.0	adult	ebensee, oberoesterreich, austria
+61211	65.0	adult	walnut creek, california, usa
+61257	25.0	young	lake placid, florida, usa
+61348	28.0	young	venice, california, usa
+61354	47.0	adult	dixon, california, usa
+61668	41.0	adult	dayton, maine, usa
+61704	58.0	adult	villanova, pennsylvania, usa
+61835	34.0	young	lee`s summit, missouri, usa
+61888	46.0	adult	phoenix, arizona, usa
+61901	63.0	adult	tucson, arizona, usa
+61910	44.0	adult	las cruces, new mexico, usa
+62150	26.0	young	hornby island, british columbia, canada
+62172	19.0	young	toronto, ontario, canada
+62239	9.0	young	yarmouth, nova scotia, canada
+62272	30.0	young	lake mary, florida, usa
+62303	31.0	young	dublin, dublin, ireland
+62316	29.0	young	secaucus, new jersey, usa
+62464	26.0	young	el cajon, california, usa
+62471	33.0	young	orillia, ontario, canada
+62542	40.0	adult	cudahy, wisconsin, usa
+62582	37.0	adult	friendswood, texas, usa
+62688	31.0	young	wahiawa, hawaii, usa
+62716	53.0	adult	modesto, california, usa
+62755	50.0	adult	dublin, texas, usa
+62862	47.0	adult	new milford, connecticut, usa
+62881	39.0	adult	milwaukee, wisconsin, usa
+62891	27.0	young	hi nella, new jersey, usa
+62895	39.0	adult	chesterfield, derbyshire, united kingdom
+62958	23.0	young	redwood city, california, usa
+62966	23.0	young	fairfax, virginia, usa
+62968	23.0	young	pittsburgh, pennsylvania, usa
+63004	44.0	adult	roseville, michigan, usa
+63360	29.0	young	kansas city, missouri, usa
+63389	25.0	young	saratoga, california, usa
+63394	22.0	young	eufaula, alabama, usa
+63452	20.0	young	westfield, massachusetts, usa
+63595	41.0	adult	chesapeake, virginia,
+63625	15.0	young	torrance, california, usa
+63714	29.0	young	milton keynes, england, united kingdom
+63854	45.0	adult	waterloo, ontario, canada
+63865	39.0	adult	pomona, california, usa
+63923	21.0	young	dublin, dublin, ireland
+63956	28.0	young	emporia, kansas, usa
+64075	46.0	adult	walnut creek, california, usa
+64241	43.0	adult	colorado springs, colorado, usa
+64271	34.0	young	westminster, colorado, usa
+64310	46.0	adult	smyrna, georgia, usa
+64316	21.0	young	ermington, s. devon, england, united kingdom
+64435	51.0	adult	coos bay, oregon, usa
+64436	36.0	adult	san ramon, california, usa
+64449	29.0	young	markham, ontario, canada
+64535	43.0	adult	fredericksburg, virginia, usa
+64946	34.0	young	normal, illinois, usa
+65032	17.0	young	norwood, massachusetts, usa
+65068	61.0	adult	virginia beach, virginia, usa
+65145	54.0	adult	browns mills, new jersey, usa
+65183	33.0	young	cameron park, california, usa
+65208	30.0	young	san diego, california, usa
+65228	58.0	adult	uniontown, ohio, usa
+65238	31.0	young	savannah, georgia, usa
+65258	42.0	adult	saginaw, michigan, usa
+65370	35.0	adult	gatlinburg, tennessee, usa
+65484	51.0	adult	stilwell, kansas, usa
+65487	49.0	adult	asheville, north carolina, usa
+65497	18.0	young	caldwell, ,
+65584	26.0	young	tulsa, oklahoma, usa
+65663	32.0	young	syracuse, new york, usa
+65665	40.0	adult	coffs harbour, new south wales, australia
+65769	36.0	adult	staten island, ,
+65791	29.0	young	salem, virginia, usa
+65837	46.0	adult	alexandria, virginia, usa
+65844	32.0	young	watford, n/a, united kingdom
+65913	48.0	adult	grove city, pennsylvania, usa
+66055	32.0	young	fairbanks, alaska, usa
+66073	28.0	young	aptos, california, usa
+66100	46.0	adult	mohegan lake, new york, usa
+66323	34.0	young	factoryville, pennsylvania, usa
+66387	52.0	adult	kokomo, indiana, usa
+66443	29.0	young	pierrefonds, quebec, canada
+66473	21.0	young	nashville, georgia, usa
+66483	16.0	young	berlin, berlin, germany
+66556	23.0	young	ventura, california, usa
+66574	27.0	young	astoria, new york, usa
+66591	35.0	adult	austin, tx, usa
+66640	42.0	adult	bradenton, florida, usa
+66680	67.0	adult	orange park, florida, usa
+66789	55.0	adult	san jose, california, usa
+66853	39.0	adult	barrie, ontario, canada
+66878	42.0	adult	fort myers, florida, usa
+66942	31.0	young	kuching, sarawak, malaysia
+67079	35.0	adult	london, england, united kingdom
+67174	20.0	young	lawrence, kansas, usa
+67176	31.0	young	toronto, ontario, canada
+67198	13.0	young	denver, colorado, usa
+67288	26.0	young	monroe, washington, usa
+67296	39.0	adult	willis, texas, usa
+67354	30.0	young	virginia beach, virginia, usa
+67403	31.0	young	danbury, connecticut, usa
+67415	29.0	young	minneapolis, minnesota, usa
+67487	33.0	young	melbourne, florida, usa
+67515	45.0	adult	oakland, california, usa
+67547	42.0	adult	sierra madre, california, usa
+67663	47.0	adult	wrightstown, ,
+67677	50.0	adult	pleasanton, california, usa
+67693	24.0	young	tulsa, oklahoma, usa
+67840	50.0	adult	houston, texas, usa
+67910	35.0	adult	east hanover, new jersey, usa
+68000	10.0	young	toronto, ontario, canada
+68004	43.0	adult	hampstead, maryland, usa
+68156	34.0	young	brooklyn, new york, usa
+68185	22.0	young	virginia beach, virginia, usa
+68249	50.0	adult	la crosse, wisconsin, usa
+68256	28.0	young	chickasha, oklahoma, usa
+68309	43.0	adult	brooklyn, new york, usa
+68344	31.0	young	chicago, illinois, usa
+68383	35.0	adult	studio city, california, usa
+68436	49.0	adult	downieville, california, usa
+68447	19.0	young	cotati, california, usa
+68537	70.0	adult	friendswood, texas, usa
+68568	46.0	adult	lewes, delaware, usa
+68581	52.0	adult	henderson, nevada, usa
+68615	50.0	adult	jaffrey, new hampshire, usa
+68700	16.0	young	pulaski, new york, usa
+68729	58.0	adult	ottawa, ontario, canada
+68846	29.0	young	richfield, minnesota, usa
+68886	37.0	adult	miami, florida, usa
+68984	26.0	young	aurora, illinois, usa
+68998	43.0	adult	brooksville, florida, usa
+69023	25.0	young	oxford, connecticut, usa
+69042	55.0	adult	drayton valley, alberta, canada
+69078	42.0	adult	new york, new york, usa
+69089	28.0	young	fairlight, new south wales, australia
+69156	31.0	young	cross plains, wisconsin, usa
+69232	55.0	adult	mooresville, north carolina, usa
+69378	46.0	adult	mililani, hawaii, usa
+69389	29.0	young	nebraska city, nebraska, usa
+69405	36.0	adult	ede, gelderland, netherlands
+69460	36.0	adult	zory, n/a, poland
+69684	33.0	young	philadelphia, pennsylvania, usa
+69697	24.0	young	west sacramento, california, usa
+69721	32.0	young	minneapolis, minnesota, usa
+69749	20.0	young	victoria, british columbia, canada
+69775	41.0	adult	augusta, maine, usa
+69790	41.0	adult	sydney, new south wales, australia
+69808	34.0	young	asnières, ile de france, france
+69929	71.0	adult	seattle, washington, usa
+69967	41.0	adult	fredericton, new brunswick, canada
+69971	43.0	adult	pinehurst, north carolina, usa
+70052	30.0	young	st. john`s, ontario, canada
+70065	19.0	young	winnipeg, manitoba, canada
+70183	25.0	young	carbonear, newfoundland, canada
+70192	61.0	adult	maynard, massachusetts, usa
+70222	56.0	adult	ottawa, ontario, canada
+70302	24.0	young	san luis obispo, california, usa
+70401	23.0	young	omaha, nebraska, usa
+70402	36.0	adult	ithaca, new york, usa
+70415	57.0	adult	crescent city, florida, usa
+70541	26.0	young	hamburg, hamburg, germany
+70594	53.0	adult	prince george, british columbia, canada
+70628	35.0	adult	berlin, ,
+70649	31.0	young	casper, wyoming, usa
+70666	18.0	young	warwick, rhode island, usa
+70703	33.0	young	porto, n/a, portugal
+70772	36.0	adult	williamsville, new york, usa
+70864	45.0	adult	arlington, massachusetts, usa
+70931	36.0	adult	new haven, connecticut, usa
+71102	23.0	young	glasgow, scotland, united kingdom
+71162	40.0	adult	halifax, nova scotia, canada
+71181	40.0	adult	san francisco, california, usa
+71183	32.0	young	dublin, leinster, ireland
+71193	61.0	adult	houston, texas, usa
+71223	62.0	adult	seattle, washington,
+71234	30.0	young	cumberland, maryland, usa
+71490	23.0	young	west los angeles, california, usa
+71712	26.0	young	valley center, kansas, usa
+71752	20.0	young	sarasota, florida, usa
+71786	29.0	young	san jose, california, usa
+71831	21.0	young	houston, texas, usa
+71853	23.0	young	somerville, massachusetts, usa
+72099	41.0	adult	el cajon, ,
+72100	37.0	adult	new york, new york, usa
+72214	40.0	adult	ottawa, ontario, canada
+72287	34.0	young	tucson, arizona, usa
+72296	33.0	young	albuquerque, new mexico, usa
+72352	49.0	adult	samieira, pontevedra, spain
+72368	15.0	young	milford, iowa, usa
+72451	51.0	adult	nottingham, england, united kingdom
+72470	39.0	adult	new paris, ohio, usa
+72530	42.0	adult	arlington, virginia, usa
+72601	24.0	young	niedernhausen, hessen, germany
+72707	24.0	young	oulu, pohjois-pohjanmaa, finland
+72785	39.0	adult	gordonsville, virginia, usa
+72990	31.0	young	watertown, new york, usa
+73003	37.0	adult	severn, maryland, usa
+73330	29.0	young	seattle, washington, usa
+73363	22.0	young	albuquerque, new mexico, usa
+73394	33.0	young	san diego, california, usa
+73398	40.0	adult	san francisco, california, usa
+73588	38.0	adult	astoria, new york, usa
+73622	27.0	young	houston, texas, usa
+73681	27.0	young	almada, setúbal, portugal
+73741	30.0	young	denver, colorado, usa
+73923	29.0	young	montrose, california, usa
+74026	21.0	young	san diego, california, usa
+74056	24.0	young	san gabriel, california, usa
+74093	23.0	young	los angeles, california, usa
+74106	64.0	adult	dyersburg, tennessee, usa
+74175	23.0	young	reno, nevada, usa
+74185	28.0	young	lacey, washington, usa
+74274	49.0	adult	campbell river, british columbia, canada
+74286	23.0	young	pampa, texas, usa
+74356	28.0	young	peterborough, new hampshire, usa
+74453	61.0	adult	lansdale, pennsylvania, usa
+74493	28.0	young	pineville, pennsylvania, usa
+74630	20.0	young	castlegar, british columbia, canada
+74687	54.0	adult	charlotte, north carolina, usa
+74691	49.0	adult	birmingham, alabama, usa
+74758	24.0	young	turners falls, massachusetts, usa
+74833	35.0	adult	hamburg, hamburg, germany
+74911	25.0	young	ridgecrest, california, usa
+75028	39.0	adult	amsterdam, north holland, netherlands
+75081	29.0	young	, illinois, usa
+75096	28.0	young	astoria, new york, usa
+75115	31.0	young	darmstadt, hessen, germany
+75119	58.0	adult	houston, texas, usa
+75149	36.0	adult	geneva, illinois, usa
+75330	21.0	young	milo, iowa, usa
+75429	22.0	young	new york, new york, usa
+75485	27.0	young	gainesville, florida, usa
+75491	26.0	young	west point, virginia, usa
+75551	31.0	young	naugatuck, connecticut, usa
+75591	33.0	young	charleston, west virginia, usa
+75701	56.0	adult	lincoln city, oregon, usa
+75762	27.0	young	norristown, pennsylvania, usa
+75777	28.0	young	chengdu, sichuan, china
+75809	27.0	young	fort mitchell, kentucky, usa
+75860	30.0	young	buffalo, minnesota, usa
+76019	28.0	young	norwich, england, united kingdom
+76102	33.0	young	buckfield, maine, usa
+76151	49.0	adult	sioux falls, south dakota, usa
+76173	71.0	adult	comox, british columbia, canada
+76223	25.0	young	lisboa, lisboa, portugal
+76350	20.0	young	london, england, united kingdom
+76351	34.0	young	clarksville, tennessee, usa
+76352	58.0	adult	olympia, washington, usa
+76483	37.0	adult	orange park, florida, usa
+76530	55.0	adult	santa clarita, california, usa
+76532	36.0	adult	seattle, washington, usa
+76576	17.0	young	snellville, georgia, usa
+76626	38.0	adult	london, england, united kingdom
+76710	57.0	adult	marietta, georgia, usa
+76741	28.0	young	toronto, ontario, canada
+76815	22.0	young	oakville, ontario, canada
+76818	49.0	adult	little rock, arkansas, usa
+76888	19.0	young	easley, south carolina, usa
+76942	25.0	young	sacramento, california, usa
+76976	68.0	adult	tarzana, california, usa
+77039	35.0	adult	barcelona, catalunya, spain
+77052	25.0	young	vernon, vermont, usa
+77181	33.0	young	louisville, kentucky, usa
+77270	18.0	young	menomonee falls, wisconsin, usa
+77307	19.0	young	pittsburgh, pennsylvania, usa
+77332	58.0	adult	greenville, north carolina, usa
+77383	25.0	young	ottawa, ontario, canada
+77480	51.0	adult	gig harbor, washington, usa
+77491	25.0	young	washington, dc, usa
+77724	43.0	adult	mission viejo, california, usa
+77772	13.0	young	lynnwood, washington, usa
+77809	29.0	young	atlantic highlands, new jersey, usa
+77816	72.0	adult	mcminnville, oregon, usa
+77860	33.0	young	charleston, south carolina, usa
+77868	50.0	adult	trumansburg, new york, usa
+77960	58.0	adult	milwaukie, oregon, usa
+78015	32.0	young	enfield, connecticut, usa
+78328	24.0	young	mount airy, maryland, usa
+78440	52.0	adult	houston, texas, usa
+78545	19.0	young	southaven, mississippi, usa
+78553	40.0	adult	el cajon, california, usa
+78564	23.0	young	baytown, texas, usa
+78573	23.0	young	easley, south carolina, usa
+78719	21.0	young	blacksburg, virginia, usa
+78783	49.0	adult	chantilly, virginia, usa
+78834	28.0	young	honolulu, hawaii, usa
+78841	42.0	adult	prior lake, minnesota, usa
+78846	58.0	adult	daphne, alabama, usa
+78901	31.0	young	chicago, illinois, usa
+78973	29.0	young	amadora, lisboa, portugal
+79055	47.0	adult	abilene, texas, usa
+79089	29.0	young	nickerson, kansas, usa
+79172	34.0	young	slocan park, british columbia, canada
+79182	29.0	young	greenville, north carolina, usa
+79186	37.0	adult	fairbanks, alaska, usa
+79441	43.0	adult	spruce grove, alberta, canada
+79556	27.0	young	nottingham, england, united kingdom
+79736	26.0	young	sellersville, pennsylvania, usa
+79740	24.0	young	st. louis, missouri, usa
+79747	57.0	adult	woburn, massachusetts, usa
+79942	26.0	young	mackay, queensland, australia
+79958	56.0	adult	boston, massachusetts, usa
+79961	23.0	young	hickory, north carolina, usa
+79977	35.0	adult	chesapeake, virginia, usa
+80036	29.0	young	gainesville, florida, usa
+80071	28.0	young	salt lake city, utah, usa
+80105	39.0	adult	fort worth, texas, usa
+80203	34.0	young	olympia, wa, usa
+80266	42.0	adult	lich, hessen, germany
+80453	24.0	young	overland park, kansas, usa
+80516	36.0	adult	columbus, ohio, usa
+80538	32.0	young	lisboa, lisboa, portugal
+80555	20.0	young	warminster, wiltshire, united kingdom
+80642	43.0	adult	st louis, missouri, usa
+80683	27.0	young	new castle, delaware, usa
+80810	33.0	young	warrensburg, missouri, usa
+80826	41.0	adult	middleburg, virginia, usa
+80837	34.0	young	fort myers, florida, usa
+80929	21.0	young	torrance, california, usa
+80945	46.0	adult	freiburg, baden-württemberg, germany
+80996	35.0	adult	san diego, california, usa
+81015	15.0	young	saskatoon, saskatchewan, canada
+81064	44.0	adult	colton, california, usa
+81088	18.0	young	romsey, hampshire, united kingdom
+81136	41.0	adult	prescott, arizona, usa
+81207	20.0	young	maia, porto, portugal
+81263	17.0	young	shanghai, shanghai, china
+81274	28.0	young	london, england, united kingdom
+81298	20.0	young	savannah, georgia, usa
+81303	26.0	young	waterloo, iowa, usa
+81318	25.0	young	cambridge, massachusetts, usa
+81368	28.0	young	mesa, arizona, usa
+81484	21.0	young	tempe, arizona, usa
+81492	28.0	young	san antonio, texas, usa
+81578	32.0	young	kannapolis, north carolina, usa
+81609	57.0	adult	carrollton, kentucky, usa
+81682	36.0	adult	bluffton, south carolina,
+81771	37.0	adult	sacramento, california, usa
+81848	35.0	adult	springfield, illinois, usa
+81855	42.0	adult	horsham, west sussex, united kingdom
+81865	27.0	young	edmonton, alberta, canada
+81927	17.0	young	cincinnati, ohio, usa
+81950	23.0	young	wien, wien, austria
+81977	34.0	young	minneapolis, minnesota, usa
+82164	46.0	adult	oshawa, ontario, canada
+82391	41.0	adult	villa park, illinois, usa
+82497	47.0	adult	yulee, florida, usa
+82628	56.0	adult	st. charles, missouri, usa
+82673	23.0	young	new port richey, florida, usa
+82699	32.0	young	toronto, ontario, canada
+82797	27.0	young	jacksonville, florida, usa
+82808	24.0	young	erskineville, new south wales, australia
+82825	38.0	adult	alexandria, virginia, usa
+82831	21.0	young	nashville, tennessee, usa
+82893	40.0	adult	san antonio, texas, usa
+82901	30.0	young	sterling, virginia, usa
+83110	45.0	adult	wilmington, north carolina, usa
+83135	29.0	young	auburn, new york, usa
+83166	44.0	adult	iowa city, iowa, usa
+83239	21.0	young	prince george, british columbia, canada
+83287	45.0	adult	tulsa, oklahoma, usa
+83306	69.0	adult	new minas, nova scotia, canada
+83383	67.0	adult	san diego, california, usa
+83431	35.0	adult	trenton, ontario, canada
+83561	41.0	adult	edison, new jersey, usa
+83637	57.0	adult	raleigh, north carolina, usa
+83646	34.0	young	covington, virginia, usa
+83666	33.0	young	boone, iowa, usa
+83671	52.0	adult	iowa city, ,
+83754	65.0	adult	las vegas, nevada, usa
+83971	59.0	adult	asheville, north carolina, usa
+84024	37.0	adult	abilene, texas, usa
+84126	40.0	adult	berlin, berlin, germany
+84146	37.0	adult	roermond, limburg, netherlands
+84178	44.0	adult	ypsilanti, michigan, usa
+84427	58.0	adult	ballwin, missouri, usa
+84476	16.0	young	sturgis, michigan, usa
+84479	25.0	young	philadelphia, pennsylvania, usa
+84523	30.0	young	apopka, ,
+84729	55.0	adult	temple, georgia, usa
+84900	37.0	adult	hong kong, hong kong, hong kong
+84910	20.0	young	chicago, illinois, usa
+85256	37.0	adult	trempealeau, wisconsin, usa
+85367	17.0	young	gloversville, new york, usa
+85426	23.0	young	chisholm, minnesota, usa
+85433	33.0	young	tübingen, baden-wuerttemberg, germany
+85526	36.0	adult	victoria, british columbia, canada
+85534	49.0	adult	cleveland, ohio, usa
+85587	49.0	adult	hot springs, arkansas, usa
+85656	41.0	adult	cottage grove, oregon, usa
+85701	37.0	adult	savannah, georgia, usa
+85757	40.0	adult	pawtucket, rhode island, usa
+85833	57.0	adult	olympia, washington, usa
+85851	41.0	adult	decatur, georgia, usa
+85872	36.0	adult	sydney, new south wales, australia
+85962	20.0	young	peterborough, ontario, canada
+85992	18.0	young	concord, california, usa
+85993	40.0	adult	portland, oregon, usa
+86033	26.0	young	sydney, new south wales, australia
+86093	25.0	young	morgantown, west virginia, usa
+86145	45.0	adult	alexandria, virginia, usa
+86170	47.0	adult	middletown, ohio, usa
+86202	26.0	young	sydney, new south wales, australia
+86242	24.0	young	new york, new york, usa
+86392	25.0	young	cornwall, prince edward island, canada
+86408	39.0	adult	vista, california, usa
+86489	26.0	young	toledo, ohio, usa
+86548	24.0	young	ploiesti, prahova, romania
+86555	44.0	adult	nisswa, minnesota, usa
+86641	39.0	adult	rison, arkansas, usa
+86819	26.0	young	atlanta, georgia, usa
+86906	26.0	young	charlottesville, virginia, usa
+86959	29.0	young	oklahoma city, oklahoma, usa
+86969	59.0	adult	forest grove, oregon, usa
+87051	31.0	young	colorado springs, colorado, usa
+87108	43.0	adult	hendersonville, north carolina, usa
+87155	23.0	young	auburn hills, michigan, usa
+87302	58.0	adult	pleasant hill, california, usa
+87351	28.0	young	hoboken, new jersey, usa
+87401	40.0	adult	rush, new york, usa
+87540	52.0	adult	saint cloud, minnesota, usa
+87555	31.0	young	lexington, kentucky, usa
+87579	38.0	adult	essex, connecticut, usa
+87712	19.0	young	yarmouth, nova scotia, canada
+87820	49.0	adult	aloha, oregon, usa
+87911	20.0	young	new york, new york, usa
+87929	25.0	young	portland, maine, usa
+87938	15.0	young	n/a, n/a, malaysia
+87948	54.0	adult	huntsville, alabama, usa
+87949	44.0	adult	gladewater, texas, usa
+87964	56.0	adult	toledo, ohio, usa
+87974	25.0	young	fort worth, texas, usa
+88029	47.0	adult	winnipeg, manitoba, canada
+88122	30.0	young	jacksonville, north carolina, usa
+88170	38.0	adult	charlotte, north carolina, usa
+88187	36.0	adult	edjewater park, new jersey, usa
+88229	44.0	adult	thermopolis, wyoming, usa
+88283	24.0	young	hamburg, hamburg, germany
+88389	77.0	adult	severna park, maryland, usa
+88412	36.0	adult	toronto, ontario, canada
+88435	19.0	young	quezon city, ncr, philippines
+88620	27.0	young	heemstede, noord-holland, netherlands
+88652	83.0	adult	lanham, maryland, usa
+88677	44.0	adult	laval, quebec, canada
+88693	30.0	young	shanghai, shanghai, china
+88793	25.0	young	arcata, california, usa
+88937	39.0	adult	cary, north carolina, usa
+88976	43.0	adult	mason, ohio, usa
+88993	76.0	adult	calgary, alberta, canada
+89192	34.0	young	goor, alabama, netherlands
+89207	26.0	young	gateshead, england, united kingdom
+89307	61.0	adult	santa rosa, california, usa
+89507	30.0	young	pt.pleasant, new jersey, usa
+89551	29.0	young	colorado springs, colorado, usa
+89852	23.0	young	chambersburg, pennsylvania, usa
+89867	28.0	young	montreal, quebec, canada
+89874	33.0	young	virginia beach, virginia, usa
+89922	32.0	young	hayden, idaho, usa
+89945	73.0	adult	davis, california, usa
+90049	30.0	young	victoria, british columbia, canada
+90075	57.0	adult	athens, alabama, usa
+90137	40.0	adult	norfolk, virginia, usa
+90174	30.0	young	springfield, missouri, usa
+90198	34.0	young	cornwall, new york,
+90232	23.0	young	strasbourg, alsace, france
+90391	41.0	adult	queens, new york, usa
+90417	40.0	adult	rye, new hampshire, usa
+90517	41.0	adult	ft lauderdale, florida, usa
+90614	30.0	young	warren, michigan, usa
+90653	29.0	young	evansville, indiana, usa
+90776	18.0	young	dearborn heights, michigan, usa
+90793	30.0	young	london, england, united kingdom
+90915	49.0	adult	raleigh, north carolina, united states
+91002	37.0	adult	anytown, new york, usa
+91017	54.0	adult	holtsville, ,
+91058	63.0	adult	blanco, texas, usa
+91103	35.0	adult	casper, wyoming, usa
+91113	26.0	young	chicago, illinois, usa
+91119	41.0	adult	infrontofmycomputer, wyoming, usa
+91130	39.0	adult	mcleansville, north carolina, usa
+91184	31.0	young	kuala lumpur, kuala lumpur, malaysia
+91203	30.0	young	glasgow, scotland, united kingdom
+91342	29.0	young	doha, doha, qatar
+91425	22.0	young	london, n/a, united kingdom
+91428	27.0	young	pittsburgh, pennsylvania, usa
+91449	34.0	young	farncombe, surrey, united kingdom
+91491	26.0	young	rauma, satakunta, finland
+91576	31.0	young	peel, isle of man, united kingdom
+91647	49.0	adult	industry, pennsylvania, usa
+91685	52.0	adult	fort lauderdale, florida, usa
+91875	24.0	young	brookfield, connecticut, usa
+91931	40.0	adult	new westminster, british columbia, canada
+92132	20.0	young	terre haute, indiana, usa
+92152	57.0	adult	tampa, florida, usa
+92215	23.0	young	lisbon, lisbon, portugal
+92278	44.0	adult	albuquerque, new mexico, usa
+92405	26.0	young	dortmund, nordrhein-westfalen, germany
+92524	42.0	adult	chicago, illinois, usa
+92547	29.0	young	baker city, oregon, usa
+92652	32.0	young	saint john, new brunswick, canada
+92658	39.0	adult	burlington, washington, usa
+92693	18.0	young	cressona, pennsylvania, usa
+92810	60.0	adult	manistee, michigan, usa
+93018	22.0	young	gijón, asturias, spain
+93034	45.0	adult	london, england, united kingdom
+93046	47.0	adult	fallon, nevada, usa
+93047	52.0	adult	nashua, new hampshire, usa
+93085	34.0	young	cedar rapids, iowa, usa
+93092	22.0	young	sherwood park, alberta, canada
+93130	61.0	adult	saskatoon, saskatchewan, canada
+93147	31.0	young	leeds, england, united kingdom
+93358	52.0	adult	glenside, rheinland-pfalz, usa
+93363	30.0	young	farmington hills, michigan, usa
+93364	27.0	young	calhoun, kentucky, usa
+93426	35.0	adult	plano, texas, usa
+93562	60.0	adult	rhinelander, wisconsin, usa
+93565	72.0	adult	tustin, ,
+93629	54.0	adult	baton rouge, louisiana, usa
+93631	26.0	young	halifax, ,
+93698	70.0	adult	halfmoon bay, british columbia, canada
+93732	56.0	adult	san diego, california, usa
+93985	65.0	adult	jupiter, florida, usa
+94023	56.0	adult	dartford, kent, united kingdom
+94242	28.0	young	madrid, madrid, spain
+94263	21.0	young	union grove, north carolina, usa
+94334	43.0	adult	adelphi, maryland, usa
+94347	44.0	adult	oakland, new jersey, usa
+94362	39.0	adult	northridge, california, usa
+94376	16.0	young	carrollton, kentucky, usa
+94385	55.0	adult	peoria, illinois, usa
+94396	62.0	adult	shoreline, washington, usa
+94494	24.0	young	tacoma, washington, usa
+94529	31.0	young	o fallon, missouri, usa
+94730	27.0	young	edinburgh, lothian, united kingdom
+94787	24.0	young	cleveland, ohio, usa
+94818	29.0	young	toronto, ontario, canada
+94843	22.0	young	lake oswego, oregon, usa
+94853	27.0	young	christchurch, canterbury, new zealand
+94923	40.0	adult	brick, new jersey, usa
+94951	37.0	adult	san jose, california, usa
+94952	58.0	adult	surrey, british columbia, canada
+94965	26.0	young	albany, new york, usa
+94985	39.0	adult	sant cugat del vallès, catalunya, spain
+95025	21.0	young	boise, idaho, usa
+95043	38.0	adult	thousand oaks, california, usa
+95226	30.0	young	pickering, ontario, canada
+95301	19.0	young	wangaratta, victoria, australia
+95359	33.0	young	charleston, west virginia, usa
+95360	29.0	young	austin, texas, usa
+95393	33.0	young	austin, texas, usa
+95452	76.0	adult	st louis, missouri, usa
+95506	42.0	adult	chester, cheshire, united kingdom
+95509	38.0	adult	canoga park, california, usa
+95525	46.0	adult	glasgow, scotland, united kingdom
+95574	37.0	adult	philadelphia, pennsylvania, usa
+95781	26.0	young	brooklyn, new york,
+95903	27.0	young	mason, ohio, usa
+95923	17.0	young	bloomfield, new jersey, usa
+95932	36.0	adult	manchester, new hampshire, usa
+95991	28.0	young	santa ana, california, usa
+96019	25.0	young	london, england, united kingdom
+96054	29.0	young	ottawa, ontario, canada
+96194	34.0	young	brooklyn, new york, usa
+96320	51.0	adult	houston, texas, usa
+96335	20.0	young	manassas, virginia, usa
+96357	31.0	young	aiken, south carolina, usa
+96440	29.0	young	rochester, new york, usa
+96474	29.0	young	manchester, connecticut, usa
+96521	23.0	young	victoria, british columbia, canada
+96554	36.0	adult	barcelona, catalunya, spain
+96679	27.0	young	seville grove, western australia, australia
+96744	34.0	young	jerez de la frontera, cadiz, spain
+96771	43.0	adult	springfield, virginia, usa
+96869	28.0	young	sevilla, sevilla, spain
+96900	17.0	young	san jose, california, usa
+96936	47.0	adult	clarksville, tennessee, usa
+96954	45.0	adult	salem, oregon, usa
+96970	42.0	adult	minneapolis, minnesota, usa
+96989	30.0	young	kansas city, missouri, usa
+97179	40.0	adult	ryde, isle of wight, united kingdom
+97290	24.0	young	londonderry, new hampshire, usa
+97324	29.0	young	costa de caparica, lisbon, portugal
+97423	27.0	young	belle plaine, minnesota, usa
+97515	56.0	adult	wayland, michigan, usa
+97587	45.0	adult	toronto, ontario, canada
+97694	25.0	young	vancouver, british columbia, canada
+97721	46.0	adult	castro valley, california, usa
+97754	46.0	adult	schenectady, new york, usa
+97972	21.0	young	dorking, surrey, england, united kingdom
+98026	40.0	adult	yarmouth, nova scotia,
+98159	56.0	adult	vancouver, british columbia, canada
+98263	35.0	adult	north vancouver, british columbia, canada
+98297	24.0	young	espoo, uusimaa, finland
+98320	48.0	adult	hamilton, ontario, canada
+98322	40.0	adult	st. petersburg, florida, usa
+98356	45.0	adult	west blocton, alabama, usa
+98391	52.0	adult	morrow, georgia, usa
+98422	39.0	adult	petal, mississippi, usa
+98440	17.0	young	yuma, arizona, usa
+98484	18.0	young	west point, new york, usa
+98525	22.0	young	los angeles, california, usa
+98547	43.0	adult	columbia, south carolina, usa
+98575	58.0	adult	vancouver, british columbia, canada
+98596	34.0	young	dallas, texas, usa
+98628	17.0	young	kuwait, kuwait, kuwait
+98647	26.0	young	selayang, selangor, malaysia
+98655	70.0	adult	st. petersburg, florida, usa
+98686	32.0	young	norfolk, virginia, usa
+98722	39.0	adult	suffolk, virginia, usa
+98723	29.0	young	cincinnati, ohio, usa
+98741	30.0	young	fairbanks, alaska, usa
+98758	25.0	young	calgary, alberta, canada
+98783	30.0	young	richboro, pennsylvania, usa
+98787	26.0	young	melbourne, victoria, australia
+98887	49.0	adult	colorado springs, colorado, usa
+98904	28.0	young	billings, montana, usa
+98943	32.0	young	toronto, ontario, canada
+98988	42.0	adult	omaha, nebraska,
+99026	38.0	adult	huntington beach, california, usa
+99032	25.0	young	white plains, new york, usa
+99146	35.0	adult	fairfax, california, usa
+99193	51.0	adult	medford, oregon, usa
+99252	47.0	adult	austin, texas, usa
+99312	28.0	young	apple valley, minnesota, usa
+99313	35.0	adult	lake oswego, oregon, usa
+99347	30.0	young	muskegon, michigan, usa
+99441	33.0	young	seattle, washington, usa
+99523	28.0	young	bucharest, n/a, romania
+99616	20.0	young	havre de grace, maryland, usa
+99630	24.0	young	framingham, massachusetts, usa
+99955	14.0	young	lockport, new york, usa
+99996	43.0	adult	toronto, ontario, canada
+100009	49.0	adult	victoria, british columbia, canada
+100053	31.0	young	pittsboro, north carolina, usa
+100088	26.0	young	burnley, england, united kingdom
+100227	36.0	adult	tehran, tehran, iran
+100264	37.0	adult	brunswick, ohio, usa
+100361	32.0	young	chicago, illinois, usa
+100454	23.0	young	jacksonville, florida, usa
+100459	38.0	adult	bay area, california, usa
+100460	31.0	young	huntington, virginia, usa
+100471	39.0	adult	new albany, indiana, usa
+100578	46.0	adult	dublin, co. dublin, ireland
+100594	27.0	young	oshawa, ontario, canada
+100644	26.0	young	heilbronn, baden-wuerttemberg, germany
+100648	54.0	adult	london, england, united kingdom
+100782	30.0	young	london, england, united kingdom
+100815	30.0	young	vancouver, british columbia, canada
+100846	39.0	adult	plainfield, illinois, usa
+100906	34.0	young	seattle, washington, usa
+101035	33.0	young	san antonio, texas, usa
+101041	17.0	young	cincinnati, ohio, usa
+101141	57.0	adult	cincinnati, ohio, usa
+101196	36.0	adult	new york, new york, usa
+101209	44.0	adult	ft huachuca, arizona, usa
+101214	46.0	adult	minden, ontario, canada
+101304	68.0	adult	chesapeake, virginia, usa
+101305	29.0	young	milwaukee, wisconsin, usa
+101336	41.0	adult	miami, florida, usa
+101422	44.0	adult	phoenix, arizona, usa
+101513	39.0	adult	falls church, virginia, usa
+101606	32.0	young	niagara falls, ontario, canada
+101696	25.0	young	winthrop harbor, illinois, usa
+101851	29.0	young	keizer, oregon, usa
+101876	38.0	adult	nicholasville, kentucky, usa
+101882	18.0	young	harrodsburg, kentucky, usa
+101887	31.0	young	gainesville, florida, usa
+102019	32.0	young	walla walla, washington, usa
+102029	44.0	adult	poughkeepsie, new york, usa
+102032	30.0	young	anchorage, alaska, usa
+102117	19.0	young	virginia beach, virginia, usa
+102129	29.0	young	plymouth, michigan, usa
+102189	27.0	young	bartlett, illinois, usa
+102220	54.0	adult	acapulco, n/a, mexico
+102275	52.0	adult	saint clair, michigan, usa
+102284	71.0	adult	alexandria, virginia, usa
+102375	27.0	young	cwmbran, wales, united kingdom
+102430	37.0	adult	portage, wisconsin, usa
+102564	54.0	adult	marseilles, illinois, usa
+102581	34.0	young	las vegas, nevada, usa
+102647	14.0	young	modesto, california, usa
+102668	31.0	young	newnan, georgia, usa
+102702	34.0	young	honolulu, hawaii, usa
+102705	22.0	young	ottawa, ontario, canada
+102719	27.0	young	somerville, massachusetts, usa
+102772	74.0	adult	fort myers, florida, usa
+102967	54.0	adult	olympia, washington, usa
+103144	19.0	young	shah alam, selangor, malaysia
+103251	21.0	young	mississauga, ontario, canada
+103277	31.0	young	sandpoint, idaho, usa
+103304	44.0	adult	st louis, missouri, usa
+103315	32.0	young	norton, ohio, usa
+103336	55.0	adult	tucson, arizona, usa
+103445	50.0	adult	amarillo, texas, usa
+103467	45.0	adult	landenberg, pennsylvania, usa
+103541	24.0	young	linz, oberoesterreich, austria
+103577	30.0	young	north hollywood, california, usa
+103656	28.0	young	nanty glo, pennsylvania, usa
+103811	25.0	young	st. paul, minnesota, usa
+103935	48.0	adult	cartersville, georgia, usa
+104051	29.0	young	vacaville, california, usa
+104098	26.0	young	regina, saskatchewan, canada
+104113	24.0	young	springfield, missouri, usa
+104144	65.0	adult	florence, alabama, usa
+104211	39.0	adult	chattanooga, tennessee, usa
+104243	60.0	adult	coatesville, pennsylvania, usa
+104268	28.0	young	athens, georgia, usa
+104278	29.0	young	bronx, ,
+104334	65.0	adult	federal way, washington, usa
+104362	45.0	adult	eugene, oregon, usa
+104399	29.0	young	middletown, ohio, usa
+104413	53.0	adult	sacramento, california, usa
+104429	39.0	adult	brainerd, minnesota, usa
+104505	34.0	young	bend, oregon,
+104550	22.0	young	lisboa, lisboa, portugal
+104569	48.0	adult	teaneck, new jersey, usa
+104604	36.0	adult	vancouver, bc, canada
+104657	25.0	young	cave creek, arizona, usa
+104665	30.0	young	altoona, iowa, usa
+104705	54.0	adult	st george, utah, usa
+104759	38.0	adult	burnaby, british columbia, canada
+104796	38.0	adult	anchorage, alaska, usa
+104812	19.0	young	woodstock, maryland, usa
+104880	21.0	young	madison, wisconsin, usa
+104883	73.0	adult	houston, texas, usa
+104925	44.0	adult	duluth, minnesota, usa
+105028	22.0	young	kuala lumpur, federal territory, malaysia
+105054	29.0	young	edmonton, alberta, canada
+105058	32.0	young	north york, ontario, canada
+105100	38.0	adult	bristol, england, united kingdom
+105101	46.0	adult	peoria, illinois, usa
+105108	35.0	adult	st. louis, missouri, usa
+105115	41.0	adult	kahului, hawaii, usa
+105214	34.0	young	pittsburgh, pennsylvania, usa
+105221	15.0	young	la mesa, california, usa
+105317	32.0	young	hamden, connecticut, usa
+105335	25.0	young	edmonton, alberta, canada
+105374	25.0	young	montreal, quebec, canada
+105476	22.0	young	zaragoza, aragón, spain
+105517	28.0	young	calgary, alberta, canada
+105536	17.0	young	belleville, new jersey, usa
+105627	23.0	young	london, ontario, canada
+105937	27.0	young	tampa, florida, usa
+105968	41.0	adult	anchorage, alaska, usa
+105979	26.0	young	oakland, california, usa
+106007	29.0	young	santa rosa, california, usa
+106059	34.0	young	apo, armed services europe, usa
+106078	18.0	young	dartmouth, massachusetts, usa
+106131	32.0	young	lorton, virginia, usa
+106208	22.0	young	las piñas, n/a, philippines
+106225	38.0	adult	chicago, illinois, usa
+106302	58.0	adult	winter harbor, maine, usa
+106369	30.0	young	danbury, connecticut, usa
+106388	27.0	young	sarasota, florida, usa
+106406	34.0	young	virginia beach, virginia, usa
+106768	23.0	young	lexington, kentucky, usa
+106816	57.0	adult	independence, missouri, usa
+106849	39.0	adult	dunkirk, indiana, usa
+106862	43.0	adult	titusville, florida, usa
+106893	32.0	young	london, england, united kingdom
+107021	45.0	adult	indianapolis, indiana, usa
+107044	24.0	young	adelaide, south australia, australia
+107099	27.0	young	ann arbor, michigan, usa
+107244	50.0	adult	appleton, wisconsin, usa
+107288	25.0	young	lemon grove, california, usa
+107301	31.0	young	west kensington, london, united kingdom
+107326	28.0	young	denver, colorado, usa
+107453	18.0	young	chunchula, alabama, usa
+107510	27.0	young	lisboa, lisboa, portugal
+107921	47.0	adult	virginia beach, virginia, usa
+108005	29.0	young	greenfield, wisconsin, usa
+108104	56.0	adult	lincoln, rhode island, usa
+108130	25.0	young	littleton, colorado, usa
+108143	17.0	young	cincinnati, ohio, usa
+108155	29.0	young	indianapolis, indiana, usa
+108158	46.0	adult	staten island, , usa
+108197	25.0	young	east lansing, michigan, usa
+108213	55.0	adult	cape may, new jersey, usa
+108243	14.0	young	canton, ga, usa
+108261	66.0	adult	richmond, virginia, usa
+108285	22.0	young	appleton, wisconsin, usa
+108352	37.0	adult	rochester, michigan, usa
+108392	34.0	young	mountain view, california, usa
+108405	49.0	adult	irvine, ,
+108485	32.0	young	roseburg, oregon, usa
+108563	53.0	adult	coral gables, florida, usa
+108700	49.0	adult	orlando, florida, usa
+108752	31.0	young	fort polk, louisiana, usa
+108753	48.0	adult	san jose, california, usa
+108763	36.0	adult	charlottetown, prince edward island, canada
+108773	57.0	adult	él médano, santa cruz de tenerife, canary islands, spain
+108950	43.0	adult	voorhees, new jersey, usa
+109013	39.0	adult	virginia beach, virginia, usa
+109014	34.0	young	westminster, maryland, usa
+109084	44.0	adult	hillsboro, oregon, usa
+109107	19.0	young	orange, california, usa
+109135	29.0	young	creston, illinois, usa
+109276	62.0	adult	park forest, illinois, usa
+109287	19.0	young	mississauga, ontario, canada
+109388	23.0	young	new orleans, louisiana, usa
+109427	37.0	adult	singapore, singapore, singapore
+109461	30.0	young	oklahoma city, oklahoma, usa
+109491	40.0	adult	brentwood, california, usa
+109516	25.0	young	bear, delaware, usa
+109519	32.0	young	la mesa, california, usa
+109574	50.0	adult	edmonton, alberta, canada
+109605	31.0	young	renton, washington, usa
+109741	26.0	young	braunschweig, niedersachsen, germany
+109779	25.0	young	arab, alabama, usa
+109901	59.0	adult	sydney, new south wales, australia
+110029	27.0	young	norwich, england, united kingdom
+110040	23.0	young	philadelphia, pennsylvania, usa
+110076	52.0	adult	toronto, ontario, canada
+110110	25.0	young	penetanguishene, ontario, canada
+110112	31.0	young	houston, texas, usa
+110160	30.0	young	kelseyville, california, usa
+110208	29.0	young	manassas, virginia, usa
+110214	45.0	adult	baltimore, maryland, usa
+110267	39.0	adult	montreal, quebec, canada
+110317	22.0	young	virginia beach, virginia, usa
+110361	29.0	young	san diego, california, usa
+110382	35.0	adult	brooklyn, new york, usa
+110440	29.0	young	fairfax, virginia, usa
+110483	30.0	young	fredericton, new brunswick, canada
+110661	27.0	young	fairbanks, alaska, usa
+110746	59.0	adult	wrexham, wales, united kingdom
+110887	58.0	adult	olympia, washington, usa
+110912	36.0	adult	milpitas, california, usa
+110934	46.0	adult	kirkland, washington, usa
+110973	43.0	adult	wiley ford, west virginia, usa
+111133	50.0	adult	citrus springs, florida, usa
+111190	53.0	adult	belton, texas, usa
+111286	45.0	adult	orlando, florida, usa
+111634	44.0	adult	kent, washington, usa
+111637	53.0	adult	tiburon, california, usa
+111847	38.0	adult	sabine pass, texas, usa
+111888	50.0	adult	los angeles, california, usa
+111924	61.0	adult	pekin, illinois, usa
+111944	23.0	young	mannford, oklahoma, usa
+111947	30.0	young	albuquerque, new mexico, usa
+112001	43.0	adult	barren springs, virginia, usa
+112026	17.0	young	lakewood, washington, usa
+112083	25.0	young	tucson, arizona, usa
+112093	35.0	adult	spencer, indiana, usa
+112109	33.0	young	calgary, alberta, canada
+112148	20.0	young	toronto, ontario, canada
+112173	30.0	young	ashburn, virginia, usa
+112199	72.0	adult	union, kentucky, usa
+112401	49.0	adult	brisbane, queensland, australia
+112402	36.0	adult	east burke, vermont, usa
+112408	48.0	adult	paramus, nj, usa
+112437	26.0	young	ragley, louisiana, usa
+112512	27.0	young	ottawa, ontario, canada
+112541	22.0	young	sydney, new south wales, australia
+112559	37.0	adult	dallas, texas, usa
+112672	47.0	adult	reno, nevada, usa
+112761	29.0	young	bronx, new york, usa
+112765	35.0	adult	west new york, new jersey, usa
+112818	15.0	young	bay village, ,
+112881	18.0	young	kitchener, ontario, canada
+112953	31.0	young	davenport, iowa, usa
+113030	25.0	young	vancouver, british columbia, canada
+113259	30.0	young	thomaston, connecticut, usa
+113270	25.0	young	evanston, illinois, usa
+113279	24.0	young	lake elsinore, california, usa
+113334	40.0	adult	calgary, alberta, canada
+113364	44.0	adult	santa clara, california, usa
+113435	49.0	adult	bratenahl, ohio, usa
+113475	36.0	adult	harrisonville, missouri, usa
+113531	63.0	adult	caulfield, missouri, usa
+113602	52.0	adult	perry hall, maryland, usa
+113661	39.0	adult	brownsville, california, usa
+113804	52.0	adult	houston, ,
+113817	25.0	young	melbourne, victoria, australia
+113904	31.0	young	baltimore, maryland, usa
+113955	16.0	young	webster, new york, usa
+113966	27.0	young	slidell, louisiana, usa
+113983	39.0	adult	plano, texas, usa
+114075	38.0	adult	zuiddorpe, zeeland, netherlands
+114178	30.0	young	tokyo, tokyo, japan
+114197	28.0	young	kingston, ontario, canada
+114200	41.0	adult	cleveland, ohio, usa
+114217	24.0	young	petaling jaya, selangor, malaysia
+114258	30.0	young	goodyear, arizona, usa
+114279	42.0	adult	london, england, united kingdom
+114306	43.0	adult	windsor, ontario, canada
+114368	33.0	young	mechanicsville, maryland, usa
+114378	30.0	young	redmond, oregon, usa
+114414	27.0	young	edinburg, texas, usa
+114444	34.0	young	alexandria, virginia, usa
+114446	26.0	young	cardiff, wales, united kingdom
+114452	26.0	young	newton, massachusetts, usa
+114483	33.0	young	anderson, california, usa
+114498	37.0	adult	massapequa, new york, usa
+114544	35.0	adult	antelope, california, usa
+114581	23.0	young	san francisco, california, usa
+114643	29.0	young	fargo, north dakota, usa
+114868	31.0	young	edmonton, alberta, canada
+114893	32.0	young	harrogate, england, united kingdom
+114988	37.0	adult	temple, texas, usa
+115003	43.0	adult	asheville, north carolina, usa
+115097	27.0	young	seattle, ,
+115120	29.0	young	sherman oaks, california, usa
+115150	59.0	adult	groveland, california, usa
+115224	25.0	young	miami, florida, usa
+115435	30.0	young	cincinnati, ohio, usa
+115537	50.0	adult	toronto, ontario, canada
+115552	30.0	young	blairmore, alberta, canada
+115572	23.0	young	darlington, south carolina, usa
+115679	16.0	young	las vegas, , usa
+115692	33.0	young	blacksburg, virginia, usa
+115700	29.0	young	denver, colorado, usa
+115874	59.0	adult	auckland, n/a, new zealand
+115907	37.0	adult	sunnyvale, california, usa
+115953	36.0	adult	allentown, pennsylvania, usa
+115971	31.0	young	upland, california, usa
+115997	32.0	young	macon, georgia, usa
+115998	49.0	adult	torrington, connecticut, usa
+116005	28.0	young	london, ontario, canada
+116122	31.0	young	glendale heights, illinois, usa
+116123	21.0	young	cornelius, oregon, usa
+116301	30.0	young	colonial heights, virginia, usa
+116313	35.0	adult	redmond, washington, usa
+116428	47.0	adult	pickering, ontario, canada
+116521	25.0	young	bakersfield, california, usa
+116549	44.0	adult	madbury, new hampshire, usa
+116582	32.0	young	minneapolis, minnesota,
+116599	29.0	young	tehran, tehran, iran
+116758	38.0	adult	paullina, iowa, usa
+116897	43.0	adult	las vegas, nevada, usa
+116904	38.0	adult	san antonio, texas, usa
+116931	24.0	young	ann arbor, michigan, usa
+117092	53.0	adult	mississauga, ontario, canada
+117111	30.0	young	toronto, ontario, canada
+117115	28.0	young	vancouver, washington,
+117132	66.0	adult	st louis, missouri, usa
+117255	29.0	young	charlotte, north carolina, usa
+117384	29.0	young	some other, planet, far away...
+117539	30.0	young	rock hill, south carolina, usa
+117594	26.0	young	moline, illinois, usa
+117700	39.0	adult	toronto, ontario, canada
+117873	50.0	adult	evanston, illinois, usa
+117925	40.0	adult	santa ana, california, usa
+118135	29.0	young	porto, porto, portugal
+118275	24.0	young	legionowo, woj. mazowieckie, poland
+118320	29.0	young	calgary, alberta, canada
+118434	23.0	young	darwin, northern territory, australia
+118489	31.0	young	potomac falls, virginia, usa
+118528	27.0	young	newton, massachusetts, usa
+118533	37.0	adult	owasso, oklahoma, usa
+118628	34.0	young	toronto, ontario, canada
+118659	37.0	adult	blacksburg, virginia, usa
+118677	46.0	adult	boise, idaho, usa
+118881	31.0	young	bolton, england, united kingdom
+119248	12.0	young	fpo, ap, usa
+119364	16.0	young	bothell, washington, usa
+119418	34.0	young	binghamton, new york, usa
+119505	32.0	young	rotterdam, , netherlands
+119575	30.0	young	north vancouver, british columbia, canada
+119594	33.0	young	winnipeg, manitoba, canada
+119631	46.0	adult	madison, wisconsin, usa
+119654	27.0	young	lethbridge, alberta, canada
+119725	24.0	young	wokingham, berkshire, united kingdom
+119858	53.0	adult	centennial, colorado, usa
+120080	32.0	young	preston, lancashire, england, united kingdom
+120082	47.0	adult	vancouver, british columbia, canada
+120093	59.0	adult	merrick, acworth, new york, georgia, usa
+120155	42.0	adult	long beach, mississippi, usa
+120178	59.0	adult	olympia, washington, usa
+120181	36.0	adult	london, england, united kingdom
+120283	22.0	young	houston, texas, usa
+120332	41.0	adult	parthenay, deux-sèvres, france
+120333	35.0	adult	lexington, kentucky, usa
+120396	46.0	adult	boyce, virginia, usa
+120548	39.0	adult	ourense, ourense, spain
+120565	38.0	adult	singapore, n/a, singapore
+120610	24.0	young	doncaster, south yorkshire, united kingdom
+120696	31.0	young	san bernardino, california, usa
+120735	44.0	adult	chicago, illinois, usa
+120807	43.0	adult	corrales, new mexico, usa
+120828	27.0	young	munster, indiana, usa
+120873	59.0	adult	los angeles, california, usa
+120908	27.0	young	boston, massachusetts, usa
+121083	38.0	adult	monessen, pennsylvania, usa
+121166	55.0	adult	modesto, california, usa
+121170	30.0	young	arlington, virginia, usa
+121251	41.0	adult	galt, california, usa
+121594	63.0	adult	columbia, south carolina, usa
+121606	23.0	young	petaling jaya, selangor, malaysia
+121817	38.0	adult	ballston spa, new york, usa
+121941	57.0	adult	covington, washington, usa
+121986	54.0	adult	atlanta, georgia, usa
+122045	54.0	adult	oud beijerland, zuid holland, netherlands
+122096	32.0	young	vancouver, ,
+122321	23.0	young	jacksonville, north carolina, usa
+122386	31.0	young	manistee, michigan, usa
+122418	37.0	adult	gastonia, north carolina, usa
+122429	48.0	adult	kamuela, hawaii, usa
+122440	29.0	young	vancouver, british columbia, canada
+122506	27.0	young	coralville, iowa, usa
+122542	33.0	young	des moines, iowa, usa
+122671	32.0	young	fort huachuca, arizona, usa
+122716	30.0	young	tucson, ,
+122782	38.0	adult	juneau, alaska, usa
+122793	46.0	adult	omemee, ontario, canada
+122801	38.0	adult	elm grove, wisconsin, usa
+122867	56.0	adult	rochester, new york, usa
+123056	32.0	young	halifax, nova scotia, canada
+123094	45.0	adult	morrisville, north carolina, usa
+123143	28.0	young	lisboa, lisboa, portugal
+123154	19.0	young	terrytown, louisiana, usa
+123160	30.0	young	san antonio, ,
+123203	29.0	young	philadelphia, pennsylvania, usa
+123215	27.0	young	carmichael, california, usa
+123228	61.0	adult	spanaway, washington, usa
+123257	20.0	young	circleville, ohio, usa
+123298	19.0	young	portland, connecticut, usa
+123460	31.0	young	brea, california, usa
+123468	42.0	adult	toronto, ontario, canada
+123510	65.0	adult	westminster, colorado, usa
+123608	17.0	young	los banos, california, usa
+123625	22.0	young	geelong, victoria, australia
+123649	27.0	young	altamonte springs, florida, usa
+123676	36.0	adult	hollister, california, usa
+123732	45.0	adult	minnetonka, minnesota, usa
+123744	25.0	young	newark, delaware, usa
+123790	25.0	young	mount vernon, new york, usa
+123883	18.0	young	topeka, kansas, usa
+123981	46.0	adult	phoenix, arizona, usa
+123988	32.0	young	amarillo, texas, usa
+124078	25.0	young	muskegon, michigan, usa
+124079	24.0	young	prince george, british columbia, canada
+124175	42.0	adult	st. cloud, minnesota, usa
+124207	27.0	young	new orleans, louisiana, usa
+124298	25.0	young	stockton, california, usa
+124310	53.0	adult	salem, south carolina, usa
+124363	36.0	adult	tallahassee, florida, usa
+124474	53.0	adult	canon city, colorado, usa
+124597	38.0	adult	brights grove, ontario, canada
+124688	23.0	young	hertfordshire, england, united kingdom
+124720	36.0	adult	baltimore, maryland, usa
+124747	43.0	adult	derby, kansas, usa
+124874	32.0	young	warren, new jersey, usa
+124876	23.0	young	redford, michigan, usa
+124888	25.0	young	mataró, barcelona, spain
+124983	32.0	young	amarillo, texas, usa
+124989	46.0	adult	old orchard beach, maine, usa
+125039	27.0	young	lafayette, indiana, usa
+125063	44.0	adult	vancouver, british columbia, canada
+125171	29.0	young	abington, massachusetts, usa
+125203	18.0	young	montreal, quebec, canada
+125216	28.0	young	fayetteville, north carolina, usa
+125217	18.0	young	calexico, california, usa
+125287	40.0	adult	atlanta, georgia, usa
+125411	43.0	adult	louisville, kentucky, usa
+125519	40.0	adult	irvine, california, usa
+125538	35.0	adult	kingston, ontario, canada
+125692	28.0	young	elmira, new york, usa
+125701	38.0	adult	anchorage, alaska, usa
+125736	17.0	young	atlanta, georgia, usa
+125774	36.0	adult	tehran, tehran, iran
+125798	25.0	young	london, england, united kingdom
+125808	32.0	young	zürich, zürich, switzerland
+126053	16.0	young	harrodsburg, kentucky, usa
+126196	36.0	adult	wilmington, delaware, usa
+126232	29.0	young	branchville, new jersey, usa
+126240	51.0	adult	marietta, georgia, usa
+126296	41.0	adult	ramsey, huntingdon, cambridgeshire, united kingdom
+126388	26.0	young	kernersville, north carolina, usa
+126395	28.0	young	arkansas, arkansas, usa
+126492	31.0	young	westmont, illinois, usa
+126604	27.0	young	north reading, massachusetts, usa
+126693	33.0	young	newmarket, ontario, canada
+126697	30.0	young	hershey, pennsylvania, usa
+126726	34.0	young	stone mountain, georgia, usa
+126736	38.0	adult	fulton, missouri, usa
+126803	47.0	adult	cambridge, illinois, usa
+126814	32.0	young	west chester, ohio, usa
+126824	24.0	young	o`fallon, illinois, usa
+126827	30.0	young	uxbridge, middlesex, united kingdom
+126860	28.0	young	portland, oregon, usa
+127024	57.0	adult	toronto, ontario, canada
+127049	31.0	young	knoxville, tennessee, usa
+127113	39.0	adult	chicago, illinois, usa
+127131	42.0	adult	stopsley, bedfordshire, united kingdom
+127171	36.0	adult	cincinnati, ohio, usa
+127190	57.0	adult	jasper, indiana, usa
+127203	20.0	young	reading, pennsylvania, usa
+127233	29.0	young	marietta, georgia, usa
+127359	33.0	young	beaverton, oregon, usa
+127384	32.0	young	gainesville, texas, usa
+127432	22.0	young	greenback, tennessee, usa
+127438	58.0	adult	zephyrhills, florida, usa
+127481	45.0	adult	thunder bay, ontario, canada
+127621	41.0	adult	kill devil hills, north carolina, usa
+127648	42.0	adult	victoria, british columbia, canada
+127782	36.0	adult	hudson, massachusetts, usa
+127893	32.0	young	washington, dc, usa
+127914	43.0	adult	anchorage, alaska, usa
+128033	47.0	adult	gilchrist, oregon, usa
+128040	35.0	adult	toledo, ohio, usa
+128045	41.0	adult	clearwater, florida, usa
+128060	36.0	adult	denton, texas, usa
+128085	40.0	adult	durham, north carolina, usa
+128122	37.0	adult	lithia springs, georgia, usa
+128208	34.0	young	san antonio, texas, usa
+128257	26.0	young	worcester, massachusetts, usa
+128325	43.0	adult	toledo, ohio, usa
+128331	24.0	young	chittenango, new york, usa
+128406	31.0	young	columbia, missouri, usa
+128434	24.0	young	oak park, illinois, usa
+128622	23.0	young	tinley park, illinois, usa
+128696	34.0	young	southampton, england, united kingdom
+128732	31.0	young	north dighton, massachusetts, usa
+128790	31.0	young	southampton, england, united kingdom
+128835	60.0	adult	bellingham, washington, usa
+128915	43.0	adult	ridgeland, south carolina, usa
+128962	18.0	young	calgary, alberta, canada
+129008	44.0	adult	rapid city, south dakota, usa
+129074	51.0	adult	marietta, georgia, usa
+129084	39.0	adult	boise, idaho, usa
+129338	24.0	young	apache junction, arizona, usa
+129358	36.0	adult	highland, california, usa
+129373	54.0	adult	mercer island, ,
+129393	27.0	young	espoo, uusimaa, finland
+129465	33.0	young	durham, north carolina, usa
+129474	50.0	adult	fife. wa, ,
+129489	24.0	young	vancouver, british columbia, canada
+129503	40.0	adult	lisboa, n/a, portugal
+129690	34.0	young	valley stream, new york, usa
+129716	30.0	young	tallahassee, florida, usa
+129851	35.0	adult	philadelphia, pennsylvania, usa
+129883	23.0	young	portland, oregon, usa
+130166	69.0	adult	st. charles, missouri, usa
+130168	62.0	adult	calgary, alberta, canada
+130258	27.0	young	meshoppen, pennsylvania, usa
+130438	38.0	adult	yarmouth, nova scotia, canada
+130474	33.0	young	nashville, tennessee, usa
+130482	54.0	adult	earth, , universe
+130543	22.0	young	surrey, british columbia, canada
+130581	18.0	young	griswold, iowa, usa
+130636	20.0	young	swartz creek, michigan, usa
+130658	90.0	adult	montreal, ,
+130705	29.0	young	sydney, new south wales, australia
+130792	36.0	adult	lefkosia, n/a, cyprus
+130837	32.0	young	toronto, ontario, canada
+130847	35.0	adult	russellville, arkansas, usa
+130866	44.0	adult	savannah, georgia, usa
+130950	32.0	young	jersey city, new jersey, usa
+130978	14.0	young	hoffman estates, illinois, usa
+131027	31.0	young	portland, oregon, usa
+131032	36.0	adult	west blocton, alabama, usa
+131046	26.0	young	ellington, connecticut, usa
+131099	39.0	adult	nottingham, england, united kingdom
+131126	31.0	young	barcelona, catalunya, spain
+131154	18.0	young	soddy-daisy, tennessee, usa
+131182	32.0	young	mobile, alabama, usa
+131202	22.0	young	salem, massachusetts, usa
+131238	15.0	young	bismarck, north dakota, usa
+131363	20.0	young	flekkefjord, vest-agder, norway
+131437	21.0	young	auckland, auckland, new zealand
+131510	31.0	young	luxembourg, _, luxembourg
+131594	47.0	adult	citrus heights, california, usa
+131597	41.0	adult	cypress, california, usa
+131622	51.0	adult	two rivers, wisconsin, usa
+131686	27.0	young	chemainus, british columbia, canada
+131855	31.0	young	farnborough, hampshire, united kingdom
+132083	47.0	adult	tazewell, virginia, usa
+132171	54.0	adult	milltown, wisconsin, usa
+132188	55.0	adult	bloomer, ,
+132282	23.0	young	birmingham, alabama, usa
+132290	32.0	young	raleigh, , usa
+132375	58.0	adult	denver, colorado, usa
+132382	40.0	adult	grosse pointe farms, michigan, usa
+132392	38.0	adult	claremont, california, usa
+132572	45.0	adult	dartmouth, nova scotia, canada
+132663	44.0	adult	newport beach, california, usa
+132716	61.0	adult	kekaha, hawaii, usa
+132786	42.0	adult	boulder, colorado, usa
+132836	57.0	adult	west palm beach, florida, usa
+132851	43.0	adult	torrance, california, usa
+132901	24.0	young	pooler, georgia, usa
+132909	35.0	adult	stacy, minnesota, usa
+132930	29.0	young	wokingham, england, united kingdom
+133166	23.0	young	ottawa, ontario, canada
+133258	49.0	adult	bloomington, illinois, usa
+133284	41.0	adult	atlanta, georgia, usa
+133296	23.0	young	ormond beach, florida, usa
+133416	25.0	young	jacksons point, ontario, canada
+133418	32.0	young	plano, texas, usa
+133571	39.0	adult	olney, maryland, usa
+133689	29.0	young	calgary, alberta, canada
+133706	30.0	young	palmyra, western australia, australia
+133738	28.0	young	indianapolis, indiana, usa
+133747	28.0	young	gaithersburg, maryland, usa
+133905	34.0	young	sacramento, california, usa
+133935	28.0	young	north arlington, new jersey, usa
+134005	34.0	young	santa rosa, california, usa
+134029	46.0	adult	weaverville, north carolina, usa
+134225	25.0	young	omaha, nebraska, usa
+134247	26.0	young	winfield, illinois, usa
+134311	23.0	young	barstow, california, usa
+134347	26.0	young	cincinnati, ohio, usa
+134403	18.0	young	san francsico, california, usa
+134434	25.0	young	barcelona, barcelona, spain
+134508	55.0	adult	ottawa, ontario, canada
+134556	28.0	young	santander, cantabria, spain
+134684	28.0	young	fort collins, colorado, usa
+134761	26.0	young	waco, texas, usa
+134784	27.0	young	chicago, illinois, usa
+134837	28.0	young	kuala lumpur, wilayah persekutuan, malaysia
+134900	39.0	adult	spring, texas, usa
+134948	43.0	adult	west liberty, kentucky, usa
+135045	29.0	young	spring, texas, usa
+135265	32.0	young	groton, connecticut, usa
+135329	40.0	adult	paget, n/a, bermuda
+135351	23.0	young	greenwood, south carolina, usa
+135360	39.0	adult	albuquerque, new mexico, usa
+135367	37.0	adult	braunschweig, niedersachsen, germany
+135398	40.0	adult	alexandria, kentucky, usa
+135411	34.0	young	rockaway, ,
+135458	24.0	young	ottawa, ontario, canada
+135653	21.0	young	tampa, florida, usa
+135673	26.0	young	hafnarfjordur, reykjavik, iceland
+135703	32.0	young	fredericton, new brunswick, canada
+135736	54.0	adult	los angeles, california, usa
+135753	55.0	adult	baker city, oregon, usa
+135768	46.0	adult	reno, nevada, usa
+135776	32.0	young	allston, massachusetts, usa
+135799	50.0	adult	detroit, michigan, usa
+135869	46.0	adult	gibsonia, pennsylvania, usa
+135996	33.0	young	gatineau, quebec, canada
+136011	37.0	adult	rancho cordova, california, usa
+136071	44.0	adult	normal, illinois, usa
+136136	32.0	young	seattle, washington, usa
+136193	40.0	adult	los angeles, california, usa
+136205	39.0	adult	crest hill, illinois, usa
+136237	34.0	young	calgary, alberta, canada
+136240	20.0	young	travelers rest, south carolina, usa
+136252	33.0	young	santa fe, new mexico, usa
+136291	23.0	young	lexington, kentucky, usa
+136313	27.0	young	portland, oregon, usa
+136326	42.0	adult	shingle springs, california, usa
+136348	51.0	adult	oceanside, new york, usa
+136396	34.0	young	warren, ohio, usa
+136491	18.0	young	rio rancho, new mexico, usa
+136561	37.0	adult	mesa, arizona, usa
+136735	57.0	adult	lakeland, tennessee, usa
+136747	31.0	young	marcellus, michigan, usa
+136829	33.0	young	fredericton, new brunswick, canada
+137190	31.0	young	rennes, bretagne, france
+137222	26.0	young	brandon, florida, usa
+137336	26.0	young	longview, washington, usa
+137434	45.0	adult	pekin, illinois, usa
+137437	26.0	young	sevilla, sevilla, spain
+137587	28.0	young	toronto, ontario, canada
+137589	35.0	adult	enterprise, oregon, usa
+137620	36.0	adult	east point, georgia, usa
+137627	37.0	adult	braidwood, illinois, usa
+137688	46.0	adult	medford, new york, usa
+137742	24.0	young	santo domingo, distrito nacional, dominican republic
+137803	27.0	young	kaltern/caldaro (bz), trentino alto adige, italy
+138010	31.0	young	somerville, massachusetts, usa
+138018	35.0	adult	dallas, texas, usa
+138073	31.0	young	glasgow, scotland, united kingdom
+138097	35.0	adult	winter park, florida, usa
+138124	24.0	young	swindon, wiltshire, united kingdom
+138138	39.0	adult	bridgeport, connecticut, usa
+138176	35.0	adult	lansdale, pennsylvania, usa
+138189	37.0	adult	saint paul, minnesota, usa
+138198	37.0	adult	edmonton, alberta, canada
+138239	40.0	adult	tulsa, oklahoma, usa
+138307	24.0	young	quantico, virginia, usa
+138379	51.0	adult	anchorage, alaska, usa
+138441	34.0	young	merrimack, new hampshire, usa
+138515	36.0	adult	japser, florida, usa
+138543	21.0	young	mesquite, texas, usa
+138578	38.0	adult	cape girardeau, missouri, usa
+138602	36.0	adult	bremerton, washington, usa
+138674	26.0	young	chicago, illinois, usa
+138826	61.0	adult	new castle, delaware, usa
+138844	40.0	adult	winnipeg, manitoba, canada
+138849	35.0	adult	bethlehem, pennsylvania, usa
+138906	37.0	adult	st. hubert, quebec, canada
+138955	52.0	adult	albuquerque, new mexico, usa
+138995	47.0	adult	keyser, west virginia, usa
+139070	30.0	young	raleigh, north carolina, usa
+139126	27.0	young	honolulu, hawaii, usa
+139141	35.0	adult	oakland, california, usa
+139206	52.0	adult	elk grove, california, usa
+139287	32.0	young	cincinnati, ohio, usa
+139359	36.0	adult	fort myers, florida, usa
+139387	30.0	young	hamilton, ontario, canada
+139462	30.0	young	bewdley, worcestershire, united kingdom
+139467	53.0	adult	norfolk, virginia, usa
+139548	30.0	young	marietta, georgia, usa
+139586	33.0	young	chicago, illinois, usa
+139706	20.0	young	fairfax, virginia, usa
+139742	36.0	adult	toronto, ontario, canada
+139828	49.0	adult	juneau, , usa
+139913	54.0	adult	monett, missouri, usa
+140036	35.0	adult	milford, michigan, usa
+140069	29.0	young	victoria, british columbia, canada
+140080	35.0	adult	braunschweig, niedersachsen, germany
+140087	32.0	young	porto, porto, portugal
+140167	26.0	young	sacramento, california, usa
+140223	27.0	young	somerville, massachusetts, usa
+140255	21.0	young	orlando, florida, usa
+140294	31.0	young	albert lea, minnesota, usa
+140340	42.0	adult	zeeland, michigan,
+140410	26.0	young	st. louis, missouri, usa
+140451	38.0	adult	birmingham, alabama, usa
+140555	31.0	young	vancouver, british columbia, canada
+140662	30.0	young	portland, oregon, usa
+140763	34.0	young	portland, oregon, usa
+140863	32.0	young	bonn, nordrhein-westfalen, germany
+140879	36.0	adult	duesseldorf, nordrhein-westfalen, germany
+141010	35.0	adult	puyallup, washington, usa
+141065	76.0	adult	abbotsford, british columbia, canada
+141070	20.0	young	asheville, north carolina, usa
+141089	22.0	young	atlanta, georgia, usa
+141109	28.0	young	lisboa, lisboa, portugal
+141309	27.0	young	saskatoon, saskatchewan, canada
+141310	21.0	young	arlington, texas, usa
+141491	47.0	adult	westminster, maryland, usa
+141493	44.0	adult	dove canyon, california, usa
+141511	30.0	young	framingham, massachusetts, usa
+141600	35.0	adult	dallas, texas, usa
+141819	34.0	young	perth, western australia, australia
+141888	19.0	young	naples, florida, usa
+141901	43.0	adult	christchurch, canterbury, new zealand
+141902	51.0	adult	newport news, virginia, usa
+141958	41.0	adult	oslo, oslo, norway
+142005	46.0	adult	athens, alabama, usa
+142062	41.0	adult	san jose, california, usa
+142121	33.0	young	waipahu, hawaii, usa
+142143	32.0	young	melbourne, victoria, australia
+142212	64.0	adult	fairfield, connecticut, usa
+142253	16.0	young	kentfield, california, usa
+142256	52.0	adult	winfield, alberta, canada
+142398	39.0	adult	elgin, illinois, usa
+142524	36.0	adult	detroit, michigan, usa
+142565	61.0	adult	sanger, texas, usa
+142584	21.0	young	hot springs, arkansas, usa
+142600	59.0	adult	waipah, hawaii, usa
+142671	59.0	adult	montrose, colorado, usa
+142672	30.0	young	london, ontario, canada
+142680	26.0	young	chicago, illinois, usa
+142715	35.0	adult	wasilla, alaska, usa
+142745	38.0	adult	kyoto, kyoto, japan
+142801	17.0	young	manhattan, kansas, usa
+142823	29.0	young	san diego, california, australia
+143009	30.0	young	west salem, ohio, usa
+143011	32.0	young	calgary, alberta, canada
+143103	34.0	young	bremerhaven, bremen, germany
+143134	27.0	young	marion, arkansas, usa
+143163	26.0	young	weaverville, california, usa
+143175	28.0	young	blythewood, south carolina, usa
+143253	27.0	young	dyersburg, tennessee, usa
+143294	42.0	adult	st. louis, missouri, usa
+143302	31.0	young	vallejo, california,
+143415	50.0	adult	bellingham, washington, usa
+143427	24.0	young	savannah, georgia, usa
+143497	36.0	adult	oakland, california, usa
+143715	32.0	young	chicago, illinois, usa
+143792	25.0	young	nottingham, england, united kingdom
+143809	21.0	young	evanston, illinois, usa
+143837	28.0	young	san antonio, texas, usa
+143875	29.0	young	albuquerque, new mexico, usa
+143909	26.0	young	wuppertal, nordrhein-westfalen, germany
+143964	26.0	young	chardon, ohio, usa
+143965	31.0	young	glenview, illinois, usa
+143968	39.0	adult	wesley chapel, florida, usa
+144038	49.0	adult	columbia, missouri, usa
+144062	16.0	young	stow, massachusetts, usa
+144194	21.0	young	magnolia, new jersey, usa
+144223	20.0	young	east hartford, connecticut, usa
+144229	25.0	young	edmonton, alberta, canada
+144241	33.0	young	vancouver, washington, usa
+144314	43.0	adult	monroe, washington, usa
+144455	40.0	adult	summerville, south carolina, usa
+144478	39.0	adult	galveston, texas, usa
+144516	41.0	adult	norman, oklahoma, usa
+144531	37.0	adult	pleasanton, california, usa
+144555	37.0	adult	northbrook, illinois, usa
+144707	23.0	young	tucson, arizona, usa
+144727	45.0	adult	chesapeake, virginia, usa
+144925	32.0	young	morro bay, california, usa
+144953	49.0	adult	monroe, new york, usa
+144997	31.0	young	keene, new hampshire, usa
+145003	34.0	young	new york, new york, usa
+145109	45.0	adult	barcelona, barcelona, spain
+145165	38.0	adult	sydney, new south wales, australia
+145543	28.0	young	aston, pennsylvania, usa
+145614	41.0	adult	st. clairsville, ohio, usa
+145619	36.0	adult	middletown, connecticut, usa
+145644	24.0	young	miri, sarawak, malaysia
+145737	40.0	adult	elmhurst, illinois, usa
+145861	39.0	adult	rochester, new york, usa
+145959	42.0	adult	sault ste. marie, ontario,
+146078	42.0	adult	augusta, georgia,
+146083	29.0	young	madison, alabama, usa
+146175	27.0	young	orlando, florida, usa
+146207	36.0	adult	lubbock, texas, usa
+146230	49.0	adult	bourbonnais, ,
+146266	48.0	adult	tuscola, illinois, usa
+146298	25.0	young	strasbourg, alsace, france
+146345	47.0	adult	seattle, washington, usa
+146386	14.0	young	palmdale, california, usa
+146421	44.0	adult	spotswood, victoria, australia
+146564	43.0	adult	bardstown, kentucky, usa
+146573	45.0	adult	tucson, arizona, usa
+146932	30.0	young	miami, florida, usa
+147045	28.0	young	saint paul, minnesota, usa
+147141	21.0	young	portland, oregon, usa
+147166	38.0	adult	london, england, united kingdom
+147224	41.0	adult	mechanicsburg, pennsylvania, usa
+147307	48.0	adult	larkspur, colorado, usa
+147420	53.0	adult	cassadaga, new york, usa
+147451	37.0	adult	herne bay, england, united kingdom
+147676	50.0	adult	greensburg, pennsylvania, usa
+147678	36.0	adult	austin, texas, usa
+147686	34.0	young	farmingdale, new york, usa
+147752	27.0	young	downers grove, illinois, usa
+147803	64.0	adult	birmingham, england, united kingdom
+147839	47.0	adult	mokena, illinois, usa
+147851	22.0	young	buffalo, texas, usa
+147900	32.0	young	pocomoke city, maryland, usa
+148121	34.0	young	atlanta, georgia, usa
+148124	26.0	young	somerville, massachusetts, usa
+148142	21.0	young	kent, england, united kingdom
+148157	43.0	adult	durham, north carolina, usa
+148191	42.0	adult	portland, oregon, usa
+148199	50.0	adult	toronto, ontario, canada
+148263	34.0	young	washington, illinois, usa
+148314	29.0	young	calgary, alberta, canada
+148344	79.0	adult	concord, ohio, usa
+148590	49.0	adult	thunder bay, ontario, canada
+148662	25.0	young	taft, california, usa
+148744	67.0	adult	campbellsport, wisconsin, usa
+148798	54.0	adult	webster, florida, usa
+148898	24.0	young	holiday, florida, usa
+148934	31.0	young	brooklyn, new york, usa
+148962	54.0	adult	collegeville, pennsylvania, usa
+148966	35.0	adult	barstow, california, usa
+149069	30.0	young	struthers, ohio, usa
+149071	49.0	adult	nekoosa, wisconsin, usa
+149084	32.0	young	germantown, maryland, usa
+149140	44.0	adult	brockport, new york, usa
+149259	49.0	adult	staten island, new york, usa
+149483	25.0	young	houston, texas, usa
+149690	35.0	adult	logan city, queensland, australia
+149843	60.0	adult	tacoma, washington, usa
+149907	42.0	adult	hendersonville, north carolina, usa
+149908	29.0	young	hull, england, united kingdom
+149934	44.0	adult	chicago, illinois, usa
+150124	30.0	young	york, nebraska, usa
+150498	38.0	adult	cumberland, maryland, usa
+150554	15.0	young	roanoke, virginia, usa
+150561	33.0	young	bodegraven, zuid-holland, netherlands
+150587	61.0	adult	iowa city, iowa, usa
+150657	26.0	young	catskill, new york, usa
+150661	36.0	adult	scottsdale, arizona, usa
+150663	24.0	young	nightsky, oregon, usa
+150762	29.0	young	barcelona, barcelona, spain
+150767	56.0	adult	bethany, connecticut, usa
+150890	19.0	young	decorah, iowa, usa
+150896	30.0	young	vancouver, washington, usa
+150966	37.0	adult	plainfield, illinois, usa
+150968	47.0	adult	manchester, new hampshire, usa
+150979	34.0	young	greencastle, pennsylvania, usa
+151043	20.0	young	nacogdoches, texas, usa
+151098	38.0	adult	appalachia, virginia, usa
+151107	39.0	adult	minneapolis, minnesota, usa
+151122	42.0	adult	olympia, washington, usa
+151262	24.0	young	port neches, texas, usa
+151503	33.0	young	fairbanks, alaska, usa
+151537	33.0	young	dalton, georgia, usa
+151589	56.0	adult	portland, oregon, usa
+151780	26.0	young	topeka, kansas, usa
+151800	25.0	young	saint charles, missouri, usa
+151991	39.0	adult	zeist, utrecht, netherlands
+152016	29.0	young	easthampton, massachusetts, usa
+152036	47.0	adult	yankton, south dakota, usa
+152099	14.0	young	wickenburg, arizona, usa
+152136	31.0	young	breckenridge, colorado, usa
+152186	33.0	young	windsor, ontario, canada
+152206	16.0	young	waxahachie, texas, usa
+152309	71.0	adult	chicago, illinois, usa
+152409	33.0	young	phoenixville, pennsylvania, usa
+152428	26.0	young	christchurch, canterbury, new zealand
+152435	40.0	adult	indianapolis, indiana, usa
+152483	18.0	young	braga, braga, portugal
+152579	22.0	young	kota kinabalu, sabah, malaysia
+152605	34.0	young	tulsa, oklahoma, usa
+152645	28.0	young	chicago, illinois, usa
+152651	24.0	young	plattsburgh, new york, usa
+152742	38.0	adult	ypsilanti, michigan, usa
+152942	31.0	young	kingsburg, california, usa
+152946	25.0	young	lisbon, lisbon, portugal
+153042	35.0	adult	ann arbor, michigan, usa
+153054	20.0	young	cambridge, massachusetts, usa
+153091	26.0	young	setúbal, setúbal, portugal
+153174	55.0	adult	saint paul, minnesota, usa
+153211	28.0	young	toronto, ontario, canada
+153322	33.0	young	york, ,
+153361	44.0	adult	jacksonville, arkansas, usa
+153513	31.0	young	little rock, arkansas, usa
+153653	50.0	adult	rapid city, south dakota, usa
+153662	44.0	adult	ft. stewart, georgia, usa
+153718	27.0	young	round lake, illinois, usa
+153719	49.0	adult	clarendon, texas, usa
+153723	31.0	young	fresno, california,
+153797	31.0	young	tulsa, oklahoma, usa
+154021	34.0	young	figueira da foz, coimbra, portugal
+154070	38.0	adult	wellman, iowa, usa
+154126	48.0	adult	merritt island, florida, usa
+154176	31.0	young	copenhagen, n/a, denmark
+154182	36.0	adult	new waverly, texas, usa
+154354	31.0	young	eatontown, new jersey, usa
+154529	37.0	adult	fishers, indiana, usa
+154543	29.0	young	san francisco, california, usa
+154553	23.0	young	duluth, minnesota, usa
+154675	29.0	young	alhambra, california, usa
+154730	42.0	adult	encinitas, california, usa
+154781	62.0	adult	boydton, virginia, usa
+154844	32.0	young	sharon hill, pennsylvania, usa
+154944	33.0	young	colony, kansas, usa
+154975	29.0	young	dallas, texas, usa
+154992	40.0	adult	maryland heights, missouri, usa
+155000	53.0	adult	fogelsville, pennsylvania, usa
+155141	31.0	young	knoxville, tennessee, usa
+155147	60.0	adult	seattle, washington, usa
+155219	29.0	young	stamford, connecticut, usa
+155343	26.0	young	kuala lumpur, n/a, malaysia
+155376	20.0	young	naperville, illinois, usa
+155444	51.0	adult	port st. john, florida, usa
+155495	26.0	young	hood river, oregon, usa
+155580	61.0	adult	fairport, new york, usa
+155680	22.0	young	lisbon, ., portugal
+155807	54.0	adult	santa barbara, california, usa
+155989	39.0	adult	punta gorda, florida, usa
+156150	36.0	adult	howell, new jersey, usa
+156163	54.0	adult	los angeles, california, usa
+156214	59.0	adult	new bern, north carolina, usa
+156269	53.0	adult	chicago, illinois, usa
+156300	49.0	adult	pinon hills, california, usa
+156342	31.0	young	bay area, california, usa
+156467	38.0	adult	waltham, massachusetts, usa
+156483	57.0	adult	charleston, west virginia, usa
+156510	50.0	adult	surrey, british columbia, canada
+156534	26.0	young	whitehaven, england, united kingdom
+156584	55.0	adult	hobart, tasmania, australia
+156706	19.0	young	bellevue, nebraska, usa
+156837	39.0	adult	buxton, england, united kingdom
+157083	55.0	adult	marmora, new jersey, usa
+157127	26.0	young	vine grove, kentucky, usa
+157163	37.0	adult	slatington, pennsylvania, usa
+157247	48.0	adult	deventer, overijssel, netherlands
+157252	43.0	adult	newburgh, new york, usa
+157273	37.0	adult	dripping springs, texas, usa
+157281	44.0	adult	jacksonville, florida, usa
+157380	34.0	young	longview, texas, usa
+157655	45.0	adult	sydney, new south wales, australia
+157799	42.0	adult	heemstede, noord holland, netherlands
+157811	34.0	young	kissimmee, florida, usa
+158033	24.0	young	riverside, california, usa
+158034	35.0	adult	sunrise, florida, usa
+158103	56.0	adult	trumbull, connecticut, usa
+158226	26.0	young	oslo, oslo, norway
+158254	28.0	young	asheville, north carolina, usa
+158385	32.0	young	n/a, ohio, usa
+158506	52.0	adult	woodland hills, california, usa
+158606	72.0	adult	dunedin, florida, usa
+158774	34.0	young	harrison, new jersey, usa
+158846	54.0	adult	sagle, idaho, usa
+158984	42.0	adult	atlanta, georgia, usa
+159004	35.0	adult	cincinnati, ohio, usa
+159033	46.0	adult	taneytown, maryland, usa
+159137	42.0	adult	waban, massachusetts, usa
+159283	66.0	adult	nuneaton, england, united kingdom
+159506	28.0	young	portland, oregon, usa
+159720	31.0	young	winnipeg, manitoba, canada
+159732	47.0	adult	watchung, new jersey, usa
+159754	60.0	adult	niceville, florida, usa
+159822	37.0	adult	aptos, california, usa
+159834	19.0	young	las vegas, nevada, usa
+159858	37.0	adult	atlantic beach, florida, usa
+159860	43.0	adult	wheaton, illinois, usa
+159863	60.0	adult	bury st edmunds, suffolk, united kingdom
+159946	38.0	adult	san marcos, texas, usa
+160180	57.0	adult	tenino, washington, usa
+160295	38.0	adult	portland, oregon, usa
+160344	31.0	young	newtown, pennsylvania, usa
+160378	19.0	young	binghamton, new york, usa
+160393	46.0	adult	union, missouri, usa
+160401	30.0	young	akron, ohio, usa
+160434	29.0	young	san francisco, california, usa
+160548	22.0	young	orlando, ,
+160558	28.0	young	hooksett, new hampshire, usa
+160574	27.0	young	saint michael, minnesota, usa
+160681	28.0	young	niles, michigan, usa
+160735	39.0	adult	blaine, minnesota, usa
+160819	43.0	adult	miami, florida, usa
+160994	65.0	adult	norwalk, california, usa
+161037	32.0	young	milton, ,
+161039	30.0	young	fredericton, new brunswick, canada
+161041	24.0	young	lisbon, n/a, portugal
+161200	43.0	adult	catonsville, maryland, usa
+161234	41.0	adult	millersville, maryland, usa
+161252	57.0	adult	north kingstown, rhode island, usa
+161265	44.0	adult	annapolis, maryland, usa
+161299	41.0	adult	covina, california, usa
+161348	17.0	young	palmdale, california, usa
+161391	27.0	young	burlington, vermont, usa
+161467	41.0	adult	shelbyville, indiana, usa
+161476	26.0	young	halifax, nova scotia, canada
+161533	27.0	young	miami, florida, usa
+161662	32.0	young	west des moines, iowa, usa
+161677	26.0	young	rochester, new york, usa
+161752	58.0	adult	mesa, arizona, usa
+161755	26.0	young	durham, north carolina, usa
+161831	33.0	young	florissant, missouri, usa
+161880	31.0	young	norfolk, virginia, usa
+161882	49.0	adult	lasalle, ontario, canada
+161903	43.0	adult	clearwater, kansas, usa
+161936	53.0	adult	gisborne, victoria, australia
+161974	25.0	young	center rutland, vermont, usa
+162019	19.0	young	east moline, illinois, usa
+162052	51.0	adult	danville, virginia, usa
+162121	31.0	young	san anselmo, california, usa
+162155	57.0	adult	federal way, washington, usa
+162219	42.0	adult	ottawa, ontario, canada
+162311	22.0	young	largo, florida, usa
+162376	23.0	young	lynn, massachusetts, usa
+162380	28.0	young	halifax, nova scotia, canada
+162538	49.0	adult	janesville, wisconsin, usa
+162562	29.0	young	omaha, nebraska, usa
+162662	30.0	young	saskatoon, saskatchewan, canada
+162671	19.0	young	yarmouth, nova scotia, canada
+162738	35.0	adult	waterford, michigan, usa
+162762	25.0	young	cleveland, ohio, usa
+162780	31.0	young	rock island, tennessee, usa
+162840	52.0	adult	wray, colorado, usa
+162886	29.0	young	lisbon, lisbon, portugal
+163169	27.0	young	shepherdsville, kentucky, usa
+163194	57.0	adult	west linn, ,
+163202	26.0	young	los angeles, california, usa
+163302	23.0	young	cainta, rizal, philippines
+163307	24.0	young	tulsa, oklahoma, usa
+163319	34.0	young	günzburg, bayern, germany
+163326	28.0	young	gum spring, virginia, usa
+163335	30.0	young	bowling green, ohio, usa
+163358	21.0	young	toronto, ontario, canada
+163419	33.0	young	tübingen, baden-württemberg, germany
+163467	28.0	young	meridian, mississippi, usa
+163488	24.0	young	salem, ohio, usa
+163534	37.0	adult	northampton, england, united kingdom
+163570	50.0	adult	lincoln, new brunswick, canada
+163579	58.0	adult	petaluma, california, usa
+163600	17.0	young	burbank, california, usa
+163676	59.0	adult	roanoke, virginia, usa
+163759	37.0	adult	abertillery, wales, united kingdom
+163761	37.0	adult	abertillery, wales, united kingdom
+163796	53.0	adult	kempton, pennsylvania, usa
+163804	43.0	adult	bonaire, georgia, usa
+163851	26.0	young	phoenix, arizona, usa
+163973	46.0	adult	são paulo, são paulo, brazil
+164096	29.0	young	lisboa, lisboa, portugal
+164105	28.0	young	nashua, new hampshire, usa
+164323	31.0	young	delta, british columbia, canada
+164480	44.0	adult	bronx, new york, usa
+164492	46.0	adult	miami, florida, usa
+164533	46.0	adult	sitges, barcelona, spain
+164581	30.0	young	costa da caparica, ,
+164584	52.0	adult	manchester, new hampshire, usa
+164675	55.0	adult	portland, oregon, usa
+164870	28.0	young	manzanares el real, madrid, spain
+164926	25.0	young	ann arbor, michigan, usa
+165073	44.0	adult	birmingham, england, united kingdom
+165183	60.0	adult	tulsa, oklahoma,
+165232	23.0	young	saint albans, west virginia, usa
+165267	27.0	young	north bergen, new jersey, usa
+165268	73.0	adult	madras, oregon, usa
+165308	33.0	young	new berlin, wisconsin, usa
+165319	28.0	young	tucson, arizona, usa
+165512	28.0	young	chester, cheshire, united kingdom
+165516	26.0	young	mesa, arizona, usa
+165576	22.0	young	landenberg, pennsylvania, usa
+165669	45.0	adult	kitchener, ontario, canada
+165806	57.0	adult	cardiff, wales, united kingdom
+165866	27.0	young	ashville, alabama, usa
+166017	38.0	adult	chicago, illinois, usa
+166030	33.0	young	st charles, illinois, usa
+166123	32.0	young	cortez, colorado, usa
+166141	34.0	young	richmond, surrey, united kingdom
+166327	66.0	adult	tigard, ,
+166391	60.0	adult	hanover, pennsylvania, usa
+166409	63.0	adult	richmond, virginia, usa
+166492	19.0	young	manassas, virginia, usa
+166596	57.0	adult	greenwood, british columbia, canada
+166646	30.0	young	redding, california, usa
+166753	34.0	young	lawrenceville, georgia, usa
+166828	29.0	young	nashua, new hampshire, usa
+166830	24.0	young	ionia, michigan, usa
+166922	26.0	young	london, england, united kingdom
+167189	43.0	adult	coburg, oregon, usa
+167272	57.0	adult	fountain, colorado, usa
+167327	29.0	young	kaiserslautern, rheinland-pfalz, germany
+167349	33.0	young	keller, texas, usa
+167389	13.0	young	barneveld, new york, usa
+167471	29.0	young	milton, ontario, canada
+167478	28.0	young	perth, western australia, australia
+167494	20.0	young	redwood city, california, usa
+167507	21.0	young	cardiff, wales, united kingdom
+167517	25.0	young	roma, lazio, italy
+167521	23.0	young	lingfield, england, united kingdom
+167556	33.0	young	west hollywood, california, usa
+167587	22.0	young	anaheim hills, ,
+167611	36.0	adult	cleethorpes, england, united kingdom
+167614	46.0	adult	seattle, washington, usa
+167678	35.0	adult	belton, tx, usa
+167722	43.0	adult	grand prairie, texas, usa
+167746	32.0	young	charlestown, massachusetts, usa
+167782	20.0	young	orlando, florida, usa
+167800	57.0	adult	olive branch, mississippi, usa
+167812	38.0	adult	vancouver, washington, usa
+167844	37.0	adult	houston, texas, usa
+168016	39.0	adult	lakewood, california, usa
+168029	15.0	young	lexington, kentucky, usa
+168047	28.0	young	oxford, connecticut, usa
+168144	46.0	adult	oceanside, california, usa
+168216	47.0	adult	calgary, alberta, canada
+168245	37.0	adult	delisle, saskatchewan, canada
+168387	32.0	young	frankston, victoria, australia
+168464	11.0	young	antioch, illinois, usa
+168500	30.0	young	lancaster, pennsylvania, usa
+168642	24.0	young	seattle, washington, usa
+168805	54.0	adult	ridgway, colorado, usa
+168816	35.0	adult	santa clara, california, usa
+168954	29.0	young	manhattan, kansas, usa
+168971	49.0	adult	athabasca, alberta, canada
+168999	28.0	young	oshkosh, wisconsin, usa
+169006	27.0	young	rothesay, new brunswick, canada
+169057	50.0	adult	westlake, ohio, usa
+169192	35.0	adult	knoxville, tennessee, usa
+169233	27.0	young	chicago, illinois, usa
+169249	43.0	adult	colorado springs, colorado, usa
+169403	43.0	adult	marietta, georgia, usa
+169465	49.0	adult	baltimore, maryland, usa
+169492	55.0	adult	south berwick, maine, usa
+169600	28.0	young	lisboa, miraflores, portugal
+169682	26.0	young	minneapolis, minnesota, usa
+169692	22.0	young	edinburgh, scotland, united kingdom
+169699	40.0	adult	vadnais heights, minnesota, usa
+169727	23.0	young	shah alam, selangor, malaysia
+169779	36.0	adult	st. charles, missouri, usa
+169781	21.0	young	portland, oregon, usa
+169824	35.0	adult	denver, california, usa
+170077	58.0	adult	muskegon, michigan, usa
+170154	31.0	young	lisboa, lisboa, portugal
+170184	51.0	adult	melton mowbray, england, united kingdom
+170227	33.0	young	stevenage, england, united kingdom
+170264	23.0	young	clinton township, michigan, usa
+170401	54.0	adult	surrey, british columbia, canada
+170415	30.0	young	tacoma, washington, usa
+170499	26.0	young	wadsworth, ohio, usa
+170518	61.0	adult	gaithersburg, maryland, usa
+170522	48.0	adult	saskatoon, saskatchewan, canada
+170527	40.0	adult	cooper city, florida, usa
+170575	32.0	young	bethlehem, pennsylvania, usa
+170595	34.0	young	maiden, north carolina, usa
+170724	43.0	adult	burbank, california, usa
+170742	41.0	adult	o`fallon, missouri, usa
+170762	60.0	adult	lansing, michigan, usa
+170792	38.0	adult	oswego, new york, usa
+170850	57.0	adult	bethel, ,
+170861	44.0	adult	hopkinton, massachusetts, usa
+170947	35.0	adult	sheldon, iowa, usa
+170966	36.0	adult	port mcneill, british columbia, canada
+171007	38.0	adult	alamogordo, new mexico, usa
+171011	13.0	young	pipe creek, texas, usa
+171045	44.0	adult	foster city, ,
+171050	41.0	adult	corydon, indiana, usa
+171078	43.0	adult	langley, british columbia, canada
+171082	36.0	adult	vancouver, washington, usa
+171118	47.0	adult	toronto, ontario, canada
+171295	27.0	young	silver spring, maryland, usa
+171389	26.0	young	tampere, pirkanmaa, finland
+171444	36.0	adult	carlsbad, california, usa
+171445	37.0	adult	berkeley, california, usa
+171475	44.0	adult	mentor, ohio, usa
+171602	37.0	adult	bainbridge island, washington, usa
+171638	50.0	adult	trout creek, montana, usa
+171818	31.0	young	sacramento, california, usa
+171904	28.0	young	urduliz, bizkaia, spain
+171968	23.0	young	irving, texas, usa
+171986	47.0	adult	sandhurst, england, united kingdom
+172010	21.0	young	shreveport, louisiana, usa
+172030	30.0	young	rainsville, alabama, usa
+172061	25.0	young	portland, oregon, usa
+172091	58.0	adult	cherry creek, new york, usa
+172119	28.0	young	alexandria, virginia, usa
+172128	40.0	adult	raleigh, north carolina, usa
+172180	36.0	adult	bristol, england, united kingdom
+172192	36.0	adult	ann arbor, michigan, usa
+172203	45.0	adult	sandy, utah, usa
+172331	27.0	young	salem, oregon, usa
+172374	20.0	young	san bernardino, california, usa
+172512	25.0	young	louisville, kentucky, usa
+172613	39.0	adult	pforzheim, baden-wuerttemberg, germany
+172676	29.0	young	long beach, california, usa
+172700	33.0	young	portland, oregon, usa
+172742	44.0	adult	astoria, oregon, usa
+172760	29.0	young	san antonio, texas, usa
+173111	36.0	adult	west columbia, south carolina, usa
+173131	25.0	young	sydney, new south wales, australia
+173225	34.0	young	galion, ohio, usa
+173291	29.0	young	greensboro, north carolina, usa
+173415	31.0	young	chicago, illinois, usa
+173481	69.0	adult	arlington, texas, usa
+173486	45.0	adult	citronelle, alabama, usa
+173511	37.0	adult	pine beach, new jersey, usa
+173517	35.0	adult	eliot, maine, usa
+173650	27.0	young	edmonton, alberta, canada
+173679	27.0	young	regensburg, bavaria, germany
+173684	15.0	young	chula vista, california, usa
+173773	36.0	adult	springfield, illinois, usa
+173835	53.0	adult	manchester, missouri, usa
+173860	48.0	adult	chicago, illinois, usa
+174034	50.0	adult	surrey, british columbia, canada
+174062	38.0	adult	kelseyville, california, usa
+174092	34.0	young	holybourne, england, united kingdom
+174151	34.0	young	carrollton, georgia, usa
+174195	26.0	young	whitehorse, yukon territory, canada
+174216	36.0	adult	hamilton, ohio, usa
+174304	26.0	young	st. louis, missouri, usa
+174322	36.0	adult	bagshot, england, united kingdom
+174326	38.0	adult	winnipeg, manitoba, canada
+174367	53.0	adult	holden, massachusetts, usa
+174375	31.0	young	norman, oklahoma, usa
+174428	37.0	adult	morrisville, north carolina, usa
+174503	20.0	young	stirling, ontario, canada
+174625	32.0	young	houston, texas,
+174633	31.0	young	nashville, tennessee, usa
+174692	59.0	adult	lagrange, ,
+174700	47.0	adult	toronto, ontario, canada
+174738	43.0	adult	elkhart, indiana, usa
+174791	38.0	adult	long beach, california, usa
+174827	46.0	adult	lexington, kentucky, usa
+174834	59.0	adult	portland, oregon, usa
+174851	43.0	adult	missoula, montana, usa
+174914	33.0	young	perth, western australia, australia
+174918	59.0	adult	minneapolis, minnesota, usa
+175003	33.0	young	round rock, texas, usa
+175052	57.0	adult	chicago, illinois, usa
+175070	31.0	young	brandon, mississippi, usa
+175100	55.0	adult	walled lake, ,
+175101	61.0	adult	tampa, florida, usa
+175271	55.0	adult	bellevue, idaho, usa
+175287	32.0	young	roanoke, virginia, usa
+175463	55.0	adult	cambridge, illinois, usa
+175536	27.0	young	dresden, sachsen, germany
+175636	46.0	adult	san antonio, texas, usa
+175794	32.0	young	rockford, illinois, usa
+175978	27.0	young	somewhere, new jersey, usa
+176094	22.0	young	pittsburgh, pennsylvania, usa
+176214	34.0	young	springdale, arkansas, usa
+176256	32.0	young	andrews, indiana, usa
+176348	33.0	young	louisville, kentucky, usa
+176459	30.0	young	brossard, quebec, canada
+176576	23.0	young	houston, texas, usa
+176597	34.0	young	madison, wisconsin, usa
+176656	42.0	adult	georgetown, delaware, usa
+176667	23.0	young	minot, north dakota, usa
+176875	31.0	young	tampere, pirkanmaa, finland
+176887	30.0	young	surrey, england, united kingdom
+176902	25.0	young	o`fallon, missouri, usa
+176903	24.0	young	irving, texas, usa
+177040	27.0	young	cicero, new york, usa
+177072	47.0	adult	moberly, missouri, usa
+177090	37.0	adult	ashland, missouri, usa
+177091	36.0	adult	forest grove, oregon, usa
+177186	42.0	adult	charleston, south carolina, usa
+177195	20.0	young	bayside, new york, usa
+177233	23.0	young	austin, texas, usa
+177237	25.0	young	warrnambool, victoria, australia
+177277	30.0	young	plymouth, england, united kingdom
+177284	30.0	young	colorado springs, colorado, usa
+177295	41.0	adult	haslett, michigan, usa
+177349	33.0	young	kingston, washington, usa
+177375	42.0	adult	w.m., pennsylvania, usa
+177432	33.0	young	wichita, kansas, usa
+177458	29.0	young	ottawa, ontario, canada
+177492	25.0	young	sullivan, missouri, usa
+177569	52.0	adult	port orchard, washington, usa
+177590	49.0	adult	green bay, wisconsin, usa
+177690	27.0	young	nottingham, maryland, usa
+177862	33.0	young	high river, alberta, canada
+177876	46.0	adult	adrian, michigan, usa
+178035	81.0	adult	pembroke, , canada
+178079	55.0	adult	north las vegas, nevada, usa
+178130	45.0	adult	auburn, washington, usa
+178151	58.0	adult	lake elsinore, california, usa
+178223	34.0	young	sioux falls, south dakota, usa
+178240	49.0	adult	olive branch, mississippi, usa
+178322	66.0	adult	nevada city, california, usa
+178356	26.0	young	miami, florida, usa
+178458	66.0	adult	cheriton, ,
+178587	56.0	adult	napa, california, usa
+178667	34.0	young	freehold, new jersey, usa
+178733	43.0	adult	nicholasville, kentucky, usa
+178797	29.0	young	porto, porto, portugal
+178920	31.0	young	san francisco, california, usa
+179075	82.0	adult	hampton, , usa
+179118	28.0	young	west lafayette, indiana, usa
+179288	50.0	adult	russell, massachusetts, usa
+179327	18.0	young	franklin, tennessee, usa
+179433	42.0	adult	raleigh, north carolina, usa
+179501	23.0	young	minot, north dakota, usa
+179532	24.0	young	somerville, massachusetts, usa
+179591	57.0	adult	stamford, connecticut, usa
+179688	56.0	adult	warren, new jersey, usa
+179718	39.0	adult	leroy, ,
+179733	26.0	young	greenville, texas, usa
+179734	26.0	young	greenville, texas, usa
+179739	42.0	adult	aurora, ontario, canada
+179744	26.0	young	manchester, connecticut, usa
+179772	37.0	adult	high river, alberta, canada
+179791	22.0	young	sydney, new south wales, australia
+179826	22.0	young	oldham, england, united kingdom
+179857	41.0	adult	pozzolengo, lombardy, italy
+179885	31.0	young	highland village, texas, usa
+179978	28.0	young	perry, new york, usa
+180042	63.0	adult	thornton, ontario, canada
+180348	40.0	adult	fredericksburg, virginia, usa
+180378	38.0	adult	calgary, alberta, canada
+180495	80.0	adult	millville, new jersey, usa
+180651	54.0	adult	coventry, england, united kingdom
+180801	36.0	adult	quakertown, pennsylvania, usa
+180840	33.0	young	riverside, california, usa
+180925	26.0	young	ottawa, ontario, canada
+181076	53.0	adult	stony plain, alberta, canada
+181077	35.0	adult	rosebud, alberta, canada
+181165	39.0	adult	hayward, california, usa
+181176	43.0	adult	st. louis, missouri, usa
+181212	32.0	young	roswell, georgia, usa
+181436	30.0	young	los angeles, ,
+181473	14.0	young	santa cruz, california, usa
+181687	29.0	young	austin, texas, usa
+181691	26.0	young	chicago, illinois, usa
+181714	28.0	young	boulder, colorado, usa
+181736	32.0	young	west chester, pennsylvania, usa
+181796	33.0	young	grand blanc, michigan, usa
+181896	53.0	adult	redwood city, california, usa
+181948	47.0	adult	elk grove, california, usa
+181956	21.0	young	browns, illinois, usa
+181995	25.0	young	saint symphorien, haineut, belgium
+182053	30.0	young	london, ontario, canada
+182088	21.0	young	vienna, vienna, austria
+182180	30.0	young	saylorsburg, pennsylvania, usa
+182202	20.0	young	black hawk, south dakota, usa
+182275	29.0	young	mississauga, ontario, canada
+182334	31.0	young	somerville, massachusetts, usa
+182393	35.0	adult	the center of, my own little world, usa
+182403	35.0	adult	memphis, tennessee, usa
+182459	28.0	young	fort wayne, indiana, usa
+182506	40.0	adult	orlando, florida, usa
+182527	62.0	adult	pekin, illinois, usa
+182599	35.0	adult	montréal, quebec, canada
+182746	44.0	adult	jacksonville, florida, usa
+182838	26.0	young	cumberland, maryland, usa
+182847	40.0	adult	snohomish, washington, usa
+182931	32.0	young	waterloo, ontario, canada
+182969	36.0	adult	minneapolis, minnesota, usa
+182993	40.0	adult	carneys point, new jersey, usa
+183061	30.0	young	manchester, connecticut, usa
+183088	43.0	adult	arlington, virginia, usa
+183101	15.0	young	kingsport, tennessee, usa
+183178	35.0	adult	madison, wisconsin, usa
+183187	48.0	adult	williamsport, pennsylvania, usa
+183196	33.0	young	peoria, illinois, usa
+183277	38.0	adult	asheville, north carolina, usa
+183347	35.0	adult	ft. meade, maryland, usa
+183436	24.0	young	secane, pennsylvania, usa
+183572	29.0	young	charlestown, massachusetts, usa
+183740	28.0	young	ventura, california, usa
+183753	26.0	young	sydney, new south wales, australia
+183883	35.0	adult	washington, dc, usa
+183952	68.0	adult	alexandria, louisiana, usa
+183958	57.0	adult	pambula, new south wales, australia
+183963	27.0	young	edmonton, alberta, canada
+183995	49.0	adult	columbus (grandview heights), ohio, usa
+184121	37.0	adult	new freedom, pennsylvania, usa
+184202	32.0	young	spokane, washington, usa
+184279	29.0	young	san angelo, texas, usa
+184299	31.0	young	omaha, nebraska, usa
+184354	36.0	adult	lincoln, nebraska, usa
+184401	55.0	adult	olympia, washington, united state
+184424	44.0	adult	dayton, ohio, usa
+184465	33.0	young	louisville, kentucky, usa
+184513	61.0	adult	navarre, florida, usa
+184532	28.0	young	des moines, iowa, usa
+184562	49.0	adult	ottawa, ontario, canada
+184684	24.0	young	everett, washington, usa
+184789	34.0	young	vancouver, british columbia, canada
+184890	32.0	young	glenview, illinois, usa
+184904	22.0	young	chicago, illinois, usa
+184918	35.0	adult	fredericton, new brunswick, canada
+184990	27.0	young	cacém, lisboa, portugal
+185011	42.0	adult	mountain brook, alabama, usa
+185071	33.0	young	doylestown, pennsylvania, usa
+185087	41.0	adult	slatington, pennsylvania, usa
+185140	29.0	young	kuching, , malaysia
+185147	33.0	young	canaan, new york, usa
+185154	50.0	adult	bethlehem, pennsylvania, usa
+185176	37.0	adult	dayton, ohio, usa
+185233	31.0	young	winnemucca, nevada, usa
+185254	30.0	young	deleon, texas, usa
+185275	32.0	young	seattle, washington, usa
+185296	51.0	adult	mechanicsville, maryland, usa
+185450	35.0	adult	cantonment, florida, usa
+185468	40.0	adult	whitehall, new york, usa
+185497	26.0	young	garland, texas, usa
+185514	32.0	young	golden bay, takaka, new zealand
+185671	38.0	adult	houston, texas, usa
+185722	24.0	young	long beach, california, usa
+185771	39.0	adult	alexandria, virginia, usa
+186032	36.0	adult	sandy, oregon, usa
+186039	24.0	young	tehran, tehran, iran
+186527	37.0	adult	richmond, vermont, usa
+186547	55.0	adult	apex, north carolina, usa
+186570	28.0	young	rantoul, illinois, usa
+186762	18.0	young	mcclelland, iowa, usa
+186784	17.0	young	louisville, kentucky, usa
+186837	39.0	adult	schofield, wisconsin, usa
+186848	31.0	young	madison, wisconsin, usa
+186899	24.0	young	moore, oklahoma, usa
+187145	65.0	adult	grapeview, washington, usa
+187170	33.0	young	chesapeake, virginia, usa
+187410	100.0	adult	kansas city, n/a, usa
+187425	12.0	young	san francisco, california, usa
+187463	56.0	adult	east greenwich, rhode island, usa
+187517	28.0	young	brooklyn, new york, usa
+187520	29.0	young	hull, england, united kingdom
+187613	19.0	young	olympia, washington, usa
+187624	34.0	young	mountlake terrace, washington, usa
+187747	22.0	young	charlestown, massachusetts, usa
+187762	24.0	young	rapid city, south dakota, usa
+187763	33.0	young	nyack, new york, usa
+187801	47.0	adult	barcelona, catalunya, spain
+187822	37.0	adult	el dorado hills, california, usa
+187835	50.0	adult	west bloomfield, michigan, usa
+187863	33.0	young	greenwood, south carolina, usa
+187904	35.0	adult	pegram, tennessee, usa
+187981	23.0	young	melbourne, victoria, australia
+187990	34.0	young	palmdale, california, usa
+188027	44.0	adult	saint francis, minnesota, usa
+188106	41.0	adult	las vegas, nevada, usa
+188273	22.0	young	hawthorne, new jersey, usa
+188280	53.0	adult	richmond, virginia, usa
+188369	25.0	young	hong kong, n/a, hong kong
+188379	51.0	adult	kannapolis, north carolina, usa
+188483	37.0	adult	vermilion, ohio, usa
+188484	24.0	young	derby, england, united kingdom
+188513	44.0	adult	brookfield, wisconsin, usa
+188518	33.0	young	mountain view, california, usa
+188583	22.0	young	thunder bay, ontario, canada
+188589	20.0	young	klang, selangor, malaysia
+188659	61.0	adult	orange, connecticut, usa
+188661	32.0	young	kinderhook, new york, usa
+188676	38.0	adult	eastern san fernando valley, california, usa
+188799	23.0	young	redding, california, usa
+188951	24.0	young	valdosta, georgia, usa
+189080	28.0	young	hoxie, arkansas, usa
+189104	26.0	young	oceanside, california, usa
+189115	28.0	young	st. louis, missouri, usa
+189139	40.0	adult	lake country, british columbia, canada
+189151	60.0	adult	albuquerque, new mexico, usa
+189320	39.0	adult	lansing, michigan, usa
+189334	49.0	adult	ottawa, ontario, canada
+189392	26.0	young	madison, wisconsin, usa
+189474	41.0	adult	plano, texas, usa
+189516	37.0	adult	colorado springs, colorado, usa
+189558	55.0	adult	catlettsburg, kentucky, usa
+189678	43.0	adult	stamford, connecticut, usa
+189747	33.0	young	vancouver, british columbia, canada
+189855	33.0	young	austin, texas, usa
+190080	29.0	young	spartanburg, south carolina, usa
+190350	34.0	young	portland, oregon, usa
+190374	38.0	adult	kamloops, british columbia, canada
+190409	51.0	adult	concord twp., ohio, usa
+190422	35.0	adult	glendale, california, usa
+190448	39.0	adult	highland hts., ohio, usa
+190459	40.0	adult	schertz, texas, usa
+190533	33.0	young	lethbridge, alberta, canada
+190708	43.0	adult	ramona, california, usa
+190741	52.0	adult	corpus christi, texas, usa
+190885	38.0	adult	philadelphia, pennsylvania, usa
+190923	45.0	adult	burlington, vermont, usa
+190925	51.0	adult	hobe sound, florida, usa
+191165	36.0	adult	glendora, california, usa
+191166	21.0	young	laporte, indiana, usa
+191188	80.0	adult	oakland, california, usa
+191523	41.0	adult	madison, indiana, usa
+191548	44.0	adult	payson, utah, usa
+191560	59.0	adult	falls church, virginia, usa
+191575	30.0	young	st.catharines, ontario, canada
+191638	44.0	adult	bettendorf, ,
+191716	49.0	adult	tatamagouche, nova scotia, canada
+191761	50.0	adult	buellton, , usa
+191775	64.0	adult	federal way, washington, usa
+191841	33.0	young	portland, oregon, usa
+191875	25.0	young	topeka, kansas, usa
+191883	27.0	young	mount airy, north carolina, usa
+192093	46.0	adult	lake worth, florida, usa
+192119	39.0	adult	occoquan, virginia, usa
+192176	58.0	adult	portland, oregon, usa
+192185	52.0	adult	des moines, iowa, usa
+192211	45.0	adult	grove city, ohio, usa
+192244	26.0	young	astoria, new york, usa
+192353	26.0	young	las vegas, nevada, usa
+192428	34.0	young	leeds, alabama, usa
+192460	28.0	young	petaling jaya, selangor, malaysia
+192479	43.0	adult	phoenix, arizona, usa
+192710	53.0	adult	ponte vedra, florida, usa
+192727	50.0	adult	houston, texas, usa
+192733	59.0	adult	dayton, ohio, usa
+193131	28.0	young	dublin, n/a, ireland
+193412	36.0	adult	studio city, california, usa
+193458	40.0	adult	toronto, ontario, canada
+193469	29.0	young	umatilla, oregon, usa
+193499	41.0	adult	deland, florida, usa
+193529	51.0	adult	florissant, missouri, usa
+193560	37.0	adult	coalville, england, united kingdom
+193612	30.0	young	vancouver, washington, usa
+193676	27.0	young	waterford, new york, usa
+193740	17.0	young	maryville, tennessee, usa
+193750	49.0	adult	pasadena,maryland, maryland, usa
+193769	59.0	adult	goose creek, south carolina, usa
+193798	33.0	young	largo, florida, usa
+193966	35.0	adult	cottonwood, california, usa
+194027	63.0	adult	sechelt, british columbia, canada
+194172	54.0	adult	mountain park, georgia,
+194273	51.0	adult	north syracuse, new york, usa
+194287	23.0	young	new waverly, texas, usa
+194514	36.0	adult	melzo, lombardia, italy
+194600	51.0	adult	toronto, ontario, canada
+194605	41.0	adult	stroudsburg, pennsylvania, usa
+194606	63.0	adult	dania beach, florida, usa
+194614	33.0	young	littleton, colorado, usa
+194639	57.0	adult	philadelphia, pennsylvania, usa
+194646	50.0	adult	hove, england, united kingdom
+194669	46.0	adult	savannah, georgia, usa
+194877	30.0	young	rolling meadows, illinois, usa
+195008	29.0	young	vancouver, british columbia, canada
+195041	51.0	adult	cameron, illinois, usa
+195049	41.0	adult	florence, new jersey, usa
+195079	43.0	adult	omaha, nebraska, usa
+195100	52.0	adult	franklin, tennessee, usa
+195116	27.0	young	newcastle upon tyne, tyne & wear, united kingdom
+195182	47.0	adult	kansas city, missouri, usa
+195247	18.0	young	london, england, united kingdom
+195374	51.0	adult	navarre, florida, usa
+195386	53.0	adult	canyon country, california, usa
+195469	39.0	adult	congers, new york, usa
+195694	29.0	young	tucson, arizona, usa
+195770	31.0	young	sackville, new brunswick, canada
+195904	36.0	adult	ruby, south carolina, usa
+195943	17.0	young	aloha, oregon, usa
+196018	27.0	young	joliet, illinois, usa
+196047	55.0	adult	macomb, michigan, usa
+196050	68.0	adult	pittsburgh, pennsylvania, usa
+196052	36.0	adult	pittsburgh, pennsylvania, usa
+196053	35.0	adult	pittsburgh, pennsylvania, usa
+196077	28.0	young	disputanta, virginia, usa
+196085	47.0	adult	san antonio, texas, usa
+196106	34.0	young	west palm beach, florida, usa
+196108	34.0	young	seattle, washington, usa
+196137	36.0	adult	york, pennsylvania, usa
+196148	26.0	young	aylmer, québec, canada
+196149	29.0	young	lisburn, northern ireland, united kingdom
+196160	22.0	young	auburn, alabama, usa
+196191	18.0	young	warsaw, n/a, poland
+196228	40.0	adult	richmond, virginia, usa
+196253	34.0	young	eldersburg, maryland, usa
+196282	25.0	young	ozark, alabama, usa
+196317	60.0	adult	tucson, arizona, usa
+196466	30.0	young	king of prussia, pennsylvania, usa
+196502	38.0	adult	decatur, georgia, usa
+196621	58.0	adult	hallandale beach, florida, usa
+196738	39.0	adult	snellville, georgia, usa
+196886	30.0	young	taunton, massachusetts, usa
+196891	63.0	adult	quinton,, virginia, usa
+197293	26.0	young	paradise, newfoundland, canada
+197364	30.0	young	cumming, georgia, usa
+197410	31.0	young	stockholm, stockholm, sweden
+197424	42.0	adult	warren, ohio, usa
+197425	43.0	adult	london, england, united kingdom
+197502	26.0	young	thornton, colorado, usa
+197659	49.0	adult	indiana, pennsylvania, usa
+197664	37.0	adult	victor, new york, usa
+197727	16.0	young	cobourg, ontario, canada
+197775	21.0	young	iasi, iasi, romania
+197866	30.0	young	fairview park, ohio, usa
+197913	22.0	young	san jose, california, usa
+197997	29.0	young	burlington, wisconsin, usa
+198012	34.0	young	baltimore, maryland, usa
+198046	51.0	adult	milwaukee, wisconsin, usa
+198114	34.0	young	rochester, new york, usa
+198213	19.0	young	williamsburg/norfolk, virginia, usa
+198216	19.0	young	littleton, massachusetts, usa
+198507	58.0	adult	anderson, south carolina, usa
+198557	24.0	young	portland, oregon, usa
+198726	46.0	adult	brooklyn park, minnesota, usa
+198767	65.0	adult	sebring, florida, usa
+198781	43.0	adult	methuen, massachusetts, usa
+198840	24.0	young	los angeles, california, usa
+198930	21.0	young	mesquite, texas, usa
+198982	34.0	young	colchester, england, united kingdom
+198983	29.0	young	naperville, illinois, usa
+198996	62.0	adult	sierra vista, arizona, usa
+199092	50.0	adult	rotterdam, zuid-holland, netherlands
+199095	58.0	adult	kempner, texas, usa
+199178	57.0	adult	brighton, england, united kingdom
+199209	32.0	young	napa, california, usa
+199416	65.0	adult	houma, louisiana,
+199515	44.0	adult	la cienega, new mexico, usa
+200009	30.0	young	monte vista, ,
+200196	56.0	adult	la mirada, california, usa
+200226	39.0	adult	burlington, ontario, canada
+200252	32.0	young	midlothian, virginia, usa
+200323	19.0	young	beebeetown, iowa, usa
+200402	35.0	adult	campbell, california, usa
+200422	29.0	young	plainfield, illinois, usa
+200493	56.0	adult	anaheim, california, usa
+200568	48.0	adult	stillwater, minnesota, usa
+200585	18.0	young	porto alegre, rio grande do sul, brazil
+200643	21.0	young	austin, texas, usa
+200674	58.0	adult	pittsburg, missouri, usa
+200978	41.0	adult	culemborg, gelderland, netherlands
+200993	25.0	young	amadora, lisboa, portugal
+201017	36.0	adult	palmetto bay, florida, usa
+201042	34.0	young	birmingham, alabama, usa
+201141	27.0	young	ottawa, ontario, canada
+201290	35.0	adult	seixal, setúbal, portugal
+201323	20.0	young	new paltz, new york, usa
+201447	40.0	adult	springfield, virginia, usa
+201475	35.0	adult	dunlap, california, usa
+201526	25.0	young	vancouver, british columbia, canada
+201593	36.0	adult	savannah, georgia, usa
+201641	19.0	young	ottawa, ontario, canada
+201674	28.0	young	sellersville, pennsylvania, usa
+201677	29.0	young	hawthorne, new jersey, usa
+201684	24.0	young	austin, texas, usa
+201697	29.0	young	markham, ontario, canada
+201725	28.0	young	wexford, leinster, ireland
+201760	29.0	young	mitchell, indiana, usa
+201768	47.0	adult	fredericton, new brunswick, canada
+201776	22.0	young	saint john, new brunswick, canada
+201783	25.0	young	white haven, pennsylvania, usa
+201792	21.0	young	tacoma, washington, usa
+201829	33.0	young	longmont, colorado, usa
+202063	24.0	young	forest grove, oregon, usa
+202127	25.0	young	dodge center, minnesota, usa
+202147	28.0	young	elizabeth city, , usa
+202173	29.0	young	duisburg, nordrhein-westfalen, germany
+202182	24.0	young	st. charles, illinois, usa
+202195	36.0	adult	brown city, michigan, usa
+202212	29.0	young	edmonton, alberta, canada
+202277	54.0	adult	kennesaw, georgia, usa
+202324	50.0	adult	camarillo, california, usa
+202346	66.0	adult	cary, north carolina, usa
+202358	52.0	adult	setúbal, setúbal, portugal
+202381	53.0	adult	iowa city, iowa, usa
+202462	32.0	young	arlington, texas, usa
+202553	39.0	adult	los angeles, california, usa
+202711	30.0	young	westminster, texas, usa
+202885	62.0	adult	lacey, washington, usa
+202963	32.0	young	carrboro, north carolina, usa
+203017	32.0	young	minneapolis, minnesota, usa
+203044	40.0	adult	bloomington, indiana, usa
+203075	23.0	young	huntington beach, california, usa
+203161	38.0	adult	manville, rhode island, usa
+203240	32.0	young	st. louis, missouri, usa
+203280	28.0	young	melbourne, victoria, australia
+203380	38.0	adult	nuneaton, england, united kingdom
+203392	62.0	adult	honolulu, hawaii, usa
+203441	38.0	adult	crownsville, maryland, usa
+203506	18.0	young	rye brook, new york, usa
+203598	41.0	adult	battle creek, michigan, usa
+203603	37.0	adult	manila, metro manila, philippines
+203621	37.0	adult	weehawken, new jersey, usa
+203764	48.0	adult	petersburg, virginia, usa
+203799	54.0	adult	menasha, wisconsin, usa
+203844	40.0	adult	moncton, new brunswick, canada
+203900	30.0	young	portland, oregon, usa
+203910	16.0	young	manila, makati, phillipines
+203918	17.0	young	ahmedi, ahmedi, kuwait
+204167	30.0	young	watervliet, new york, usa
+204333	32.0	young	toledo, ohio, usa
+204359	40.0	adult	brooklyn, new york,
+204393	23.0	young	orlando, florida, usa
+204452	38.0	adult	manchester, missouri, usa
+204457	55.0	adult	hawthorne, new jersey, usa
+204470	60.0	adult	freehold, new jersey, usa
+204591	30.0	young	toronto, ontario, canada
+204619	13.0	young	chatham, new jersey, usa
+204622	24.0	young	conshohocken, pennsylvania, usa
+204660	63.0	adult	king of prussia, pennsylvania, usa
+204790	31.0	young	ayr, ontario, canada
+204864	47.0	adult	simi valley, california, usa
+204929	33.0	young	grand rapids, michigan, usa
+204946	47.0	adult	chesterfield, england, united kingdom
+204964	24.0	young	chicopee, massachusetts, usa
+205197	24.0	young	chalmette, louisiana, usa
+205281	37.0	adult	tonawanda, new york, usa
+205383	36.0	adult	hucknall, nottinghamshire, united kingdom
+205426	36.0	adult	seattle, washington, usa
+205473	32.0	young	ottawa, ontario, canada
+205487	36.0	adult	waltham, massachusetts, usa
+205554	16.0	young	east northport, new york, usa
+205735	26.0	young	mosinee, wisconsin, usa
+205765	27.0	young	minneapolis, minnesota, usa
+205843	37.0	adult	swanmore, england, united kingdom
+205919	25.0	young	fort worth, texas, usa
+205943	43.0	adult	boston, massachusetts, usa
+205963	56.0	adult	santa clara, california, usa
+205979	23.0	young	leeds, england, united kingdom
+205992	58.0	adult	bay city, michigan, usa
+206016	25.0	young	burnaby, british columbia, canada
+206058	23.0	young	pittsburgh, pennsylvania, usa
+206074	16.0	young	new britain, connecticut, usa
+206109	29.0	young	portland, oregon, usa
+206202	16.0	young	arlington heights, illinois, usa
+206219	19.0	young	oliva de plasencia, cáceres, spain
+206249	20.0	young	douglasville, georgia, usa
+206393	29.0	young	glendale, california, usa
+206438	24.0	young	katy, texas, usa
+206563	45.0	adult	pomfret center, connecticut, usa
+206567	33.0	young	new orleans, louisiana, usa
+206675	14.0	young	asheville, north carolina, usa
+206691	28.0	young	greenfield, indiana, usa
+206764	50.0	adult	renton, washington, usa
+206891	32.0	young	olive branch, mississippi, usa
+206944	26.0	young	camarillo, california, usa
+206959	32.0	young	niceville, florida, usa
+207134	50.0	adult	dallas, texas, usa
+207148	42.0	adult	san diego, california, usa
+207246	28.0	young	owensboro, kentucky, usa
+207259	38.0	adult	florence, oregon, usa
+207275	22.0	young	carlisle, cumbria, united kingdom
+207339	43.0	adult	wells, maine, usa
+207341	58.0	adult	ottawa, ontario, canada
+207349	25.0	young	seadrift, texas, usa
+207350	58.0	adult	warren, ohio, usa
+207385	58.0	adult	columbia, missouri, usa
+207494	42.0	adult	huntsville, alabama, usa
+207563	29.0	young	montgomery, alabama, usa
+207616	53.0	adult	choctaw, oklahoma,
+207782	28.0	young	midland, texas, usa
+207825	52.0	adult	fairbanks, alaska, usa
+207835	57.0	adult	houston, ,
+207924	50.0	adult	phila, pennsylvania, usa
+207965	46.0	adult	eugene, oregon, usa
+207971	53.0	adult	greenville, florida, usa
+208058	35.0	adult	rancho cucamonga, california, usa
+208112	32.0	young	southfield, michigan, usa
+208141	46.0	adult	jefferson, wisconsin, usa
+208147	41.0	adult	federal way, washington, usa
+208236	30.0	young	roseburg, oregon, usa
+208251	35.0	adult	alvin, texas, usa
+208367	29.0	young	vancouver, british columbia, canada
+208382	53.0	adult	fontana, california, usa
+208406	30.0	young	kansas city, missouri, usa
+208410	23.0	young	stevenage, england, united kingdom
+208415	37.0	adult	laguna hills, california, usa
+208555	12.0	young	oakland, new jersey, usa
+208600	16.0	young	torrance, california, usa
+208605	38.0	adult	cape neddick, maine, usa
+208620	54.0	adult	republic, missouri, usa
+208645	29.0	young	mt vernon, new york, usa
+208668	59.0	adult	umatilla, oregon, usa
+208700	35.0	adult	ann arbor, michigan, usa
+208788	23.0	young	mesa, arizona, usa
+208815	23.0	young	san diego, ca, usa
+208907	26.0	young	albuquerque, new mexico, usa
+208960	35.0	adult	pembroke, massachusetts, usa
+209059	26.0	young	temple hills, maryland, usa
+209156	48.0	adult	arlington heights, illinois, usa
+209160	32.0	young	ottawa, ontario, canada
+209229	35.0	adult	fairfax, ,
+209238	60.0	adult	pass christian, mississippi39571, usa
+209265	44.0	adult	seattle, washington, usa
+209373	37.0	adult	mountain view, california, usa
+209458	19.0	young	iowa city, iowa, usa
+209464	17.0	young	st-sauveur, quebec, canada
+209486	24.0	young	storm lake, iowa, usa
+209516	57.0	adult	felixstowe, suffolk, united kingdom
+209536	30.0	young	erith, kent, united kingdom
+209563	48.0	adult	indianapolis, indiana, usa
+209625	33.0	young	cambridge, massachusetts, usa
+209631	23.0	young	halifax, nova scotia, canada
+209684	33.0	young	westerville, ohio, usa
+209756	36.0	adult	sacramento, california, usa
+209817	27.0	young	pittsburgh, pennsylvania, usa
+209875	43.0	adult	crescent city, california, usa
+209985	45.0	adult	nottingham, england, united kingdom
+210035	24.0	young	cumberland, maryland, usa
+210077	55.0	adult	houston, texas, usa
+210097	54.0	adult	federal way, washington, usa
+210168	26.0	young	los angeles, california, usa
+210481	39.0	adult	merced, california, usa
+210485	35.0	adult	carmichael, california, usa
+210493	40.0	adult	knoxville, tennessee, usa
+210597	38.0	adult	lake winnebago, missouri, usa
+210685	25.0	young	medford, oregon, usa
+210717	42.0	adult	wantagh, new york, usa
+210791	25.0	young	belleville, illinois, usa
+210822	36.0	adult	new orleans, louisiana, usa
+210874	26.0	young	toronto, ontario, canada
+210921	35.0	adult	davis, california, usa
+210959	30.0	young	cliffwood, new jersey, usa
+211041	30.0	young	kitimat, british columbia, canada
+211152	33.0	young	ava, missouri, usa
+211176	29.0	young	los angeles, california, usa
+211231	21.0	young	prague, prague, czech republic
+211288	36.0	adult	seattle, washington, usa
+211303	43.0	adult	asheville, north carolina, usa
+211344	32.0	young	vienna, virginia, usa
+211351	42.0	adult	maysville, north carolina, usa
+211360	37.0	adult	dover-foxcroft, maine, usa
+211426	24.0	young	pueblo, colorado, usa
+211430	28.0	young	toronto, ontario, canada
+211770	23.0	young	glen ellyn, illinois, usa
+211919	38.0	adult	jacksonville, florida, usa
+211944	42.0	adult	gap, ,
+211961	40.0	adult	enschede, overijssel, netherlands
+212088	33.0	young	dresden, sachsen, germany
+212109	56.0	adult	blue hill, maine, usa
+212142	37.0	adult	warrenton, virginia, usa
+212252	41.0	adult	burbank, california, usa
+212328	34.0	young	killeen, texas, usa
+212385	18.0	young	bulacan, bulacan, philippines
+212411	25.0	young	deltona, florida, usa
+212467	62.0	adult	weimar, texas, usa
+212628	36.0	adult	horsham, pennsylvania, usa
+212631	57.0	adult	fruitland park, florida, usa
+212797	39.0	adult	cedar rapids, iowa, usa
+212849	59.0	adult	ft. lauderdale, florida, usa
+212859	61.0	adult	monroeville, pennsylvania, usa
+212923	34.0	young	minneapolis, minnesota, usa
+212965	43.0	adult	akron,, ohio, usa
+213119	20.0	young	vancouver, british columbia, canada
+213197	33.0	young	fremont, california, usa
+213255	32.0	young	lancaster, lancashire, united kingdom
+213312	47.0	adult	baltimore, maryland, usa
+213316	32.0	young	rotherham, england, united kingdom
+213369	38.0	adult	daytona beach, florida, usa
+213531	63.0	adult	bolingbrook, illinois, usa
+213628	31.0	young	springfield, ,
+213638	43.0	adult	zhadum, yedor, usa
+213641	37.0	adult	princeton, new jersey, usa
+213708	36.0	adult	madison, alabama, usa
+213760	32.0	young	omaha, nebraska, usa
+213839	43.0	adult	pekin, illinois, usa
+213851	41.0	adult	new braunfels, texas, usa
+214042	63.0	adult	burlington, ontario, canada
+214138	79.0	adult	lakeland,, florida, usa
+214212	78.0	adult	merlin, oregon, usa
+214244	23.0	young	duisburg, nordrhein-westfalen, germany
+214272	42.0	adult	paris, tennessee, usa
+214315	32.0	young	louisville, kentucky, usa
+214436	35.0	adult	middletown, connecticut, usa
+214686	41.0	adult	hillsborough, north carolina, usa
+214879	24.0	young	turku, varsinais-suomi, finland
+214920	35.0	adult	lleida, catalunya, spain
+215006	44.0	adult	seattle, washington, usa
+215071	29.0	young	block island, rhode island, usa
+215180	39.0	adult	hilliard, ohio, usa
+215256	34.0	young	sun valley, california, usa
+215359	57.0	adult	western springs, illinois, usa
+215421	57.0	adult	san francisco, california, usa
+215498	24.0	young	singapore, n/a, singapore
+215693	30.0	young	worcester, massachusetts, usa
+215942	24.0	young	toulouse, midi-pyrénées, france
+215986	28.0	young	fort worth, texas, usa
+215988	42.0	adult	lake oswego, oregon, usa
+216012	34.0	young	clevelad, ohio, usa
+216027	54.0	adult	manchester, michigan, usa
+216100	40.0	adult	lancaster, new hampshire, usa
+216151	54.0	adult	portland, ,
+216386	25.0	young	taylorsville, utah, usa
+216435	24.0	young	philadelphia, pennsylvania, usa
+216444	57.0	adult	nunspeet, gelderland, netherlands
+216466	29.0	young	castleton, vermont, usa
+216495	52.0	adult	oshkosh, wisconsin, usa
+216501	35.0	adult	nashville, georgia, usa
+216557	33.0	young	victoria, british columbia, canada
+216724	20.0	young	miami, florida, usa
+216781	55.0	adult	apopka, florida, usa
+216877	29.0	young	janesville, wisconsin, usa
+216955	33.0	young	quincy, massachusetts, usa
+217056	30.0	young	peoria, arizona, usa
+217106	55.0	adult	rock island, illinois, usa
+217107	34.0	young	pittsburgh, pennsylvania, usa
+217121	43.0	adult	frodsham, england, united kingdom
+217271	43.0	adult	colorado springs, colorado, usa
+217375	35.0	adult	st. petersburg, florida, usa
+217444	17.0	young	philadelphia, pennsylvania, usa
+217468	23.0	young	singapore, n/a, singapore
+217512	24.0	young	proctor, vermont, usa
+217513	38.0	adult	riverhead, new york, usa
+217516	56.0	adult	loudoun county, virginia, usa
+217673	34.0	young	boston, massachusetts, usa
+217740	37.0	adult	madrid, madrid, spain
+217811	37.0	adult	arlington, massachusetts, usa
+217986	35.0	adult	ypsilanti, michigan, usa
+218068	35.0	adult	west lafayette, indiana, usa
+218221	18.0	young	miri, sarawak, malaysia
+218240	35.0	adult	savage, minnesota, usa
+218411	45.0	adult	brighton, england, united kingdom
+218514	27.0	young	cambridge, massachusetts, usa
+218519	30.0	young	portland, oregon, usa
+218552	48.0	adult	san antonio, texas, usa
+218568	41.0	adult	byron, minnesota, usa
+218608	31.0	young	spartanburg, south carolina, usa
+218640	34.0	young	sacramento, california, usa
+218760	31.0	young	brunswick, maine, usa
+218844	41.0	adult	st. louis, missouri, usa
+218875	28.0	young	wilkes-barre, pennsylvania, usa
+218976	19.0	young	henderson, tennessee, usa
+219008	60.0	adult	halifax, nova scotia, canada
+219149	44.0	adult	san leandro, california, usa
+219208	26.0	young	tampere, pirkanmaa, finland
+219278	25.0	young	woodbridge, virginia, usa
+219420	29.0	young	mannheim, baden-wuerttemberg, germany
+219530	19.0	young	keene, new hampshire, usa
+219546	25.0	young	new albany, indiana, usa
+219597	59.0	adult	pottstown, pennsylvania, usa
+219671	35.0	adult	little rock, arkansas, usa
+219683	32.0	young	santa ana, california, usa
+219924	64.0	adult	st. louis, missouri, usa
+219951	19.0	young	wolverhampton, england, united kingdom
+219974	57.0	adult	danville, california, usa
+220240	34.0	young	roanoke, texas, usa
+220278	32.0	young	hammond, indiana, usa
+220314	39.0	adult	mosinee, wisconsin, usa
+220597	26.0	young	toronto, ontario, canada
+220608	32.0	young	pasadena, california, usa
+220664	28.0	young	burlington, vermont, usa
+220688	27.0	young	brookline, massachusetts, usa
+220867	25.0	young	adelaide, south australia, australia
+220911	29.0	young	palm desert, california, usa
+220931	23.0	young	danville, illinois, usa
+220945	36.0	adult	irving, texas, usa
+221008	40.0	adult	georgetown, texas, usa
+221040	29.0	young	montrose, california, usa
+221050	29.0	young	edmonds, washington, usa
+221186	41.0	adult	hunt valley, maryland, usa
+221232	21.0	young	rock hill, south carolina, usa
+221510	28.0	young	euless, texas, usa
+221543	46.0	adult	alta loma, california, usa
+221557	30.0	young	madison, ,
+221687	34.0	young	beach park, illinois, usa
+221732	26.0	young	columbia, missouri, usa
+221753	35.0	adult	hagerstown, maryland, usa
+221777	26.0	young	cuyahoga falls, ohio, usa
+221870	45.0	adult	oelwein, iowa, usa
+221948	36.0	adult	jacksonville, florida, usa
+222035	56.0	adult	bristol, connecticut, usa
+222050	45.0	adult	allen park, michigan, usa
+222152	78.0	adult	collegedale, tennessee, usa
+222204	42.0	adult	janesville, california, usa
+222207	26.0	young	london, ontario, canada
+222220	30.0	young	austin, texas, usa
+222372	54.0	adult	ottawa, ontario, canada
+222488	29.0	young	vaihingen an der enz, baden-wuerttemberg, germany
+222501	30.0	young	orlando, florida, usa
+222506	57.0	adult	vancouver, british columbia, canada
+222563	41.0	adult	griswold, connecticut, usa
+222614	59.0	adult	alameda, california, usa
+222677	49.0	adult	corvallis, oregon, usa
+222688	42.0	adult	philadelphia, pennsylvania, usa
+222743	36.0	adult	park forest, illinois, usa
+222788	23.0	young	boulder, colorado, usa
+222941	57.0	adult	las vegas, nevada, usa
+223078	47.0	adult	ware, england, united kingdom
+223132	49.0	adult	plano, illinois, usa
+223154	33.0	young	wilmington, north carolina, usa
+223156	31.0	young	springfield, illinois, usa
+223190	33.0	young	the woodlands, texas, usa
+223210	57.0	adult	rock hill, south carolina, usa
+223231	17.0	young	warsaw, n/a, poland
+223253	56.0	adult	laguna park, texas, usa
+223325	48.0	adult	louisville, kentucky, usa
+223402	36.0	adult	san carlos, california, usa
+223438	31.0	young	randolph, massachusetts, usa
+223461	38.0	adult	rockwall, texas, usa
+223554	35.0	adult	santee, california, usa
+223566	29.0	young	kansas city, missouri, usa
+223608	31.0	young	northville, michigan, usa
+223644	30.0	young	newmarket, ontario, canada
+223787	58.0	adult	fountain valley, california, usa
+223816	26.0	young	caruthersville, ,
+223872	37.0	adult	ogden, utah, usa
+223927	27.0	young	salinas, california, usa
+223953	29.0	young	vashon island, washington, usa
+223954	34.0	young	marina del rey, california, usa
+224146	35.0	adult	sarnia, ontario, canada
+224289	28.0	young	washington, north carolina, usa
+224308	57.0	adult	atlanta, georgia, usa
+224340	45.0	adult	kansas city, missouri, usa
+224342	42.0	adult	chester, virginia, usa
+224349	23.0	young	columbia, maryland, usa
+224435	24.0	young	warren, michigan, usa
+224479	55.0	adult	luray, virginia, usa
+224525	18.0	young	ploiesti, prahova, romania
+224626	30.0	young	broadway, north carolina, usa
+224768	41.0	adult	huntington beach, california, usa
+224809	61.0	adult	nashua, new hampshire, usa
+224904	27.0	young	trevose, pennsylvania, usa
+224923	24.0	young	cleveland, ohio, usa
+224927	38.0	adult	the woodlands, texas, usa
+224944	45.0	adult	houston, texas, usa
+225002	32.0	young	new york, new york, usa
+225066	38.0	adult	lansing, michigan, usa
+225078	46.0	adult	austin, texas, usa
+225087	51.0	adult	toronto, ontario, canada
+225191	18.0	young	princess anne, maryland, usa
+225199	54.0	adult	toronto, ontario, canada
+225379	24.0	young	halifax, nova scotia, canada
+225449	57.0	adult	goodyear, arizona, usa
+225595	37.0	adult	savannah, georgia, usa
+225610	28.0	young	oakland, california, usa
+225686	16.0	young	daly city, california, usa
+225810	56.0	adult	el cajon, california, usa
+225886	35.0	adult	ruma, illinois, usa
+225887	13.0	young	chicago, illinois, usa
+225938	46.0	adult	lancaster, california, usa
+225986	36.0	adult	watford, england, united kingdom
+225989	27.0	young	palmdale, california, usa
+225996	20.0	young	belton, texas, usa
+226006	35.0	adult	scott, arkansas, usa
+226205	48.0	adult	romeoville, illinois, usa
+226220	45.0	adult	baytown, texas, usa
+226349	18.0	young	cincinnati, , usa
+226393	24.0	young	willow street, pennsylvania, usa
+226462	33.0	young	lawrenceville, georgia, usa
+226482	21.0	young	singapore, n/a,
+226545	38.0	adult	mesa, arizona, usa
+226702	55.0	adult	allen, texas, usa
+226739	30.0	young	minneapolis, minnesota, usa
+226745	38.0	adult	humble, ,
+226772	37.0	adult	mundelein, illinois, usa
+226879	31.0	young	overland park, kansas, usa
+226965	47.0	adult	clemson, south carolina, usa
+226987	34.0	young	albuqerque, new mexico, usa
+227025	33.0	young	saskatoon, saskatchewan, canada
+227054	27.0	young	nampa, idaho, usa
+227097	37.0	adult	lynnwood, washington, usa
+227250	32.0	young	rhame, north dakota, usa
+227422	35.0	adult	savannah, georgia, usa
+227447	38.0	adult	kelseyville, california, usa
+227520	33.0	young	san jose, california, usa
+227544	31.0	young	clichy, ile de france, france
+227681	27.0	young	wuerzburg, bavaria/bayern, germany
+227702	42.0	adult	league city, texas, usa
+227705	36.0	adult	westport, connecticut, usa
+227836	30.0	young	athens, georgia, usa
+227859	26.0	young	new york, new york, usa
+227884	25.0	young	virginia beach, virginia, usa
+227925	40.0	adult	nanaimo, british columbia, canada
+228021	32.0	young	ann arbor, michigan, usa
+228154	26.0	young	tucson, arizona, usa
+228206	30.0	young	minneapolis, minnesota, usa
+228245	18.0	young	dearborn, michigan, usa
+228311	32.0	young	coon rapids, minnesota, usa
+228313	17.0	young	suffolk, england, united kingdom
+228321	22.0	young	santa cruz, california, usa
+228351	16.0	young	charleston, south carolina, usa
+228445	19.0	young	south bend, indiana, usa
+228455	76.0	adult	long beach, california, usa
+228579	29.0	young	brooklyn, new york, usa
+228738	65.0	adult	vista, california, usa
+228764	39.0	adult	oakdale, california, usa
+228789	44.0	adult	skipton, north yorkshire, united kingdom
+228868	33.0	young	myrtle beach, south carolina, usa
+228998	41.0	adult	lincoln, nebraska, usa
+229055	32.0	young	grand rapids, michigan, usa
+229243	29.0	young	san diego, california, usa
+229313	31.0	young	southgate, michigan, usa
+229329	56.0	adult	st-légier, vaud, switzerland
+229331	37.0	adult	houston, texas, usa
+229334	30.0	young	fort carson, colorado, usa
+229409	32.0	young	leipzig, sachsen, germany
+229454	24.0	young	rocklin, california, usa
+229496	32.0	young	london, england, united kingdom
+229502	27.0	young	calafat, dolj, romania
+229551	28.0	young	ottawa, ontario, canada
+229632	23.0	young	duchesne, utah, usa
+229741	29.0	young	kensington, california, usa
+229742	30.0	young	göteborg, västergötland, sweden
+229767	32.0	young	mechanicsville, virginia, usa
+229768	23.0	young	highland, michigan,
+229899	26.0	young	pordenone, friuli venezia giulia, italy
+229922	34.0	young	hamilton, virginia, usa
+230030	36.0	adult	berkeley, california, usa
+230105	29.0	young	panama city, florida, usa
+230115	44.0	adult	ap, florida, usa
+230180	33.0	young	lathrop, california, usa
+230293	33.0	young	mililani, hawaii, usa
+230374	30.0	young	duisburg, nordrhein-westfalen, germany
+230400	40.0	adult	colorado springs, colorado, usa
+230496	34.0	young	simi valley, california, usa
+230522	52.0	adult	colorado springs, colorado, usa
+230627	44.0	adult	angleton, texas, usa
+230629	54.0	adult	maple park, illinois, usa
+230687	47.0	adult	del rio, texas, usa
+230699	30.0	young	seattle, washington, usa
+230708	43.0	adult	modesto, california, usa
+230878	31.0	young	clinton township/bergenfield, michigan/new jersey, usa
+230985	19.0	young	southport, england, united kingdom
+231081	15.0	young	grand prairie, texas, usa
+231210	44.0	adult	roanoke, virginia, usa
+231263	27.0	young	cornwall, ontario, canada
+231264	38.0	adult	san antonio, texas, usa
+231337	26.0	young	nashville, tennessee, usa
+231340	37.0	adult	arnold, maryland, usa
+231351	34.0	young	methuen, massachusetts, usa
+231357	23.0	young	jersey city, new jersey, usa
+231374	20.0	young	montreal, quebec, canada
+231393	28.0	young	montreal, quebec, canada
+231694	44.0	adult	radford, virginia, usa
+231827	32.0	young	festus, missouri, usa
+231857	46.0	adult	canberra, australian capital territory, australia
+231897	33.0	young	warren, michigan, usa
+231993	26.0	young	akron, ohio, usa
+232030	57.0	adult	west lebanon, new york, usa
+232052	26.0	young	lakeland, florida, usa
+232103	30.0	young	durham, north carolina, usa
+232106	36.0	adult	bayfield, colorado, usa
+232107	18.0	young	cincinnati, ohio, usa
+232492	31.0	young	delmar, delaware, usa
+232583	28.0	young	birmingham, west midlands, united kingdom
+232756	34.0	young	temecula, california, usa
+232838	39.0	adult	cincinnati, ohio, usa
+232929	35.0	adult	ames, iowa, usa
+232945	28.0	young	newport, rhode island, usa
+232959	43.0	adult	portland, oregon, usa
+232964	44.0	adult	westchester, illinois, usa
+232990	26.0	young	portland, oregon, usa
+233430	45.0	adult	san diego, california, usa
+233526	35.0	adult	kissimmee, florida, usa
+233543	58.0	adult	elizabeth, colorado, usa
+233578	43.0	adult	san antonio, texas, usa
+233711	36.0	adult	mackay, queensland, australia
+233719	49.0	adult	rochester hills, michigan, usa
+233856	31.0	young	oviedo, florida, usa
+233867	25.0	young	redmond, washington, usa
+233889	37.0	adult	brisbane, queensland, australia
+233903	23.0	young	n/a, n/a, singapore
+233911	41.0	adult	romney, west virginia, usa
+233917	38.0	adult	madera, california, usa
+233976	29.0	young	heidelberg, patrick henry village, germany
+234023	40.0	adult	markham, ontario, canada
+234359	35.0	adult	morro bay, california, usa
+234401	34.0	young	frankfurt am main, hessen, germany
+234565	35.0	adult	kelowna, british columbia, canada
+234647	32.0	young	fredericton, new brunswick, canada
+234672	53.0	adult	northridge, california, usa
+234765	28.0	young	kuching, sarawak, malaysia
+234893	41.0	adult	orlando, florida, usa
+234901	49.0	adult	irmo, south carolina, usa
+234925	51.0	adult	hudson, ohio, usa
+234954	26.0	young	santa maria da feira, aveiro, portugal
+235059	24.0	young	aurora, illinois, usa
+235099	48.0	adult	taylorsville, utah, usa
+235105	46.0	adult	st louis, missouri, usa
+235146	39.0	adult	oak park, illinois, usa
+235282	43.0	adult	encino, california, usa
+235392	27.0	young	st. louis, missouri, usa
+235498	42.0	adult	lisboa, lisboa, portugal
+235506	29.0	young	toronto, ontario, canada
+235543	53.0	adult	moorhead, minnesota, usa
+235684	26.0	young	miami, florida, usa
+235842	41.0	adult	griswold, iowa, usa
+235888	24.0	young	boston, massachusetts, usa
+235935	43.0	adult	bridgeton, new jersey, usa
+235952	25.0	young	layton, utah, usa
+236017	30.0	young	oceanside, california, usa
+236058	34.0	young	san francisco, california, usa
+236164	42.0	adult	elkhorn, nebraska, usa
+236172	34.0	young	chesapeake, virginia, usa
+236255	50.0	adult	bridgeton, new jersey, usa
+236267	30.0	young	san francisco, california, usa
+236269	21.0	young	whiteman afb, missouri, usa
+236283	41.0	adult	orlando, florida, usa
+236340	29.0	young	st kilda, victoria, australia
+236399	40.0	adult	wilmington, delaware, usa
+236480	34.0	young	houston, texas, usa
+236595	19.0	young	richmond, british columbia, canada
+236754	25.0	young	bronx, new york, usa
+236840	72.0	adult	geneva, iowa, usa
+236872	35.0	adult	maryport, england, united kingdom
+236943	42.0	adult	evergreen, colorado, usa
+236948	35.0	adult	toronto, ontario, canada
+236955	41.0	adult	pace, florida, usa
+236959	35.0	adult	st. louis, missouri, usa
+236979	34.0	young	brampton, ontario, canada
+237064	68.0	adult	oxford, ,
+237264	35.0	adult	cairo, n/a, egypt
+237275	69.0	adult	westminster, maryland, usa
+237407	25.0	young	west chester, pennsylvania, usa
+237429	46.0	adult	olympia, washington, usa
+237474	24.0	young	montreal, quebec, canada
+237534	47.0	adult	rexdale, ontario, canada
+237715	28.0	young	mchenry, illinois, usa
+237748	27.0	young	eagan, minnesota, usa
+238008	36.0	adult	edmond, oklahoma, usa
+238010	29.0	young	daytona beach, florida, usa
+238065	27.0	young	bourbonnais, illinois, usa
+238120	25.0	young	louisville, kentucky, usa
+238222	28.0	young	upper sandusky, ohio, usa
+238231	17.0	young	sydney, new south wales, australia
+238319	34.0	young	grayslake, illinois, usa
+238350	49.0	adult	olympia, washington, usa
+238400	50.0	adult	la crosse, wisconsin, usa
+238540	32.0	young	omaha, nebraska, usa
+238557	21.0	young	kuala lumpur, selangor, malaysia
+238568	66.0	adult	middletown, maryland, usa
+238607	24.0	young	pineville, north carolina, usa
+238613	37.0	adult	st. john`s, newfoundland, canada
+238630	21.0	young	san francisco, california, usa
+238639	22.0	young	bakersfield, california, usa
+238739	26.0	young	toronto, ontario, canada
+238757	45.0	adult	ludington, michigan, usa
+238779	46.0	adult	brooklyn, new york, usa
+238781	51.0	adult	yucca valley, california, usa
+238849	40.0	adult	saskatoon, saskatchewan, canada
+238864	32.0	young	powys, wales, united kingdom
+238889	33.0	young	clark fork, idaho, usa
+238961	18.0	young	antioch, illinois, usa
+239000	25.0	young	north vancouver, british columbia, canada
+239020	55.0	adult	seattle, washington, usa
+239070	47.0	adult	plantation, florida, usa
+239407	57.0	adult	chilliwack, british columbia, canada
+239423	49.0	adult	jackson, tennessee, usa
+239449	14.0	young	anchorage, ,
+239460	26.0	young	two harbors, california, usa
+239468	26.0	young	wien, wien, austria
+239488	36.0	adult	ganderkesee, niedersachsen, germany
+239554	37.0	adult	minneapolis, minnesota, usa
+239594	28.0	young	leuven, vlaams-brabant, belgium
+239626	52.0	adult	wellesley, massachusetts, usa
+239688	26.0	young	winnemucca, nevada, usa
+239692	24.0	young	virginia beach, virginia, usa
+239736	20.0	young	paris, ile-de-france, france
+239748	46.0	adult	tigard, ,
+239788	33.0	young	croydon, victoria, australia
+239834	43.0	adult	calgary, alberta, canada
+240051	32.0	young	trenton, ontario, canada
+240107	60.0	adult	rsm, california, usa
+240131	26.0	young	sherwood park, alberta, canada
+240144	34.0	young	muskego, wisconsin, usa
+240219	38.0	adult	arlington, tennessee, usa
+240224	52.0	adult	walnut creek, california, usa
+240225	46.0	adult	indian springs village, alabama, usa
+240235	21.0	young	bridgeton, new jersey, usa
+240272	26.0	young	st. louis, missouri, usa
+240318	33.0	young	burnaby, british columbia, canada
+240333	33.0	young	sheffield, south yorkshire, united kingdom
+240401	64.0	adult	denver, colorado, usa
+240403	49.0	adult	louisville, kentucky, usa
+240484	56.0	adult	great bend, kansas, usa
+240495	46.0	adult	fort worth, texas, usa
+240541	40.0	adult	port angeles, washington, usa
+240567	33.0	young	hawthorne, new jersey, usa
+240568	34.0	young	elk  city, oklahoma, usa
+240609	60.0	adult	kissimmee, florida, usa
+240663	24.0	young	west vancouver, british columbia, canada
+240677	56.0	adult	palmetto, florida, usa
+240700	15.0	young	waldorf, maryland, usa
+240756	41.0	adult	guyton, georgia, usa
+240789	29.0	young	omaha, nebraska, usa
+240829	23.0	young	durham, north carolina, usa
+241086	28.0	young	manchester, england, united kingdom
+241204	23.0	young	marrickville, new south wales, australia
+241239	36.0	adult	germering, bayern, germany
+241265	32.0	young	cornwall, connecticut, usa
+241367	38.0	adult	denmark, western australia, australia
+241495	31.0	young	grand rapids, michigan, usa
+241548	44.0	adult	saratoga, california, usa
+241565	64.0	adult	ocala, florida, usa
+241666	35.0	adult	san francisco, california, usa
+241791	27.0	young	na, ohio, usa
+241799	41.0	adult	waterboro, maine, usa
+241861	55.0	adult	lansing, michigan, usa
+241980	35.0	adult	ashburn, virginia, usa
+242006	30.0	young	santo domingo, distrito nacional, dominican republic
+242073	28.0	young	aldergrove, british columbia, canada
+242083	24.0	young	fairview, new mexico, usa
+242106	28.0	young	covington, virginia, usa
+242118	46.0	adult	margaret, alabama, usa
+242247	42.0	adult	livonia, michigan, usa
+242299	25.0	young	orlando, florida, usa
+242309	17.0	young	wbl, minnesota, usa
+242310	26.0	young	chicopee, massachusetts, usa
+242317	30.0	young	odenton, maryland, usa
+242409	23.0	young	berck sur mer, pas de calais, france
+242458	47.0	adult	orange park, florida, usa
+242465	36.0	adult	visalia, california, usa
+242528	44.0	adult	lindstrom, minnesota, usa
+242637	26.0	young	lakewood, colorado, usa
+242639	17.0	young	avon, connecticut, usa
+242763	25.0	young	huntington beach, california, usa
+242843	43.0	adult	scottsdale, arizona, usa
+242849	33.0	young	baltimore, maryland, usa
+242878	37.0	adult	montreal, quebec, canada
+242891	84.0	adult	rockwall, texas, usa
+242914	43.0	adult	dallas, texas, usa
+242962	26.0	young	hillsboro, ohio, usa
+243004	14.0	young	ottawa, ontario, canada
+243075	13.0	young	whitehorse, yukon territory, canada
+243077	34.0	young	ann arbor, michigan, usa
+243142	51.0	adult	westerville, ohio, usa
+243236	50.0	adult	modesto, california, usa
+243294	25.0	young	geismar, louisiana, usa
+243312	36.0	adult	ann arbor, michigan, usa
+243328	33.0	young	portland, oregon, usa
+243429	48.0	adult	south mills, north carolina, usa
+243448	62.0	adult	maplewood, minnesota, usa
+243491	43.0	adult	keewatin, ontario, canada
+243607	28.0	young	austin, texas, usa
+243745	38.0	adult	barcelona, catalunya, spain
+243759	51.0	adult	lock haven, pennsylvania, usa
+243785	31.0	young	viña del mar, quinta región, chile
+243814	41.0	adult	harrisburg, north carolina, usa
+243879	32.0	young	los angeles, california, usa
+243929	63.0	adult	chicago, illinois,
+243930	43.0	adult	montreuil, seine saint-denis, france
+243951	56.0	adult	palm desert, california, usa
+243966	18.0	young	santee, california, usa
+243984	40.0	adult	st. louis, ,
+244070	47.0	adult	long branch, new jersey, usa
+244148	40.0	adult	sidney, new york, usa
+244171	51.0	adult	moline, illinois, usa
+244189	35.0	adult	onalaska, wisconsin, usa
+244277	44.0	adult	inverness, scotland, united kingdom
+244286	22.0	young	howell, new jersey, usa
+244349	40.0	adult	los banos, california, usa
+244359	17.0	young	worcester, massachusetts, usa
+244452	61.0	adult	carmichael, california, usa
+244484	42.0	adult	carson city, nevada, usa
+244494	33.0	young	schaumburg, illinois, usa
+244517	30.0	young	south charleston, west virginia, usa
+244593	33.0	young	huntsville, alabama, usa
+244627	32.0	young	shelbyville, tennessee, usa
+244657	32.0	young	chicago, illinois, usa
+244662	29.0	young	old perlican, newfoundland, canada
+244676	24.0	young	fort riley, kansas, usa
+244710	30.0	young	skowhegan, maine, usa
+244736	23.0	young	forest grove, oregon, usa
+244742	18.0	young	carbondale, illinois, usa
+244779	23.0	young	johnson city, tennessee, usa
+244814	26.0	young	seattle, washington, usa
+244873	34.0	young	austin, texas, usa
+244874	29.0	young	pasadena, california, usa
+244915	49.0	adult	lexington, north carolina, usa
+244995	30.0	young	nottingham, england, united kingdom
+245088	27.0	young	adams, massachusetts, usa
+245102	21.0	young	birmingham, alabama, usa
+245128	23.0	young	kuching, sarawak, malaysia
+245157	53.0	adult	santa monica, ,
+245188	55.0	adult	halifax, nova scotia, canada
+245194	33.0	young	sydney, new south wales, australia
+245215	44.0	adult	college station, texas, usa
+245281	34.0	young	montreal, quebec, canada
+245295	24.0	young	puchong, selangor, malaysia
+245328	26.0	young	royal oak, michigan, usa
+245346	24.0	young	altamonte spring, florida, usa
+245371	26.0	young	halifax, nova scotia, canada
+245410	28.0	young	san antonio, texas, usa
+245446	24.0	young	seaside, california, usa
+245604	43.0	adult	napa, california, usa
+245616	28.0	young	sacramento, california, usa
+245649	27.0	young	greensboro, north carolina, usa
+245655	36.0	adult	atlanta, georgia, usa
+245660	33.0	young	swarthmore, pennsylvania, usa
+246000	20.0	young	saratoga, california, usa
+246156	32.0	young	eastbourne, england, united kingdom
+246247	29.0	young	akron, ohio, usa
+246311	35.0	adult	lynnwood, washington, usa
+246388	26.0	young	san bruno, california, usa
+246470	31.0	young	kimberling city, missouri, usa
+246507	35.0	adult	san francisco, california, usa
+246512	22.0	young	college station, texas, usa
+246513	23.0	young	virginia beach, virginia, usa
+246528	31.0	young	cambridge, england, united kingdom
+246617	27.0	young	derby, england, united kingdom
+246759	23.0	young	singapore, n/a, singapore
+246776	21.0	young	gympie, queensland, australia
+246798	34.0	young	sydney, new south wales, australia
+246820	39.0	adult	encinitas, california, usa
+246959	49.0	adult	oegstgeest, zuid-holland, netherlands
+247010	34.0	young	manchester, new hampshire, usa
+247055	25.0	young	daly city, california, usa
+247129	26.0	young	kuching, sarawak, malaysia
+247240	31.0	young	port of spain, maraval, trinidad and tobago
+247241	37.0	adult	avalon, wisconsin, usa
+247278	51.0	adult	hootentown, missouri, usa
+247429	39.0	adult	marshfield, wisconsin, usa
+247444	32.0	young	alpahretta, georgia, usa
+247447	19.0	young	long beach, california, usa
+247518	52.0	adult	houston, texas, usa
+247626	35.0	adult	clinton, ontario, canada
+247752	30.0	young	wake forest, north carolina, usa
+247829	48.0	adult	mercer, western pennsylvania, usa
+247897	55.0	adult	franklin, virginia, usa
+247966	46.0	adult	delton, michigan, usa
+247998	52.0	adult	colorado springs, colorado, usa
+248064	29.0	young	san gabriel, california, usa
+248098	38.0	adult	hayward, california, usa
+248131	36.0	adult	san francisco, california, usa
+248221	62.0	adult	portland, oregon, usa
+248464	30.0	young	portland, oregon, usa
+248468	44.0	adult	hewitt, new jersey, usa
+248477	17.0	young	dandridge, tennessee, usa
+248479	27.0	young	hamilton, ontario, canada
+248492	14.0	young	grove city, ohio, usa
+248531	47.0	adult	canby, oregon, usa
+248540	50.0	adult	amsterdam, n/a, netherlands
+248615	42.0	adult	emmetsburg, iowa, usa
+248656	34.0	young	altamonte springs, florida, usa
+248718	43.0	adult	hyde park, new york, usa
+248749	39.0	adult	ancramdale, new york, usa
+248805	34.0	young	denver, colorado, usa
+248850	48.0	adult	verdon, nebraska, usa
+248965	36.0	adult	edmonton, alberta, canada
+249058	38.0	adult	fresno, california, usa
+249128	36.0	adult	valencia, valencia, spain
+249140	46.0	adult	kuala lumpur, wilayah persekutuan, malaysia
+249150	42.0	adult	lakewood, ,
+249220	31.0	young	sunderland, massachusetts, usa
+249361	37.0	adult	spirit lake, iowa, usa
+249407	22.0	young	nashville, tennessee, usa
+249496	56.0	adult	st.ann, missouri, usa
+249628	51.0	adult	whitney, texas, usa
+249634	66.0	adult	shelton, washington, usa
+249650	65.0	adult	bridgeton, new jersey, usa
+249695	35.0	adult	halifax, nova scotia, canada
+249746	46.0	adult	lincoln, california, usa
+249924	38.0	adult	san francisco, california, usa
+249939	31.0	young	toronto, ontario, canada
+249958	12.0	young	westmont, illinois, usa
+250006	36.0	adult	glendale, california, usa
+250101	61.0	adult	phoenix, arizona, usa
+250223	49.0	adult	atlanta, georgia, usa
+250398	50.0	adult	hanover park, illinois, usa
+250405	55.0	adult	columbus, ohio, usa
+250456	52.0	adult	st. louis, missouri, usa
+250461	32.0	young	santa cruz, california, usa
+250494	20.0	young	iowa city, iowa, usa
+250543	43.0	adult	pillager, minnesota, usa
+250683	41.0	adult	london, ontario, canada
+250832	19.0	young	sydney, new south wales, australia
+250925	33.0	young	milton, ontario, canada
+250936	36.0	adult	jacksonville, florida, usa
+250948	28.0	young	los angeles, california, usa
+250962	24.0	young	vancouver, british columbia, canada
+250989	48.0	adult	northbrook, illinois, usa
+251003	37.0	adult	latonia, kentucky, usa
+251019	52.0	adult	everton, missouri, usa
+251093	23.0	young	saint louis, missouri, usa
+251140	25.0	young	redding, california, usa
+251149	50.0	adult	newnan, georgia, usa
+251164	59.0	adult	trabuco canyon, california, usa
+251242	28.0	young	delta, british columbia, canada
+251362	25.0	young	minneapolis, minnesota, usa
+251391	30.0	young	council bluffs, iowa, usa
+251394	25.0	young	portland, maine, usa
+251398	25.0	young	lawrence, ,
+251422	23.0	young	cumberland, maryland, usa
+251483	54.0	adult	gilroy, california, usa
+251495	54.0	adult	mundelein, illinois, usa
+251527	41.0	adult	lindsay, ontario, canada
+251560	48.0	adult	tuttle, north dakota, usa
+251613	34.0	young	sonoma, california, usa
+251642	57.0	adult	farmington hills, michigan, usa
+251721	57.0	adult	orleans, massachusetts, usa
+251844	30.0	young	lisboa, lisboa, portugal
+251890	52.0	adult	emerald, wisconsin, usa
+252071	32.0	young	catawba, wisconsin, usa
+252222	21.0	young	mississauga, ontario, canada
+252268	53.0	adult	tonawanda, new york, usa
+252282	42.0	adult	sammamish, washington, usa
+252287	58.0	adult	boynton beach, florida, usa
+252292	32.0	young	portage la prairie, manitoba, canada
+252347	52.0	adult	springfield, virginia, usa
+252642	27.0	young	halifax, nova scotia, canada
+252698	30.0	young	bellingham, washington, usa
+252721	15.0	young	philadelphia, pennsylvania, usa
+252775	24.0	young	colchester, england, united kingdom
+252785	34.0	young	columbus, ohio, usa
+252806	37.0	adult	elkridge, maryland, usa
+252820	33.0	young	montreal, quebec, canada
+252827	36.0	adult	sheffield, england, united kingdom
+252829	18.0	young	sierra vista, arizona, usa
+252846	16.0	young	chatham, ontario, canada
+252848	32.0	young	vinton, virginia, usa
+252865	30.0	young	olympia, washington, usa
+252903	21.0	young	canterbury, england, united kingdom
+252953	23.0	young	kelso, washington, usa
+253005	43.0	adult	huntsville, alabama, usa
+253106	45.0	adult	westchester county, new york, usa
+253226	25.0	young	silver lake, new york, usa
+253310	38.0	adult	newington, connecticut, usa
+253311	43.0	adult	blaine, minnesota, usa
+253386	46.0	adult	mesquite, texas, usa
+253482	24.0	young	vallejo, california, usa
+253556	31.0	young	modesto, california, usa
+253563	33.0	young	big rapids, michigan, usa
+253580	52.0	adult	midland, ontario, canada
+253602	28.0	young	jyväskylä, keski-suomi, finland
+253626	23.0	young	brooklyn, new york, usa
+253668	21.0	young	thunder bay, ontario, canada
+253771	49.0	adult	palm springs, florida, usa
+253797	40.0	adult	parma, ohio, usa
+253871	26.0	young	mechanicsville, maryland, usa
+253949	33.0	young	steamboat springs, colorado, usa
+254038	32.0	young	marietta, georgia, usa
+254053	27.0	young	hackettstown, new jersey, usa
+254064	45.0	adult	columbia, pennsylvania, usa
+254144	23.0	young	collinsville, texas, usa
+254160	33.0	young	millbrae, california, usa
+254201	25.0	young	milwaukee, wisconsin, usa
+254206	31.0	young	tucson, arizona, usa
+254299	55.0	adult	the dalles, oregon, usa
+254355	32.0	young	greenville, texas, usa
+254377	50.0	adult	niles, michigan, usa
+254405	33.0	young	nanticoke, pennsylvania, usa
+254417	36.0	adult	belmont, california, usa
+254465	22.0	young	maryville, tennessee, usa
+254467	29.0	young	walnut creek, california, usa
+254486	45.0	adult	indio, california, usa
+254690	33.0	young	toronto, ontario, canada
+254751	52.0	adult	deland, florida, usa
+254777	67.0	adult	seabrook, texas, usa
+254863	39.0	adult	chattaroy, washington, usa
+254899	54.0	adult	browns mills, new jersey, usa
+254971	53.0	adult	boise, idaho, usa
+254995	39.0	adult	san diego, california, usa
+255078	49.0	adult	pewaukee, wisconsin, usa
+255218	46.0	adult	anaheim, california, usa
+255289	46.0	adult	arlington heights, illinois, usa
+255493	20.0	young	copenhagen, sjælland, denmark
+255546	42.0	adult	las vegas, nevada, usa
+255618	30.0	young	scottsdale, arizona, usa
+255648	44.0	adult	lavista, nebraska, usa
+255661	34.0	young	parker, colorado, usa
+255786	36.0	adult	port orca, washington, usa
+255814	29.0	young	york, england, united kingdom
+255858	23.0	young	eugene, oregon, usa
+256133	52.0	adult	kirkwood, missouri, usa
+256167	14.0	young	temecula, california, usa
+256247	35.0	adult	sydney, new south wales, australia
+256264	33.0	young	seattle, washington, usa
+256270	42.0	adult	trabuco canyon, california, usa
+256298	39.0	adult	wolverhampton, england, united kingdom
+256402	34.0	young	huntsville, alabama, usa
+256407	58.0	adult	florissant, missouri, usa
+256507	26.0	young	melbourne, victoria, australia
+256575	21.0	young	ottawa, ontario, canada
+256603	25.0	young	oakland, ,
+256843	40.0	adult	isle of palms, south carolina, usa
+256844	36.0	adult	gulfport, mississippi, usa
+256874	45.0	adult	rochester, washington, usa
+256925	32.0	young	louisville, kentucky, usa
+257024	38.0	adult	houston, ,
+257028	31.0	young	chicago heights, illinois, usa
+257145	45.0	adult	hebron, connecticut, usa
+257198	34.0	young	edmonton, alberta, canada
+257204	32.0	young	akron, ohio, usa
+257212	27.0	young	nanuet, new york, usa
+257362	57.0	adult	bremerton, washington, usa
+257454	61.0	adult	evergreen park, illinois, usa
+257534	34.0	young	longview, washington, usa
+257548	45.0	adult	ray, michigan usa, ,
+257625	22.0	young	medfield, massachusetts, usa
+257699	35.0	adult	trussville, alabama, usa
+257700	22.0	young	slippery rock, pennsylvania, usa
+258011	29.0	young	sydney, new south wales, australia
+258084	47.0	adult	mobile, alabama, usa
+258107	28.0	young	ray city, georgia, usa
+258109	37.0	adult	hamburg, hamburg, germany
+258152	29.0	young	calgary, alberta, canada
+258160	23.0	young	buford, georgia, usa
+258185	37.0	adult	livermore, maine, usa
+258240	41.0	adult	clarinda, iowa, usa
+258275	37.0	adult	phoenix, arizona, usa
+258329	26.0	young	ward, colorado, usa
+258520	36.0	adult	dulwich hill, new south wales, australia
+258534	32.0	young	mcqueeney, texas, usa
+258550	38.0	adult	new orleans, louisiana, usa
+258777	57.0	adult	mansfield, texas, usa
+258938	27.0	young	los angeles, california, usa
+259004	28.0	young	copenhagen, n/a, denmark
+259006	28.0	young	saginaw, michigan, usa
+259035	38.0	adult	edmonton, alberta, canada
+259057	15.0	young	castelldefels, barcelona, spain
+259066	56.0	adult	oakley, california, usa
+259078	49.0	adult	fairbanks, alaska, usa
+259118	34.0	young	philadelphia, pennsylvania, usa
+259223	82.0	adult	twin falls, idaho, idaho, usa
+259259	30.0	young	woodruff, south carolina, usa
+259260	56.0	adult	fair haven, michigan, usa
+259264	45.0	adult	molalla, ,
+259320	41.0	adult	foster city, california, usa
+259378	46.0	adult	winthrop, western australia, australia
+259430	24.0	young	mission, texas, usa
+259629	51.0	adult	carrollton, texas, usa
+259660	21.0	young	bilbao, vizcaya, spain
+259734	29.0	young	hillsboro, oregon, usa
+259829	44.0	adult	madison, wisconsin, usa
+259930	25.0	young	miami, florida, usa
+260067	32.0	young	deforest, wisconsin, usa
+260183	25.0	young	st catharines, ontario, canada
+260363	31.0	young	albany, georgia, usa
+260388	23.0	young	minneapolis, minnesota, usa
+260419	32.0	young	fairview, oregon, usa
+260473	27.0	young	zaragoza, spain, spain
+260678	39.0	adult	hooksett, new hampshire, usa
+260699	42.0	adult	toledo, ohio, usa
+260897	25.0	young	chicago, illinois, usa
+261105	50.0	adult	basel, basel-stadt, switzerland
+261327	24.0	young	carrollton, texas, usa
+261567	25.0	young	pinto, madrid, spain
+261590	29.0	young	saint joseph, missouri, usa
+261603	27.0	young	san bernardino, california, usa
+261829	32.0	young	fpo, ap, usa
+261973	35.0	adult	chicago, illinois, usa
+261998	28.0	young	seal beach, california, usa
+262040	41.0	adult	vancouver, british columbia, canada
+262118	25.0	young	maryville, tennessee, usa
+262151	34.0	young	coatesville, pennsylvania, usa
+262169	15.0	young	walled lake, michigan, usa
+262186	25.0	young	matosinhos, porto, portugal
+262271	41.0	adult	wien, wien, austria
+262311	53.0	adult	greenfield park, quebec, canada
+262391	17.0	young	san angelo, texas, usa
+262399	48.0	adult	glen allen, virginia, usa
+262407	29.0	young	huntington, west virginia, usa
+262469	52.0	adult	janesville, wisconsin, usa
+262634	17.0	young	lisle, new york, usa
+262902	32.0	young	sydney, new south wales, australia
+262974	23.0	young	wien, wien, austria
+263078	59.0	adult	harrison, tennessee, usa
+263107	24.0	young	innsbruck, tirol, austria
+263163	26.0	young	austin, texas, usa
+263219	31.0	young	torino, piemonte,
+263321	61.0	adult	miami, fl 33157, florida, usa
+263325	27.0	young	fredericton, new brunswick, canada
+263326	29.0	young	austin, texas, usa
+263344	17.0	young	espoo, uusimaa, finland
+263413	45.0	adult	jackson, mississippi, usa
+263460	31.0	young	tampa, florida, usa
+263560	36.0	adult	west bend, wisconsin, usa
+263645	28.0	young	st. catharines, ontario, canada
+263842	39.0	adult	hirosaki, aomori-ken, japan
+263877	44.0	adult	victoria, british columbia, canada
+264031	34.0	young	traverse city, michigan, usa
+264082	42.0	adult	irving, texas, usa
+264085	24.0	young	barreiro, barreiro, portugal
+264300	44.0	adult	niagara falls, new york, usa
+264311	29.0	young	atlantic highlands, new jersey, usa
+264317	25.0	young	portela de sacavém, loures, portugal
+264321	33.0	young	toronto, ontario, canada
+264355	36.0	adult	ionia, michigan, usa
+264464	37.0	adult	ottawa, ontario, canada
+264525	17.0	young	quezon city, manila, philippines
+264627	37.0	adult	medicine hat, alberta, canada
+264628	35.0	adult	mytown, new hampshire, usa
+264637	24.0	young	germantown, maryland, usa
+264655	25.0	young	whistler, british columbia, canada
+264657	23.0	young	st. louis, missouri, usa
+264985	15.0	young	albuquerque, new mexico, usa
+264996	25.0	young	oneida, tennessee, usa
+265083	25.0	young	brooklyn, new york, usa
+265194	25.0	young	blacksburg, virginia, usa
+265205	42.0	adult	plymouth, vermont, usa
+265276	39.0	adult	missoula, montana, usa
+265313	33.0	young	morrisville, north carolina, usa
+265403	35.0	adult	springfield, missouri, usa
+265487	75.0	adult	kaneohe, hawaii, usa
+265546	28.0	young	white river junction, vermont, usa
+265607	31.0	young	west sacramento, california, usa
+265620	56.0	adult	baltimore, maryland, usa
+265656	41.0	adult	chicago heights, illinois, usa
+265889	30.0	young	kitchener, ontario, canada
+265918	45.0	adult	davenport, iowa, usa
+265932	25.0	young	singapore, singapore, singapore
+266054	36.0	adult	cordova, tennessee, usa
+266056	47.0	adult	hoover, alabama, usa
+266229	24.0	young	kent, washington, usa
+266283	62.0	adult	walla walla, washington, usa
+266299	61.0	adult	austin, texas, usa
+266331	59.0	adult	chimacum, washington, usa
+266419	36.0	adult	fort walton beach, florida, usa
+266457	35.0	adult	white oak, texas, usa
+266466	45.0	adult	kenmore, washington, usa
+266478	50.0	adult	lansdale, pennsylvania, usa
+266650	35.0	adult	plant city, florida, usa
+266807	35.0	adult	tustin, california, usa
+266840	22.0	young	columbia, south carolina, usa
+266842	39.0	adult	san diego, california, usa
+266865	33.0	young	reston, virginia, usa
+266866	33.0	young	northamptonshire, england, united kingdom
+266940	19.0	young	saint paul, minnesota, usa
+267180	55.0	adult	st paul, minnesota, usa
+267184	32.0	young	albuquerque, new mexico, usa
+267249	26.0	young	la habra heights, california, usa
+267282	35.0	adult	tehachapi, california, usa
+267326	37.0	adult	longwood, florida, usa
+267354	40.0	adult	oakdale, minnesota, usa
+267442	24.0	young	wien, wien, austria
+267444	62.0	adult	chesapeake, virginia, usa
+267453	53.0	adult	richfield, wisconsin, usa
+267510	23.0	young	klang, selangor, malaysia
+267538	49.0	adult	london, ontario, canada
+267596	46.0	adult	williamstown, massachusetts, usa
+267621	68.0	adult	fort lauderdale, florida, usa
+267635	69.0	adult	bartlesville, oklahoma, usa
+267642	49.0	adult	lebanon, tennessee, usa
+267644	43.0	adult	apo, armed forces pacific, usa
+267648	37.0	adult	ypsilanti, michigan, usa
+268032	34.0	young	sunnyvale, california, usa
+268156	60.0	adult	chilliwack, british columbia, canada
+268262	29.0	young	dublin, dublin, ireland
+268282	57.0	adult	livermore, california, usa
+268300	25.0	young	halifax, nova scotia, canada
+268492	35.0	adult	downers grove, illinois, usa
+268540	19.0	young	st. louis, missouri, usa
+268622	36.0	adult	upper township, new jersey, usa
+268657	20.0	young	petaling jaya, selangor darul ehsan, malaysia
+268691	37.0	adult	sparta, new jersey, usa
+268751	34.0	young	sheboygan, wisconsin, usa
+268761	41.0	adult	onalaska, washington, usa
+268786	31.0	young	tucson, arizona, usa
+268833	40.0	adult	deventer, overijssel, netherlands
+268932	38.0	adult	red deer, alberta, canada
+269011	21.0	young	peterborough, ontario, canada
+269140	36.0	adult	la quinta, ,
+269308	52.0	adult	hayward, california, usa
+269313	45.0	adult	richland, washington, usa
+269321	49.0	adult	walpole, massachusetts, usa
+269353	54.0	adult	tomball, texas, usa
+269378	41.0	adult	amadora, lisboa, portugal
+269386	36.0	adult	roberts, montana, usa
+269439	38.0	adult	austin, texas, usa
+269557	40.0	adult	ypsilanti, michigan, usa
+269566	9.0	young	seattle, washington, usa
+269702	52.0	adult	florissant, missouri, usa
+269719	33.0	young	jacksonville, north carolina, usa
+269728	40.0	adult	london, england, united kingdom
+269738	29.0	young	houston, texas, usa
+269808	53.0	adult	minnetonka, minnesota, usa
+269835	25.0	young	loveland, colorado, usa
+269890	27.0	young	niles, michigan, usa
+270156	41.0	adult	portland, oregon, usa
+270226	51.0	adult	oak lawn, illinois, usa
+270339	57.0	adult	bonita springs, florida, usa
+270352	31.0	young	lombard, illinois, usa
+270713	27.0	young	toronto, ontario, canada
+270737	63.0	adult	stowe, vermont, usa
+270801	56.0	adult	boise, idaho, usa
+270820	52.0	adult	west bend, wisconsin, usa
+270828	44.0	adult	port moody, british columbia, canada
+270829	30.0	young	paducah, kentucky, usa
+270838	53.0	adult	rosemead, california, usa
+270897	29.0	young	reno, ,
+270906	32.0	young	lindsey, ohio, usa
+271144	25.0	young	albuquerque, new mexico, usa
+271156	56.0	adult	carlinville, illinois, usa
+271176	39.0	adult	louisville, kentucky, usa
+271195	39.0	adult	elsmere, kentucky, usa
+271306	39.0	adult	dallas, texas, usa
+271448	27.0	young	ona, west virginia, usa
+271460	63.0	adult	saint louis, missouri, usa
+271466	32.0	young	boulder, colorado, usa
+271531	32.0	young	wenonah, new jersey, usa
+271538	23.0	young	alexandria, virginia, usa
+271557	31.0	young	antigonish, nova scotia, canada
+271558	35.0	adult	henderson, nevada, usa
+271588	35.0	adult	moran, wyoming, usa
+271659	21.0	young	st-antoine, new brunswick, canada
+271705	25.0	young	atlanta, georgia, usa
+272225	49.0	adult	morecambe, england, united kingdom
+272395	23.0	young	cow capital, alberta, canada
+272407	32.0	young	lakewood, colorado, usa
+272573	23.0	young	poway, california, usa
+272705	57.0	adult	e.bethel, minnesota, usa
+272715	31.0	young	barcelona, catalunya, spain
+272786	23.0	young	lexington, south carolina, usa
+272810	18.0	young	sulphur, oklahoma, usa
+272961	53.0	adult	rochester, new york, usa
+273063	41.0	adult	savannah, georgia, usa
+273086	33.0	young	chicago, illinois, usa
+273089	16.0	young	grand prairie, texas, usa
+273113	18.0	young	topeka, kansas, usa
+273190	71.0	adult	coconut grove, ,
+273197	55.0	adult	jonesboro, georgia, usa
+273344	37.0	adult	bettendorf, iowa, usa
+273440	35.0	adult	atlanta, georgia, usa
+273465	26.0	young	london/cambridge, england, united kingdom
+273507	41.0	adult	new orleans, louisiana, usa
+273535	33.0	young	san jose, california, usa
+273718	32.0	young	london, england, united kingdom
+273805	34.0	young	houghton, michigan, usa
+273906	30.0	young	dortmund, nordrhein-westfalen, germany
+273976	20.0	young	saratoga, california, usa
+273979	20.0	young	bloomsburg, pennsylvania, usa
+274004	41.0	adult	sydenham, london, england, united kingdom
+274056	24.0	young	seattle, washington, usa
+274061	26.0	young	gahanna/columbus, ohio, usa
+274144	38.0	adult	zaragoza, zaragoza, spain
+274199	26.0	young	ottawa, ontario, canada
+274301	41.0	adult	frankston, victoria, australia
+274308	33.0	young	delray beach, florida, usa
+274325	51.0	adult	amsterdam, n/a, netherlands
+274380	21.0	young	cincinnati, ohio, usa
+274466	21.0	young	brookfield, wisconsin, usa
+274618	10.0	young	houston, texas, usa
+274634	33.0	young	wahiawa, hawaii, usa
+274656	40.0	adult	brighton, michigan, usa
+274808	17.0	young	paynesville, , usa
+274881	33.0	young	st-prex, vaud, switzerland
+274979	62.0	adult	albuquerque, new mexico, usa
+275074	41.0	adult	lakeland, florida, usa
+275111	34.0	young	utrecht, utrecht, netherlands
+275210	29.0	young	copenhagen, n/a, denmark
+275220	24.0	young	jacksonville, florida, usa
+275264	35.0	adult	philadelphia, pennsylvania, usa
+275306	24.0	young	tyler, texas, usa
+275318	49.0	adult	klamath falls, oregon, usa
+275383	43.0	adult	denver, colorado, usa
+275401	42.0	adult	ne fife, scotland, united kingdom
+275476	50.0	adult	aspen, colorado, usa
+275481	64.0	adult	tucson, arizona, usa
+275520	25.0	young	plainfield, illinois, usa
+275611	53.0	adult	gamaliel, arkansas, usa
+275638	35.0	adult	melton mowbray, england, united kingdom
+275732	27.0	young	austin, texas, usa
+275761	30.0	young	holland, michigan, usa
+275922	47.0	adult	groves, texas, usa
+275970	46.0	adult	pittsburgh, pennsylvania, usa
+275994	49.0	adult	rome, new york, usa
+276017	38.0	adult	quinton, alabama, usa
+276038	27.0	young	oklahoma city, oklahoma, usa
+276050	30.0	young	beacon, new york, usa
+276071	27.0	young	littleton, colorado, usa
+276165	20.0	young	las vegas, nevada, usa
+276167	19.0	young	pittsburgh, pennsylvania, usa
+276291	28.0	young	acton, massachusetts, usa
+276307	35.0	adult	richmond, london, england, united kingdom
+276313	36.0	adult	livermore, california, usa
+276328	39.0	adult	victoria, british columbia, canada
+276463	26.0	young	providence, rhode island, usa
+276521	17.0	young	nanaimo, british columbia, canada
+276641	25.0	young	porto, porto, portugal
+276670	30.0	young	toronto, ontario, canada
+276680	55.0	adult	hopewell junction, new york, usa
+276681	43.0	adult	chicago, illinois, usa
+276847	27.0	young	köln, nordrhein-westfalen, germany
+276964	34.0	young	villa ridge, missouri, usa
+277157	70.0	adult	garden grove, california, usa
+277195	54.0	adult	san francisco, california, usa
+277203	8.0	young	olympia, washington, usa
+277378	33.0	young	vancouver, british columbia, canada
+277427	48.0	adult	gilbert, arizona, usa
+277478	31.0	young	schiedam, zuid-holland, netherlands
+277523	62.0	adult	woodstock, virginia, usa
+277623	54.0	adult	alamosa, co, usa
+277629	50.0	adult	pierre, south dakota, usa
+277639	48.0	adult	forsyth, montana, usa
+277710	56.0	adult	douglasville, georgia, usa
+277922	26.0	young	st. louis, missouri, usa
+277928	45.0	adult	grand rapids, michigan, usa
+277937	40.0	adult	hemet, california, usa
+278007	30.0	young	macomb, illinois, usa
+278026	56.0	adult	east orange, new jersey, usa
+278137	27.0	young	san antonio, texas, usa
+278188	34.0	young	lake george, new york, usa
+278221	32.0	young	oshawa, ontario, canada
+278356	57.0	adult	lakeland, tennessee, usa
+278390	35.0	adult	elburn, illinois, usa
+278554	22.0	young	takasaki, gunma, japan
+278843	28.0	young	pismo beach, california, usa

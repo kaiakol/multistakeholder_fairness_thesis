@@ -1,0 +1,131 @@
+Wed 22 Apr 2026 12:33:00 INFO  ['c:/Users/kaiak/Master/dataset/experiments/run_recbole.py']
+Wed 22 Apr 2026 12:33:00 INFO  
+General Hyper Parameters:
+gpu_id = 0
+use_gpu = True
+seed = 2020
+state = INFO
+reproducibility = True
+data_path = ../dataset/output/recbole\ml100k_imdb
+checkpoint_dir = saved
+show_progress = True
+save_dataset = False
+dataset_save_path = None
+save_dataloaders = False
+dataloaders_save_path = None
+log_wandb = False
+
+Training Hyper Parameters:
+epochs = 300
+train_batch_size = 2048
+learner = adam
+learning_rate = 0.001
+train_neg_sample_args = {'distribution': 'uniform', 'sample_num': 1, 'alpha': 1.0, 'dynamic': False, 'candidate_num': 0}
+eval_step = 1
+stopping_step = 10
+clip_grad_norm = None
+weight_decay = 0.0
+loss_decimal_place = 4
+
+Evaluation Hyper Parameters:
+eval_args = {'split': {'RS': [0.7, 0.1, 0.2]}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}
+repeatable = False
+metrics = ['Recall', 'Precision', 'NDCG', 'OccupationNDCG', 'GenderNDCG', 'OccupationRecall', 'GenderRecall', 'ProviderCoverage', 'ProviderItemCoverage', 'ProviderDTR', 'ProviderMeanExposure', 'UpstreamCoverage', 'UpstreamItemCoverage', 'UpstreamDTR', 'UpstreamMeanExposure', 'SystemCoverage', 'MoviePlatformItemCoverage', 'MoviePlatformDTR', 'MoviePlatformMeanExposure', 'SystemGiniIndex', 'ItemCoverage', 'GiniIndex', 'ShannonEntropy', 'TailPercentage']
+topk = [10]
+valid_metric = Recall@10
+valid_metric_bigger = True
+eval_batch_size = 4096
+metric_decimal_place = 4
+
+Dataset Hyper Parameters:
+field_separator = 	
+seq_separator = |
+USER_ID_FIELD = user_id
+ITEM_ID_FIELD = item_id
+RATING_FIELD = rating
+TIME_FIELD = timestamp
+seq_len = None
+LABEL_FIELD = label
+threshold = None
+NEG_PREFIX = neg_
+load_col = {'inter': ['user_id', 'item_id', 'rating', 'timestamp'], 'item': ['item_id', 'title', 'year', 'genres', 'director_id_list', 'writer_id_list', 'tmdb_id', 'producer_id_list', 'system_id_list', 'production_id_list', 'actor_id_list'], 'user': ['user_id', 'age', 'gender', 'occupation', 'zip']}
+unload_col = None
+unused_col = None
+additional_feat_suffix = None
+rm_dup_inter = None
+val_interval = None
+filter_inter_by_user_or_item = True
+user_inter_num_interval = [0,inf)
+item_inter_num_interval = [0,inf)
+alias_of_user_id = None
+alias_of_item_id = None
+alias_of_entity_id = None
+alias_of_relation_id = None
+preload_weight = None
+normalize_field = None
+normalize_all = None
+ITEM_LIST_LENGTH_FIELD = item_length
+LIST_SUFFIX = _list
+MAX_ITEM_LIST_LENGTH = 50
+POSITION_FIELD = position_id
+HEAD_ENTITY_ID_FIELD = head_id
+TAIL_ENTITY_ID_FIELD = tail_id
+RELATION_ID_FIELD = relation_id
+ENTITY_ID_FIELD = entity_id
+benchmark_filename = None
+
+Other Hyper Parameters: 
+worker = 0
+wandb_project = recbole
+shuffle = True
+require_pow = False
+enable_amp = False
+enable_scaler = False
+transform = None
+numerical_features = []
+discretization = None
+kg_reverse_r = False
+entity_kg_num_interval = [0,inf)
+relation_kg_num_interval = [0,inf)
+MODEL_TYPE = ModelType.TRADITIONAL
+tail_ratio = 0.8
+MODEL_INPUT_TYPE = InputType.POINTWISE
+eval_type = EvaluatorType.RANKING
+single_spec = True
+local_rank = 0
+device = cpu
+valid_neg_sample_args = {'distribution': 'uniform', 'sample_num': 'none'}
+test_neg_sample_args = {'distribution': 'uniform', 'sample_num': 'none'}
+
+
+Wed 22 Apr 2026 12:33:01 INFO  ml100k_imdb
+The number of users: 944
+Average actions of users: 106.04453870625663
+The number of items: 1683
+Average actions of items: 59.45303210463734
+The number of inters: 100000
+The sparsity of the dataset: 93.70575143257098%
+Remain Fields: ['user_id', 'item_id', 'rating', 'timestamp', 'age', 'gender', 'occupation', 'zip', 'title', 'year', 'genres', 'director_id_list', 'writer_id_list', 'tmdb_id', 'producer_id_list', 'system_id_list', 'production_id_list', 'actor_id_list']
+Wed 22 Apr 2026 12:33:01 INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'uniform', 'sample_num': 1, 'alpha': 1.0, 'dynamic': False, 'candidate_num': 0}]
+Wed 22 Apr 2026 12:33:01 INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'RS': [0.7, 0.1, 0.2]}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+Wed 22 Apr 2026 12:33:01 INFO  Pop()
+Trainable parameters: 1
+Wed 22 Apr 2026 12:33:01 INFO  FLOPs: 1
+Wed 22 Apr 2026 12:33:04 INFO  epoch 0 training [time: 1.15s, train loss: 0.0000]
+Wed 22 Apr 2026 12:33:07 INFO  epoch 0 evaluating [time: 2.89s, valid_score: 0.063000]
+Wed 22 Apr 2026 12:33:07 INFO  valid result: 
+recall@10 : 0.063    precision@10 : 0.0449    ndcg@10 : 0.0587    occupationndcg@10 : 0.0982    genderndcg@10 : 0.0021    occupationrecall@10 : 0.1779    genderrecall@10 : 0.0003    providercoverage@10 : 0.0616    provideritemcoverage@10 : 0.0292    providerdtr@10 : 0.0    providermeanexposure@10 : 3.0335    upstreamcoverage@10 : 0.0662    upstreamitemcoverage@10 : 0.0312    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.0658    systemcoverage@10 : 0.3864    movieplatformitemcoverage@10 : 0.0577    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 5.8852    systemginiindex@10 : 0.874    itemcoverage@10 : 0.0398    giniindex@10 : 0.9888    shannonentropy@10 : 3.2198    tailpercentage@10 : 0.0
+Wed 22 Apr 2026 12:33:07 INFO  Saving current: saved\Pop-Apr-22-2026_12-33-01.pth
+Wed 22 Apr 2026 12:33:07 INFO  Loading model structure and parameters from saved\Pop-Apr-22-2026_12-33-01.pth
+Wed 22 Apr 2026 12:33:11 INFO  The running environment of this training is as follows:
++-------------+----------------+
+| Environment |     Usage      |
++=============+================+
+| CPU         |     6.80 %     |
++-------------+----------------+
+| GPU         |   0.0 / 0.0    |
++-------------+----------------+
+| Memory      | 0.41 G/15.37 G |
++-------------+----------------+
+Wed 22 Apr 2026 12:33:11 INFO  best valid : OrderedDict([('recall@10', 0.063), ('precision@10', 0.0449), ('ndcg@10', 0.0587), ('occupationndcg@10', 0.0982), ('genderndcg@10', 0.0021), ('occupationrecall@10', 0.1779), ('genderrecall@10', 0.0003), ('providercoverage@10', 0.0616), ('provideritemcoverage@10', 0.0292), ('providerdtr@10', 0.0), ('providermeanexposure@10', 3.0335), ('upstreamcoverage@10', 0.0662), ('upstreamitemcoverage@10', 0.0312), ('upstreamdtr@10', 0.0), ('upstreammeanexposure@10', 4.0658), ('systemcoverage@10', 0.3864), ('movieplatformitemcoverage@10', 0.0577), ('movieplatformdtr@10', 0.0), ('movieplatformmeanexposure@10', 5.8852), ('systemginiindex@10', 0.874), ('itemcoverage@10', 0.0398), ('giniindex@10', 0.9888), ('shannonentropy@10', 3.2198), ('tailpercentage@10', 0.0)])
+Wed 22 Apr 2026 12:33:11 INFO  test result: OrderedDict([('recall@10', 0.0579), ('precision@10', 0.0947), ('ndcg@10', 0.1008), ('occupationndcg@10', 0.1712), ('genderndcg@10', 0.0186), ('occupationrecall@10', 0.1253), ('genderrecall@10', 0.0008), ('providercoverage@10', 0.0628), ('provideritemcoverage@10', 0.0303), ('providerdtr@10', 0.0), ('providermeanexposure@10', 3.1007), ('upstreamcoverage@10', 0.0709), ('upstreamitemcoverage@10', 0.0332), ('upstreamdtr@10', 0.0), ('upstreammeanexposure@10', 4.0716), ('systemcoverage@10', 0.4091), ('movieplatformitemcoverage@10', 0.0663), ('movieplatformdtr@10', 0.0), ('movieplatformmeanexposure@10', 5.9595), ('systemginiindex@10', 0.8727), ('itemcoverage@10', 0.0428), ('giniindex@10', 0.9882), ('shannonentropy@10', 3.28), ('tailpercentage@10', 0.0)])

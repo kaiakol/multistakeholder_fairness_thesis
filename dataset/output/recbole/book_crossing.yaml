@@ -1,0 +1,23 @@
+# RecBole dataset config for Book-Crossing (Ziegler et al. 2005)
+# Update data_path if you run from a different working directory.
+dataset: book-crossing
+data_path: ../dataset/output/recbole
+
+field_separator: "\t"
+seq_separator: " "
+USER_ID_FIELD: user_id
+ITEM_ID_FIELD: item_id
+RATING_FIELD: rating
+val_interval:
+  rating: "[7,inf)"
+
+load_col:
+  inter: ["user_id", "item_id", "rating"]
+  item: ["item_id", "title", "author", "year", "publisher", "category"]
+  user: ["user_id", "age", "age_group", "location"]
+
+eval_args:
+  split: { "RS": [0.7, 0.1, 0.2] }
+  order: RO # random order — no timestamps in Book-Crossing
+  group_by: user
+  mode: full

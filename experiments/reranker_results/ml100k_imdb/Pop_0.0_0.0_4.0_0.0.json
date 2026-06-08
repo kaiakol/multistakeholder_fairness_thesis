@@ -1,0 +1,36 @@
+{
+  "model": "Pop",
+  "timestamp": "2026-05-06T20:22:50.289336Z",
+  "alpha": {
+    "consumer": 0.0,
+    "provider": 0.0,
+    "upstream": 4.0,
+    "system": 0.0
+  },
+  "seed": 42,
+  "k": 10,
+  "candidate_size": 500,
+  "keep_fraction": null,
+  "advantaged_group_id": 2,
+  "group_ndcg_preranking": {
+    "1": 0.008594322411457394,
+    "2": 0.009269996454167736
+  },
+  "metrics": {
+    "recall@10": 0.009815387582306464,
+    "precision@10": 0.011040339702760088,
+    "ndcg@10": 0.012834875280128942,
+    "genderndcg@10": 0.0005809339648839701,
+    "genderrecall@10": 0.0006509111164680476,
+    "provideritemcoverage@10": 0.39642135834806835,
+    "providermeanexposure@10": 6.068860259752369,
+    "upstreamitemcoverage@10": 0.44269738198309627,
+    "upstreammeanexposure@10": 7.004356903390201,
+    "systemitemcoverage@10": 0.3555533105972192,
+    "systemmeanexposure@10": 4.9011771626007565,
+    "systemginiindex@10": 0.8763484774898083,
+    "giniindex@10": 0.7131662573026379,
+    "shannonentropy@10": 6.3044059745074525,
+    "tailpercentage@10": 0.7789808917197452
+  }
+}

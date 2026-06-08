@@ -1,0 +1,605 @@
+Wed 06 May 2026 16:48:17 INFO  ['c:/Users/kaiak/Master/dataset/experiments/run_recbole.py']
+Wed 06 May 2026 16:48:17 INFO  
+General Hyper Parameters:
+gpu_id = 0
+use_gpu = True
+seed = 2020
+state = INFO
+reproducibility = True
+data_path = ../dataset/output/recbole\ml100k_imdb
+checkpoint_dir = saved
+show_progress = True
+save_dataset = False
+dataset_save_path = None
+save_dataloaders = False
+dataloaders_save_path = None
+log_wandb = False
+
+Training Hyper Parameters:
+epochs = 300
+train_batch_size = 2048
+learner = adam
+learning_rate = 0.001
+train_neg_sample_args = {'distribution': 'uniform', 'sample_num': 1, 'alpha': 1.0, 'dynamic': False, 'candidate_num': 0}
+eval_step = 1
+stopping_step = 10
+clip_grad_norm = None
+weight_decay = 0.0
+loss_decimal_place = 4
+
+Evaluation Hyper Parameters:
+eval_args = {'split': {'RS': [0.7, 0.1, 0.2]}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}
+repeatable = False
+metrics = ['Recall', 'Precision', 'NDCG', 'GenderNDCG', 'GenderRecall', 'ProviderItemCoverage', 'ProviderMeanExposure', 'UpstreamItemCoverage', 'UpstreamMeanExposure', 'SystemItemCoverage', 'SystemMeanExposure', 'SystemGiniIndex', 'ItemCoverage', 'GiniIndex', 'ShannonEntropy', 'TailPercentage']
+topk = [10]
+valid_metric = Recall@10
+valid_metric_bigger = True
+eval_batch_size = 4096
+metric_decimal_place = 4
+
+Dataset Hyper Parameters:
+field_separator = 	
+seq_separator = |
+USER_ID_FIELD = user_id
+ITEM_ID_FIELD = item_id
+RATING_FIELD = rating
+TIME_FIELD = timestamp
+seq_len = None
+LABEL_FIELD = label
+threshold = None
+NEG_PREFIX = neg_
+load_col = {'inter': ['user_id', 'item_id', 'rating', 'timestamp'], 'item': ['item_id', 'title', 'year', 'genres', 'director_id_list', 'writer_id_list', 'tmdb_id', 'producer_id_list', 'system_id_list', 'production_id_list', 'actor_id_list'], 'user': ['user_id', 'age', 'gender', 'occupation', 'zip']}
+unload_col = None
+unused_col = None
+additional_feat_suffix = None
+rm_dup_inter = None
+val_interval = {'rating': '[4,inf)'}
+filter_inter_by_user_or_item = True
+user_inter_num_interval = [0,inf)
+item_inter_num_interval = [0,inf)
+alias_of_user_id = None
+alias_of_item_id = None
+alias_of_entity_id = None
+alias_of_relation_id = None
+preload_weight = None
+normalize_field = None
+normalize_all = None
+ITEM_LIST_LENGTH_FIELD = item_length
+LIST_SUFFIX = _list
+MAX_ITEM_LIST_LENGTH = 50
+POSITION_FIELD = position_id
+HEAD_ENTITY_ID_FIELD = head_id
+TAIL_ENTITY_ID_FIELD = tail_id
+RELATION_ID_FIELD = relation_id
+ENTITY_ID_FIELD = entity_id
+benchmark_filename = None
+
+Other Hyper Parameters: 
+worker = 0
+wandb_project = recbole
+shuffle = True
+require_pow = False
+enable_amp = False
+enable_scaler = False
+transform = None
+mlp_hidden_size = [600]
+latent_dimension = 128
+dropout_prob = 0.5
+anneal_cap = 0.2
+total_anneal_steps = 200000
+numerical_features = []
+discretization = None
+kg_reverse_r = False
+entity_kg_num_interval = [0,inf)
+relation_kg_num_interval = [0,inf)
+MODEL_TYPE = ModelType.GENERAL
+tail_ratio = 0.8
+MODEL_INPUT_TYPE = InputType.PAIRWISE
+eval_type = EvaluatorType.RANKING
+single_spec = True
+local_rank = 0
+device = cpu
+valid_neg_sample_args = {'distribution': 'uniform', 'sample_num': 'none'}
+test_neg_sample_args = {'distribution': 'uniform', 'sample_num': 'none'}
+
+
+Wed 06 May 2026 16:48:18 INFO  ml100k_imdb
+The number of users: 944
+Average actions of users: 58.78450106157113
+The number of items: 1683
+Average actions of items: 38.26883206634416
+The number of inters: 55375
+The sparsity of the dataset: 96.51455985578617%
+Remain Fields: ['user_id', 'item_id', 'rating', 'timestamp', 'age', 'gender', 'occupation', 'zip', 'title', 'year', 'genres', 'director_id_list', 'writer_id_list', 'tmdb_id', 'producer_id_list', 'system_id_list', 'production_id_list', 'actor_id_list']
+Wed 06 May 2026 16:48:18 INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'uniform', 'sample_num': 1, 'alpha': 1.0, 'dynamic': False, 'candidate_num': 0}]
+Wed 06 May 2026 16:48:18 INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'RS': [0.7, 0.1, 0.2]}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+Wed 06 May 2026 16:48:18 INFO  MultiVAE(
+  (encoder): Sequential(
+    (0): Linear(in_features=1683, out_features=600, bias=True)
+    (1): Tanh()
+    (2): Linear(in_features=600, out_features=128, bias=True)
+  )
+  (decoder): Sequential(
+    (0): Linear(in_features=64, out_features=600, bias=True)
+    (1): Tanh()
+    (2): Linear(in_features=600, out_features=1683, bias=True)
+  )
+)
+Trainable parameters: 2137811
+Wed 06 May 2026 16:48:19 INFO  FLOPs: 2134800.0
+Wed 06 May 2026 16:48:21 INFO  epoch 0 training [time: 0.25s, train loss: 310.9792]
+Wed 06 May 2026 16:48:23 INFO  epoch 0 evaluating [time: 2.03s, valid_score: 0.026700]
+Wed 06 May 2026 16:48:23 INFO  valid result: 
+recall@10 : 0.0267    precision@10 : 0.0141    ndcg@10 : 0.0219    genderndcg@10 : 0.0025    genderrecall@10 : 0.0034    provideritemcoverage@10 : 0.4432    providermeanexposure@10 : 5.5703    upstreamitemcoverage@10 : 0.4632    upstreammeanexposure@10 : 4.7907    systemitemcoverage@10 : 0.4638    systemmeanexposure@10 : 6.1463    systemginiindex@10 : 0.8433    itemcoverage@10 : 0.473    giniindex@10 : 0.8795    shannonentropy@10 : 5.4571    tailpercentage@10 : 0.4143
+Wed 06 May 2026 16:48:23 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:48:23 INFO  epoch 1 training [time: 0.11s, train loss: 310.4486]
+Wed 06 May 2026 16:48:25 INFO  epoch 1 evaluating [time: 1.74s, valid_score: 0.047600]
+Wed 06 May 2026 16:48:25 INFO  valid result: 
+recall@10 : 0.0476    precision@10 : 0.021    ndcg@10 : 0.035    genderndcg@10 : 0.0082    genderrecall@10 : 0.0167    provideritemcoverage@10 : 0.152    providermeanexposure@10 : 4.8896    upstreamitemcoverage@10 : 0.1491    upstreammeanexposure@10 : 4.0744    systemitemcoverage@10 : 0.1804    systemmeanexposure@10 : 5.81    systemginiindex@10 : 0.8622    itemcoverage@10 : 0.1598    giniindex@10 : 0.9692    shannonentropy@10 : 4.1946    tailpercentage@10 : 0.1823
+Wed 06 May 2026 16:48:25 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:48:25 INFO  epoch 2 training [time: 0.12s, train loss: 309.2942]
+Wed 06 May 2026 16:48:27 INFO  epoch 2 evaluating [time: 2.13s, valid_score: 0.054100]
+Wed 06 May 2026 16:48:27 INFO  valid result: 
+recall@10 : 0.0541    precision@10 : 0.024    ndcg@10 : 0.0388    genderndcg@10 : 0.01    genderrecall@10 : 0.0255    provideritemcoverage@10 : 0.0725    providermeanexposure@10 : 4.6593    upstreamitemcoverage@10 : 0.0674    upstreammeanexposure@10 : 3.8109    systemitemcoverage@10 : 0.1051    systemmeanexposure@10 : 6.2026    systemginiindex@10 : 0.8689    itemcoverage@10 : 0.0772    giniindex@10 : 0.9838    shannonentropy@10 : 3.5977    tailpercentage@10 : 0.1439
+Wed 06 May 2026 16:48:27 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:48:27 INFO  epoch 3 training [time: 0.13s, train loss: 307.1598]
+Wed 06 May 2026 16:48:29 INFO  epoch 3 evaluating [time: 1.88s, valid_score: 0.058800]
+Wed 06 May 2026 16:48:29 INFO  valid result: 
+recall@10 : 0.0588    precision@10 : 0.0255    ndcg@10 : 0.041    genderndcg@10 : 0.0134    genderrecall@10 : 0.0222    provideritemcoverage@10 : 0.0468    providermeanexposure@10 : 4.3599    upstreamitemcoverage@10 : 0.041    upstreammeanexposure@10 : 3.6415    systemitemcoverage@10 : 0.0757    systemmeanexposure@10 : 6.5328    systemginiindex@10 : 0.8743    itemcoverage@10 : 0.0481    giniindex@10 : 0.9885    shannonentropy@10 : 3.2595    tailpercentage@10 : 0.1335
+Wed 06 May 2026 16:48:29 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:48:29 INFO  epoch 4 training [time: 0.12s, train loss: 303.8756]
+Wed 06 May 2026 16:48:31 INFO  epoch 4 evaluating [time: 1.90s, valid_score: 0.061300]
+Wed 06 May 2026 16:48:31 INFO  valid result: 
+recall@10 : 0.0613    precision@10 : 0.0262    ndcg@10 : 0.0417    genderndcg@10 : 0.0167    genderrecall@10 : 0.0239    provideritemcoverage@10 : 0.0292    providermeanexposure@10 : 4.2444    upstreamitemcoverage@10 : 0.0294    upstreammeanexposure@10 : 3.5533    systemitemcoverage@10 : 0.0547    systemmeanexposure@10 : 7.0586    systemginiindex@10 : 0.877    itemcoverage@10 : 0.0345    giniindex@10 : 0.9905    shannonentropy@10 : 3.0525    tailpercentage@10 : 0.1214
+Wed 06 May 2026 16:48:31 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:48:31 INFO  epoch 5 training [time: 0.12s, train loss: 299.1230]
+Wed 06 May 2026 16:48:33 INFO  epoch 5 evaluating [time: 1.81s, valid_score: 0.057400]
+Wed 06 May 2026 16:48:33 INFO  valid result: 
+recall@10 : 0.0574    precision@10 : 0.0256    ndcg@10 : 0.0398    genderndcg@10 : 0.0219    genderrecall@10 : 0.0293    provideritemcoverage@10 : 0.0233    providermeanexposure@10 : 4.2994    upstreamitemcoverage@10 : 0.0229    upstreammeanexposure@10 : 3.4892    systemitemcoverage@10 : 0.0431    systemmeanexposure@10 : 7.5097    systemginiindex@10 : 0.8785    itemcoverage@10 : 0.0255    giniindex@10 : 0.9913    shannonentropy@10 : 2.9336    tailpercentage@10 : 0.0999
+Wed 06 May 2026 16:48:33 INFO  epoch 6 training [time: 0.12s, train loss: 292.7562]
+Wed 06 May 2026 16:48:35 INFO  epoch 6 evaluating [time: 2.12s, valid_score: 0.059300]
+Wed 06 May 2026 16:48:35 INFO  valid result: 
+recall@10 : 0.0593    precision@10 : 0.0276    ndcg@10 : 0.0416    genderndcg@10 : 0.0216    genderrecall@10 : 0.0256    provideritemcoverage@10 : 0.0195    providermeanexposure@10 : 4.4194    upstreamitemcoverage@10 : 0.0165    upstreammeanexposure@10 : 2.8077    systemitemcoverage@10 : 0.0373    systemmeanexposure@10 : 8.65    systemginiindex@10 : 0.8801    itemcoverage@10 : 0.0196    giniindex@10 : 0.9917    shannonentropy@10 : 2.878    tailpercentage@10 : 0.0074
+Wed 06 May 2026 16:48:36 INFO  epoch 7 training [time: 0.13s, train loss: 285.3152]
+Wed 06 May 2026 16:48:37 INFO  epoch 7 evaluating [time: 1.78s, valid_score: 0.059600]
+Wed 06 May 2026 16:48:37 INFO  valid result: 
+recall@10 : 0.0596    precision@10 : 0.028    ndcg@10 : 0.042    genderndcg@10 : 0.0237    genderrecall@10 : 0.0272    provideritemcoverage@10 : 0.018    providermeanexposure@10 : 4.5601    upstreamitemcoverage@10 : 0.0155    upstreammeanexposure@10 : 2.7546    systemitemcoverage@10 : 0.0393    systemmeanexposure@10 : 8.9306    systemginiindex@10 : 0.8793    itemcoverage@10 : 0.0202    giniindex@10 : 0.9918    shannonentropy@10 : 2.8517    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:48:38 INFO  epoch 8 training [time: 0.11s, train loss: 278.3098]
+Wed 06 May 2026 16:48:39 INFO  epoch 8 evaluating [time: 1.83s, valid_score: 0.059300]
+Wed 06 May 2026 16:48:39 INFO  valid result: 
+recall@10 : 0.0593    precision@10 : 0.029    ndcg@10 : 0.0423    genderndcg@10 : 0.0235    genderrecall@10 : 0.0281    provideritemcoverage@10 : 0.0176    providermeanexposure@10 : 4.9529    upstreamitemcoverage@10 : 0.0169    upstreammeanexposure@10 : 2.8972    systemitemcoverage@10 : 0.0424    systemmeanexposure@10 : 8.9209    systemginiindex@10 : 0.8812    itemcoverage@10 : 0.0214    giniindex@10 : 0.9918    shannonentropy@10 : 2.8546    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:48:39 INFO  epoch 9 training [time: 0.11s, train loss: 273.2256]
+Wed 06 May 2026 16:48:41 INFO  epoch 9 evaluating [time: 1.85s, valid_score: 0.071700]
+Wed 06 May 2026 16:48:41 INFO  valid result: 
+recall@10 : 0.0717    precision@10 : 0.032    ndcg@10 : 0.0503    genderndcg@10 : 0.0253    genderrecall@10 : 0.0329    provideritemcoverage@10 : 0.0197    providermeanexposure@10 : 4.4844    upstreamitemcoverage@10 : 0.0169    upstreammeanexposure@10 : 3.1043    systemitemcoverage@10 : 0.0427    systemmeanexposure@10 : 7.4643    systemginiindex@10 : 0.8747    itemcoverage@10 : 0.0232    giniindex@10 : 0.9914    shannonentropy@10 : 2.9095    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:48:41 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:48:41 INFO  epoch 10 training [time: 0.11s, train loss: 271.6130]
+Wed 06 May 2026 16:48:43 INFO  epoch 10 evaluating [time: 1.96s, valid_score: 0.077400]
+Wed 06 May 2026 16:48:43 INFO  valid result: 
+recall@10 : 0.0774    precision@10 : 0.0347    ndcg@10 : 0.062    genderndcg@10 : 0.0129    genderrecall@10 : 0.0242    provideritemcoverage@10 : 0.0224    providermeanexposure@10 : 4.1556    upstreamitemcoverage@10 : 0.0194    upstreammeanexposure@10 : 2.5593    systemitemcoverage@10 : 0.0503    systemmeanexposure@10 : 7.4399    systemginiindex@10 : 0.8689    itemcoverage@10 : 0.0285    giniindex@10 : 0.991    shannonentropy@10 : 2.974    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:48:43 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:48:44 INFO  epoch 11 training [time: 0.12s, train loss: 271.7776]
+Wed 06 May 2026 16:48:45 INFO  epoch 11 evaluating [time: 1.93s, valid_score: 0.078300]
+Wed 06 May 2026 16:48:45 INFO  valid result: 
+recall@10 : 0.0783    precision@10 : 0.0365    ndcg@10 : 0.0686    genderndcg@10 : 0.012    genderrecall@10 : 0.021    provideritemcoverage@10 : 0.0264    providermeanexposure@10 : 4.1602    upstreamitemcoverage@10 : 0.0221    upstreammeanexposure@10 : 2.874    systemitemcoverage@10 : 0.0546    systemmeanexposure@10 : 7.5022    systemginiindex@10 : 0.8722    itemcoverage@10 : 0.0321    giniindex@10 : 0.9903    shannonentropy@10 : 3.0548    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:48:46 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:48:46 INFO  epoch 12 training [time: 0.10s, train loss: 272.9242]
+Wed 06 May 2026 16:48:47 INFO  epoch 12 evaluating [time: 1.80s, valid_score: 0.081700]
+Wed 06 May 2026 16:48:47 INFO  valid result: 
+recall@10 : 0.0817    precision@10 : 0.0363    ndcg@10 : 0.07    genderndcg@10 : 0.0104    genderrecall@10 : 0.0238    provideritemcoverage@10 : 0.0245    providermeanexposure@10 : 3.8771    upstreamitemcoverage@10 : 0.0231    upstreammeanexposure@10 : 3.1857    systemitemcoverage@10 : 0.0437    systemmeanexposure@10 : 6.31    systemginiindex@10 : 0.876    itemcoverage@10 : 0.0315    giniindex@10 : 0.99    shannonentropy@10 : 3.0862    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:48:47 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:48:48 INFO  epoch 13 training [time: 0.13s, train loss: 272.9264]
+Wed 06 May 2026 16:48:49 INFO  epoch 13 evaluating [time: 1.90s, valid_score: 0.076700]
+Wed 06 May 2026 16:48:49 INFO  valid result: 
+recall@10 : 0.0767    precision@10 : 0.0337    ndcg@10 : 0.0664    genderndcg@10 : 0.0059    genderrecall@10 : 0.0145    provideritemcoverage@10 : 0.0268    providermeanexposure@10 : 4.3883    upstreamitemcoverage@10 : 0.0287    upstreammeanexposure@10 : 3.6026    systemitemcoverage@10 : 0.0469    systemmeanexposure@10 : 4.5929    systemginiindex@10 : 0.8729    itemcoverage@10 : 0.0345    giniindex@10 : 0.9901    shannonentropy@10 : 3.0596    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:48:50 INFO  epoch 14 training [time: 0.12s, train loss: 271.9054]
+Wed 06 May 2026 16:48:51 INFO  epoch 14 evaluating [time: 1.84s, valid_score: 0.080700]
+Wed 06 May 2026 16:48:51 INFO  valid result: 
+recall@10 : 0.0807    precision@10 : 0.0347    ndcg@10 : 0.0684    genderndcg@10 : 0.0027    genderrecall@10 : 0.0068    provideritemcoverage@10 : 0.0239    providermeanexposure@10 : 4.3364    upstreamitemcoverage@10 : 0.0275    upstreammeanexposure@10 : 3.9108    systemitemcoverage@10 : 0.0444    systemmeanexposure@10 : 4.1435    systemginiindex@10 : 0.8727    itemcoverage@10 : 0.0339    giniindex@10 : 0.9902    shannonentropy@10 : 3.0423    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:48:52 INFO  epoch 15 training [time: 0.13s, train loss: 270.0100]
+Wed 06 May 2026 16:48:53 INFO  epoch 15 evaluating [time: 1.91s, valid_score: 0.082200]
+Wed 06 May 2026 16:48:53 INFO  valid result: 
+recall@10 : 0.0822    precision@10 : 0.0356    ndcg@10 : 0.0691    genderndcg@10 : 0.0028    genderrecall@10 : 0.0067    provideritemcoverage@10 : 0.0212    providermeanexposure@10 : 4.3372    upstreamitemcoverage@10 : 0.027    upstreammeanexposure@10 : 4.0051    systemitemcoverage@10 : 0.0353    systemmeanexposure@10 : 4.0021    systemginiindex@10 : 0.8732    itemcoverage@10 : 0.0333    giniindex@10 : 0.9904    shannonentropy@10 : 3.0339    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:48:53 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:48:54 INFO  epoch 16 training [time: 0.11s, train loss: 268.4022]
+Wed 06 May 2026 16:48:55 INFO  epoch 16 evaluating [time: 1.88s, valid_score: 0.081600]
+Wed 06 May 2026 16:48:55 INFO  valid result: 
+recall@10 : 0.0816    precision@10 : 0.0351    ndcg@10 : 0.0684    genderndcg@10 : 0.0028    genderrecall@10 : 0.0071    provideritemcoverage@10 : 0.0212    providermeanexposure@10 : 4.2697    upstreamitemcoverage@10 : 0.0269    upstreammeanexposure@10 : 4.0364    systemitemcoverage@10 : 0.0428    systemmeanexposure@10 : 3.9961    systemginiindex@10 : 0.8729    itemcoverage@10 : 0.0333    giniindex@10 : 0.9904    shannonentropy@10 : 3.0333    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:48:56 INFO  epoch 17 training [time: 0.13s, train loss: 267.5999]
+Wed 06 May 2026 16:48:58 INFO  epoch 17 evaluating [time: 2.02s, valid_score: 0.081800]
+Wed 06 May 2026 16:48:58 INFO  valid result: 
+recall@10 : 0.0818    precision@10 : 0.0359    ndcg@10 : 0.0688    genderndcg@10 : 0.0028    genderrecall@10 : 0.0067    provideritemcoverage@10 : 0.0218    providermeanexposure@10 : 4.1843    upstreamitemcoverage@10 : 0.0264    upstreammeanexposure@10 : 4.048    systemitemcoverage@10 : 0.0526    systemmeanexposure@10 : 4.1286    systemginiindex@10 : 0.8724    itemcoverage@10 : 0.0333    giniindex@10 : 0.9904    shannonentropy@10 : 3.0376    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:48:58 INFO  epoch 18 training [time: 0.11s, train loss: 267.0126]
+Wed 06 May 2026 16:49:00 INFO  epoch 18 evaluating [time: 1.87s, valid_score: 0.081800]
+Wed 06 May 2026 16:49:00 INFO  valid result: 
+recall@10 : 0.0818    precision@10 : 0.0357    ndcg@10 : 0.0691    genderndcg@10 : 0.0033    genderrecall@10 : 0.0058    provideritemcoverage@10 : 0.022    providermeanexposure@10 : 4.1614    upstreamitemcoverage@10 : 0.027    upstreammeanexposure@10 : 4.0359    systemitemcoverage@10 : 0.0579    systemmeanexposure@10 : 4.3237    systemginiindex@10 : 0.872    itemcoverage@10 : 0.0333    giniindex@10 : 0.9902    shannonentropy@10 : 3.0569    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:00 INFO  epoch 19 training [time: 0.11s, train loss: 266.6747]
+Wed 06 May 2026 16:49:02 INFO  epoch 19 evaluating [time: 1.85s, valid_score: 0.088700]
+Wed 06 May 2026 16:49:02 INFO  valid result: 
+recall@10 : 0.0887    precision@10 : 0.0366    ndcg@10 : 0.0717    genderndcg@10 : 0.0018    genderrecall@10 : 0.0027    provideritemcoverage@10 : 0.0241    providermeanexposure@10 : 4.3475    upstreamitemcoverage@10 : 0.0279    upstreammeanexposure@10 : 3.9473    systemitemcoverage@10 : 0.0603    systemmeanexposure@10 : 4.9973    systemginiindex@10 : 0.8716    itemcoverage@10 : 0.0351    giniindex@10 : 0.9899    shannonentropy@10 : 3.0951    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:02 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:02 INFO  epoch 20 training [time: 0.10s, train loss: 266.3607]
+Wed 06 May 2026 16:49:04 INFO  epoch 20 evaluating [time: 1.84s, valid_score: 0.087800]
+Wed 06 May 2026 16:49:04 INFO  valid result: 
+recall@10 : 0.0878    precision@10 : 0.0342    ndcg@10 : 0.0703    genderndcg@10 : 0.0    genderrecall@10 : 0.0036    provideritemcoverage@10 : 0.0262    providermeanexposure@10 : 4.5217    upstreamitemcoverage@10 : 0.026    upstreammeanexposure@10 : 3.6298    systemitemcoverage@10 : 0.0572    systemmeanexposure@10 : 5.8218    systemginiindex@10 : 0.8699    itemcoverage@10 : 0.0345    giniindex@10 : 0.9896    shannonentropy@10 : 3.1259    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:04 INFO  epoch 21 training [time: 0.25s, train loss: 266.0329]
+Wed 06 May 2026 16:49:06 INFO  epoch 21 evaluating [time: 1.91s, valid_score: 0.091000]
+Wed 06 May 2026 16:49:06 INFO  valid result: 
+recall@10 : 0.091    precision@10 : 0.034    ndcg@10 : 0.0712    genderndcg@10 : 0.0034    genderrecall@10 : 0.0135    provideritemcoverage@10 : 0.0269    providermeanexposure@10 : 4.3919    upstreamitemcoverage@10 : 0.0248    upstreammeanexposure@10 : 3.2494    systemitemcoverage@10 : 0.0581    systemmeanexposure@10 : 6.1101    systemginiindex@10 : 0.8635    itemcoverage@10 : 0.0351    giniindex@10 : 0.9892    shannonentropy@10 : 3.1634    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:06 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:06 INFO  epoch 22 training [time: 0.10s, train loss: 265.6019]
+Wed 06 May 2026 16:49:08 INFO  epoch 22 evaluating [time: 1.93s, valid_score: 0.096500]
+Wed 06 May 2026 16:49:08 INFO  valid result: 
+recall@10 : 0.0965    precision@10 : 0.0355    ndcg@10 : 0.074    genderndcg@10 : 0.003    genderrecall@10 : 0.0162    provideritemcoverage@10 : 0.0346    providermeanexposure@10 : 4.4945    upstreamitemcoverage@10 : 0.0278    upstreammeanexposure@10 : 3.1867    systemitemcoverage@10 : 0.0603    systemmeanexposure@10 : 6.1816    systemginiindex@10 : 0.8605    itemcoverage@10 : 0.0374    giniindex@10 : 0.989    shannonentropy@10 : 3.1919    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:08 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:08 INFO  epoch 23 training [time: 0.13s, train loss: 265.0078]
+Wed 06 May 2026 16:49:10 INFO  epoch 23 evaluating [time: 1.97s, valid_score: 0.097800]
+Wed 06 May 2026 16:49:10 INFO  valid result: 
+recall@10 : 0.0978    precision@10 : 0.0363    ndcg@10 : 0.0744    genderndcg@10 : 0.0045    genderrecall@10 : 0.0178    provideritemcoverage@10 : 0.035    providermeanexposure@10 : 4.5944    upstreamitemcoverage@10 : 0.0283    upstreammeanexposure@10 : 3.182    systemitemcoverage@10 : 0.0588    systemmeanexposure@10 : 6.1001    systemginiindex@10 : 0.8597    itemcoverage@10 : 0.0392    giniindex@10 : 0.9886    shannonentropy@10 : 3.234    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:10 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:10 INFO  epoch 24 training [time: 0.13s, train loss: 264.3919]
+Wed 06 May 2026 16:49:13 INFO  epoch 24 evaluating [time: 2.45s, valid_score: 0.098800]
+Wed 06 May 2026 16:49:13 INFO  valid result: 
+recall@10 : 0.0988    precision@10 : 0.0365    ndcg@10 : 0.0753    genderndcg@10 : 0.0037    genderrecall@10 : 0.0162    provideritemcoverage@10 : 0.035    providermeanexposure@10 : 4.7001    upstreamitemcoverage@10 : 0.0295    upstreammeanexposure@10 : 3.1751    systemitemcoverage@10 : 0.0621    systemmeanexposure@10 : 6.0585    systemginiindex@10 : 0.8599    itemcoverage@10 : 0.0404    giniindex@10 : 0.9883    shannonentropy@10 : 3.2694    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:13 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:13 INFO  epoch 25 training [time: 0.11s, train loss: 263.7391]
+Wed 06 May 2026 16:49:15 INFO  epoch 25 evaluating [time: 1.83s, valid_score: 0.100000]
+Wed 06 May 2026 16:49:15 INFO  valid result: 
+recall@10 : 0.1    precision@10 : 0.0375    ndcg@10 : 0.0767    genderndcg@10 : 0.0045    genderrecall@10 : 0.0115    provideritemcoverage@10 : 0.0372    providermeanexposure@10 : 4.7968    upstreamitemcoverage@10 : 0.0326    upstreammeanexposure@10 : 3.1705    systemitemcoverage@10 : 0.0645    systemmeanexposure@10 : 6.0531    systemginiindex@10 : 0.8619    itemcoverage@10 : 0.044    giniindex@10 : 0.9878    shannonentropy@10 : 3.3155    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:15 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:15 INFO  epoch 26 training [time: 0.13s, train loss: 263.0933]
+Wed 06 May 2026 16:49:17 INFO  epoch 26 evaluating [time: 1.94s, valid_score: 0.102700]
+Wed 06 May 2026 16:49:17 INFO  valid result: 
+recall@10 : 0.1027    precision@10 : 0.0384    ndcg@10 : 0.078    genderndcg@10 : 0.0054    genderrecall@10 : 0.0152    provideritemcoverage@10 : 0.0387    providermeanexposure@10 : 4.8296    upstreamitemcoverage@10 : 0.0329    upstreammeanexposure@10 : 3.1787    systemitemcoverage@10 : 0.0667    systemmeanexposure@10 : 5.9908    systemginiindex@10 : 0.8642    itemcoverage@10 : 0.0446    giniindex@10 : 0.9871    shannonentropy@10 : 3.3725    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:17 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:17 INFO  epoch 27 training [time: 0.08s, train loss: 262.2461]
+Wed 06 May 2026 16:49:18 INFO  epoch 27 evaluating [time: 1.72s, valid_score: 0.107100]
+Wed 06 May 2026 16:49:18 INFO  valid result: 
+recall@10 : 0.1071    precision@10 : 0.0395    ndcg@10 : 0.0812    genderndcg@10 : 0.0046    genderrecall@10 : 0.0119    provideritemcoverage@10 : 0.0383    providermeanexposure@10 : 4.7714    upstreamitemcoverage@10 : 0.0355    upstreammeanexposure@10 : 3.2172    systemitemcoverage@10 : 0.0653    systemmeanexposure@10 : 5.9356    systemginiindex@10 : 0.8649    itemcoverage@10 : 0.0469    giniindex@10 : 0.9864    shannonentropy@10 : 3.4273    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:18 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:19 INFO  epoch 28 training [time: 0.10s, train loss: 261.5948]
+Wed 06 May 2026 16:49:20 INFO  epoch 28 evaluating [time: 1.68s, valid_score: 0.109400]
+Wed 06 May 2026 16:49:20 INFO  valid result: 
+recall@10 : 0.1094    precision@10 : 0.0412    ndcg@10 : 0.0822    genderndcg@10 : 0.0077    genderrecall@10 : 0.0185    provideritemcoverage@10 : 0.0413    providermeanexposure@10 : 4.6835    upstreamitemcoverage@10 : 0.0386    upstreammeanexposure@10 : 3.2963    systemitemcoverage@10 : 0.0637    systemmeanexposure@10 : 5.7507    systemginiindex@10 : 0.8646    itemcoverage@10 : 0.0499    giniindex@10 : 0.9856    shannonentropy@10 : 3.4881    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:20 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:20 INFO  epoch 29 training [time: 0.09s, train loss: 260.8449]
+Wed 06 May 2026 16:49:22 INFO  epoch 29 evaluating [time: 1.81s, valid_score: 0.109500]
+Wed 06 May 2026 16:49:22 INFO  valid result: 
+recall@10 : 0.1095    precision@10 : 0.0409    ndcg@10 : 0.0823    genderndcg@10 : 0.001    genderrecall@10 : 0.006    provideritemcoverage@10 : 0.0472    providermeanexposure@10 : 4.5923    upstreamitemcoverage@10 : 0.0417    upstreammeanexposure@10 : 3.3745    systemitemcoverage@10 : 0.0684    systemmeanexposure@10 : 5.6139    systemginiindex@10 : 0.8643    itemcoverage@10 : 0.0523    giniindex@10 : 0.9847    shannonentropy@10 : 3.5457    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:22 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:22 INFO  epoch 30 training [time: 0.12s, train loss: 259.9244]
+Wed 06 May 2026 16:49:24 INFO  epoch 30 evaluating [time: 1.66s, valid_score: 0.108000]
+Wed 06 May 2026 16:49:24 INFO  valid result: 
+recall@10 : 0.108    precision@10 : 0.0401    ndcg@10 : 0.0807    genderndcg@10 : 0.0008    genderrecall@10 : 0.0034    provideritemcoverage@10 : 0.0475    providermeanexposure@10 : 4.5931    upstreamitemcoverage@10 : 0.0438    upstreammeanexposure@10 : 3.4469    systemitemcoverage@10 : 0.0694    systemmeanexposure@10 : 5.6614    systemginiindex@10 : 0.8643    itemcoverage@10 : 0.0547    giniindex@10 : 0.9837    shannonentropy@10 : 3.6133    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:24 INFO  epoch 31 training [time: 0.13s, train loss: 259.1063]
+Wed 06 May 2026 16:49:26 INFO  epoch 31 evaluating [time: 1.64s, valid_score: 0.108800]
+Wed 06 May 2026 16:49:26 INFO  valid result: 
+recall@10 : 0.1088    precision@10 : 0.0407    ndcg@10 : 0.0803    genderndcg@10 : 0.0056    genderrecall@10 : 0.0095    provideritemcoverage@10 : 0.0507    providermeanexposure@10 : 4.658    upstreamitemcoverage@10 : 0.0485    upstreammeanexposure@10 : 3.5168    systemitemcoverage@10 : 0.074    systemmeanexposure@10 : 5.6387    systemginiindex@10 : 0.8648    itemcoverage@10 : 0.06    giniindex@10 : 0.9823    shannonentropy@10 : 3.6978    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:26 INFO  epoch 32 training [time: 0.13s, train loss: 258.1036]
+Wed 06 May 2026 16:49:28 INFO  epoch 32 evaluating [time: 1.78s, valid_score: 0.107600]
+Wed 06 May 2026 16:49:28 INFO  valid result: 
+recall@10 : 0.1076    precision@10 : 0.0403    ndcg@10 : 0.0779    genderndcg@10 : 0.0162    genderrecall@10 : 0.0256    provideritemcoverage@10 : 0.0638    providermeanexposure@10 : 4.7688    upstreamitemcoverage@10 : 0.0579    upstreammeanexposure@10 : 3.5756    systemitemcoverage@10 : 0.0825    systemmeanexposure@10 : 5.5641    systemginiindex@10 : 0.8649    itemcoverage@10 : 0.0701    giniindex@10 : 0.9806    shannonentropy@10 : 3.7861    tailpercentage@10 : 0.0001
+Wed 06 May 2026 16:49:28 INFO  epoch 33 training [time: 0.11s, train loss: 257.1100]
+Wed 06 May 2026 16:49:29 INFO  epoch 33 evaluating [time: 1.67s, valid_score: 0.102900]
+Wed 06 May 2026 16:49:29 INFO  valid result: 
+recall@10 : 0.1029    precision@10 : 0.0386    ndcg@10 : 0.0749    genderndcg@10 : 0.0173    genderrecall@10 : 0.0177    provideritemcoverage@10 : 0.0667    providermeanexposure@10 : 4.8554    upstreamitemcoverage@10 : 0.0645    upstreammeanexposure@10 : 3.6448    systemitemcoverage@10 : 0.092    systemmeanexposure@10 : 5.4907    systemginiindex@10 : 0.8654    itemcoverage@10 : 0.0761    giniindex@10 : 0.9788    shannonentropy@10 : 3.8791    tailpercentage@10 : 0.0
+Wed 06 May 2026 16:49:30 INFO  epoch 34 training [time: 0.09s, train loss: 256.0928]
+Wed 06 May 2026 16:49:32 INFO  epoch 34 evaluating [time: 1.97s, valid_score: 0.103700]
+Wed 06 May 2026 16:49:32 INFO  valid result: 
+recall@10 : 0.1037    precision@10 : 0.0383    ndcg@10 : 0.075    genderndcg@10 : 0.0203    genderrecall@10 : 0.0183    provideritemcoverage@10 : 0.0764    providermeanexposure@10 : 4.9179    upstreamitemcoverage@10 : 0.0715    upstreammeanexposure@10 : 3.7025    systemitemcoverage@10 : 0.0987    systemmeanexposure@10 : 5.4234    systemginiindex@10 : 0.8659    itemcoverage@10 : 0.0862    giniindex@10 : 0.9766    shannonentropy@10 : 3.9748    tailpercentage@10 : 0.0007
+Wed 06 May 2026 16:49:32 INFO  epoch 35 training [time: 0.12s, train loss: 255.1325]
+Wed 06 May 2026 16:49:34 INFO  epoch 35 evaluating [time: 1.86s, valid_score: 0.101400]
+Wed 06 May 2026 16:49:34 INFO  valid result: 
+recall@10 : 0.1014    precision@10 : 0.038    ndcg@10 : 0.0727    genderndcg@10 : 0.0213    genderrecall@10 : 0.0235    provideritemcoverage@10 : 0.0821    providermeanexposure@10 : 4.9345    upstreamitemcoverage@10 : 0.0799    upstreammeanexposure@10 : 3.7514    systemitemcoverage@10 : 0.1111    systemmeanexposure@10 : 5.4171    systemginiindex@10 : 0.8661    itemcoverage@10 : 0.0939    giniindex@10 : 0.9743    shannonentropy@10 : 4.0683    tailpercentage@10 : 0.0011
+Wed 06 May 2026 16:49:34 INFO  epoch 36 training [time: 0.11s, train loss: 254.2391]
+Wed 06 May 2026 16:49:35 INFO  epoch 36 evaluating [time: 1.83s, valid_score: 0.096400]
+Wed 06 May 2026 16:49:35 INFO  valid result: 
+recall@10 : 0.0964    precision@10 : 0.0375    ndcg@10 : 0.0702    genderndcg@10 : 0.0196    genderrecall@10 : 0.0163    provideritemcoverage@10 : 0.0903    providermeanexposure@10 : 4.9119    upstreamitemcoverage@10 : 0.0879    upstreammeanexposure@10 : 3.7844    systemitemcoverage@10 : 0.1279    systemmeanexposure@10 : 5.5174    systemginiindex@10 : 0.8656    itemcoverage@10 : 0.101    giniindex@10 : 0.9719    shannonentropy@10 : 4.1606    tailpercentage@10 : 0.0013
+Wed 06 May 2026 16:49:36 INFO  epoch 37 training [time: 0.12s, train loss: 253.4809]
+Wed 06 May 2026 16:49:37 INFO  epoch 37 evaluating [time: 1.77s, valid_score: 0.101200]
+Wed 06 May 2026 16:49:37 INFO  valid result: 
+recall@10 : 0.1012    precision@10 : 0.0387    ndcg@10 : 0.0723    genderndcg@10 : 0.0225    genderrecall@10 : 0.0216    provideritemcoverage@10 : 0.0946    providermeanexposure@10 : 4.8625    upstreamitemcoverage@10 : 0.0927    upstreammeanexposure@10 : 3.8157    systemitemcoverage@10 : 0.1345    systemmeanexposure@10 : 5.6533    systemginiindex@10 : 0.8647    itemcoverage@10 : 0.1064    giniindex@10 : 0.9693    shannonentropy@10 : 4.2486    tailpercentage@10 : 0.0017
+Wed 06 May 2026 16:49:37 INFO  epoch 38 training [time: 0.09s, train loss: 252.8500]
+Wed 06 May 2026 16:49:39 INFO  epoch 38 evaluating [time: 1.69s, valid_score: 0.107100]
+Wed 06 May 2026 16:49:39 INFO  valid result: 
+recall@10 : 0.1071    precision@10 : 0.0389    ndcg@10 : 0.0746    genderndcg@10 : 0.0211    genderrecall@10 : 0.0217    provideritemcoverage@10 : 0.0981    providermeanexposure@10 : 4.8164    upstreamitemcoverage@10 : 0.0973    upstreammeanexposure@10 : 3.854    systemitemcoverage@10 : 0.1535    systemmeanexposure@10 : 5.7433    systemginiindex@10 : 0.8636    itemcoverage@10 : 0.1111    giniindex@10 : 0.9667    shannonentropy@10 : 4.3282    tailpercentage@10 : 0.0024
+Wed 06 May 2026 16:49:39 INFO  epoch 39 training [time: 0.12s, train loss: 252.3486]
+Wed 06 May 2026 16:49:41 INFO  epoch 39 evaluating [time: 1.71s, valid_score: 0.108900]
+Wed 06 May 2026 16:49:41 INFO  valid result: 
+recall@10 : 0.1089    precision@10 : 0.0404    ndcg@10 : 0.0766    genderndcg@10 : 0.0195    genderrecall@10 : 0.016    provideritemcoverage@10 : 0.0988    providermeanexposure@10 : 4.7866    upstreamitemcoverage@10 : 0.1007    upstreammeanexposure@10 : 3.8651    systemitemcoverage@10 : 0.1567    systemmeanexposure@10 : 5.8699    systemginiindex@10 : 0.8629    itemcoverage@10 : 0.1147    giniindex@10 : 0.9648    shannonentropy@10 : 4.3855    tailpercentage@10 : 0.0032
+Wed 06 May 2026 16:49:41 INFO  epoch 40 training [time: 0.09s, train loss: 251.6036]
+Wed 06 May 2026 16:49:43 INFO  epoch 40 evaluating [time: 1.96s, valid_score: 0.113000]
+Wed 06 May 2026 16:49:43 INFO  valid result: 
+recall@10 : 0.113    precision@10 : 0.0417    ndcg@10 : 0.0794    genderndcg@10 : 0.017    genderrecall@10 : 0.012    provideritemcoverage@10 : 0.1039    providermeanexposure@10 : 4.779    upstreamitemcoverage@10 : 0.1059    upstreammeanexposure@10 : 3.8997    systemitemcoverage@10 : 0.153    systemmeanexposure@10 : 5.9219    systemginiindex@10 : 0.8617    itemcoverage@10 : 0.1218    giniindex@10 : 0.9629    shannonentropy@10 : 4.437    tailpercentage@10 : 0.0044
+Wed 06 May 2026 16:49:43 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:43 INFO  epoch 41 training [time: 0.10s, train loss: 251.2523]
+Wed 06 May 2026 16:49:45 INFO  epoch 41 evaluating [time: 1.67s, valid_score: 0.113500]
+Wed 06 May 2026 16:49:45 INFO  valid result: 
+recall@10 : 0.1135    precision@10 : 0.042    ndcg@10 : 0.0809    genderndcg@10 : 0.0161    genderrecall@10 : 0.013    provideritemcoverage@10 : 0.1052    providermeanexposure@10 : 4.8152    upstreamitemcoverage@10 : 0.1087    upstreammeanexposure@10 : 3.9478    systemitemcoverage@10 : 0.1558    systemmeanexposure@10 : 5.9091    systemginiindex@10 : 0.8606    itemcoverage@10 : 0.1254    giniindex@10 : 0.9615    shannonentropy@10 : 4.473    tailpercentage@10 : 0.005
+Wed 06 May 2026 16:49:45 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:45 INFO  epoch 42 training [time: 0.09s, train loss: 250.5101]
+Wed 06 May 2026 16:49:47 INFO  epoch 42 evaluating [time: 1.71s, valid_score: 0.119000]
+Wed 06 May 2026 16:49:47 INFO  valid result: 
+recall@10 : 0.119    precision@10 : 0.0434    ndcg@10 : 0.0833    genderndcg@10 : 0.0174    genderrecall@10 : 0.0106    provideritemcoverage@10 : 0.1021    providermeanexposure@10 : 4.8675    upstreamitemcoverage@10 : 0.1068    upstreammeanexposure@10 : 3.9749    systemitemcoverage@10 : 0.151    systemmeanexposure@10 : 5.8293    systemginiindex@10 : 0.8595    itemcoverage@10 : 0.1242    giniindex@10 : 0.9606    shannonentropy@10 : 4.4947    tailpercentage@10 : 0.0057
+Wed 06 May 2026 16:49:47 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:47 INFO  epoch 43 training [time: 0.10s, train loss: 250.0312]
+Wed 06 May 2026 16:49:49 INFO  epoch 43 evaluating [time: 1.96s, valid_score: 0.119100]
+Wed 06 May 2026 16:49:49 INFO  valid result: 
+recall@10 : 0.1191    precision@10 : 0.0437    ndcg@10 : 0.0837    genderndcg@10 : 0.0112    genderrecall@10 : 0.0085    provideritemcoverage@10 : 0.111    providermeanexposure@10 : 4.8916    upstreamitemcoverage@10 : 0.1114    upstreammeanexposure@10 : 4.0251    systemitemcoverage@10 : 0.1527    systemmeanexposure@10 : 5.822    systemginiindex@10 : 0.8588    itemcoverage@10 : 0.1301    giniindex@10 : 0.9597    shannonentropy@10 : 4.5166    tailpercentage@10 : 0.0066
+Wed 06 May 2026 16:49:49 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:49 INFO  epoch 44 training [time: 0.11s, train loss: 249.7176]
+Wed 06 May 2026 16:49:51 INFO  epoch 44 evaluating [time: 1.75s, valid_score: 0.121100]
+Wed 06 May 2026 16:49:51 INFO  valid result: 
+recall@10 : 0.1211    precision@10 : 0.0445    ndcg@10 : 0.0855    genderndcg@10 : 0.0109    genderrecall@10 : 0.0088    provideritemcoverage@10 : 0.112    providermeanexposure@10 : 4.9245    upstreamitemcoverage@10 : 0.113    upstreammeanexposure@10 : 4.0561    systemitemcoverage@10 : 0.1532    systemmeanexposure@10 : 5.7838    systemginiindex@10 : 0.8586    itemcoverage@10 : 0.1313    giniindex@10 : 0.959    shannonentropy@10 : 4.5325    tailpercentage@10 : 0.0076
+Wed 06 May 2026 16:49:51 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:51 INFO  epoch 45 training [time: 0.12s, train loss: 249.1300]
+Wed 06 May 2026 16:49:53 INFO  epoch 45 evaluating [time: 2.06s, valid_score: 0.119600]
+Wed 06 May 2026 16:49:53 INFO  valid result: 
+recall@10 : 0.1196    precision@10 : 0.0449    ndcg@10 : 0.0854    genderndcg@10 : 0.0128    genderrecall@10 : 0.0114    provideritemcoverage@10 : 0.1205    providermeanexposure@10 : 4.9357    upstreamitemcoverage@10 : 0.1191    upstreammeanexposure@10 : 4.0876    systemitemcoverage@10 : 0.1663    systemmeanexposure@10 : 5.7019    systemginiindex@10 : 0.8576    itemcoverage@10 : 0.1378    giniindex@10 : 0.958    shannonentropy@10 : 4.5574    tailpercentage@10 : 0.0083
+Wed 06 May 2026 16:49:53 INFO  epoch 46 training [time: 0.13s, train loss: 248.9785]
+Wed 06 May 2026 16:49:55 INFO  epoch 46 evaluating [time: 1.91s, valid_score: 0.124200]
+Wed 06 May 2026 16:49:55 INFO  valid result: 
+recall@10 : 0.1242    precision@10 : 0.0464    ndcg@10 : 0.0881    genderndcg@10 : 0.0152    genderrecall@10 : 0.0142    provideritemcoverage@10 : 0.1235    providermeanexposure@10 : 4.9452    upstreamitemcoverage@10 : 0.1228    upstreammeanexposure@10 : 4.0884    systemitemcoverage@10 : 0.1652    systemmeanexposure@10 : 5.6097    systemginiindex@10 : 0.8573    itemcoverage@10 : 0.1402    giniindex@10 : 0.9569    shannonentropy@10 : 4.5829    tailpercentage@10 : 0.0094
+Wed 06 May 2026 16:49:55 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:55 INFO  epoch 47 training [time: 0.11s, train loss: 248.5089]
+Wed 06 May 2026 16:49:57 INFO  epoch 47 evaluating [time: 2.18s, valid_score: 0.124700]
+Wed 06 May 2026 16:49:57 INFO  valid result: 
+recall@10 : 0.1247    precision@10 : 0.047    ndcg@10 : 0.089    genderndcg@10 : 0.0153    genderrecall@10 : 0.014    provideritemcoverage@10 : 0.1296    providermeanexposure@10 : 4.9459    upstreamitemcoverage@10 : 0.1285    upstreammeanexposure@10 : 4.0671    systemitemcoverage@10 : 0.169    systemmeanexposure@10 : 5.5568    systemginiindex@10 : 0.8573    itemcoverage@10 : 0.1462    giniindex@10 : 0.9559    shannonentropy@10 : 4.6085    tailpercentage@10 : 0.0103
+Wed 06 May 2026 16:49:57 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:49:57 INFO  epoch 48 training [time: 0.19s, train loss: 248.1261]
+Wed 06 May 2026 16:49:59 INFO  epoch 48 evaluating [time: 1.99s, valid_score: 0.127800]
+Wed 06 May 2026 16:49:59 INFO  valid result: 
+recall@10 : 0.1278    precision@10 : 0.048    ndcg@10 : 0.0907    genderndcg@10 : 0.0211    genderrecall@10 : 0.0201    provideritemcoverage@10 : 0.1389    providermeanexposure@10 : 4.9433    upstreamitemcoverage@10 : 0.1354    upstreammeanexposure@10 : 4.0539    systemitemcoverage@10 : 0.1776    systemmeanexposure@10 : 5.4292    systemginiindex@10 : 0.8576    itemcoverage@10 : 0.1509    giniindex@10 : 0.9549    shannonentropy@10 : 4.6303    tailpercentage@10 : 0.0115
+Wed 06 May 2026 16:49:59 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:50:00 INFO  epoch 49 training [time: 0.12s, train loss: 247.9574]
+Wed 06 May 2026 16:50:02 INFO  epoch 49 evaluating [time: 1.97s, valid_score: 0.125800]
+Wed 06 May 2026 16:50:02 INFO  valid result: 
+recall@10 : 0.1258    precision@10 : 0.048    ndcg@10 : 0.0912    genderndcg@10 : 0.0246    genderrecall@10 : 0.0253    provideritemcoverage@10 : 0.142    providermeanexposure@10 : 4.9438    upstreamitemcoverage@10 : 0.1378    upstreammeanexposure@10 : 4.0156    systemitemcoverage@10 : 0.1747    systemmeanexposure@10 : 5.2995    systemginiindex@10 : 0.8581    itemcoverage@10 : 0.1515    giniindex@10 : 0.954    shannonentropy@10 : 4.6497    tailpercentage@10 : 0.012
+Wed 06 May 2026 16:50:02 INFO  epoch 50 training [time: 0.10s, train loss: 247.6011]
+Wed 06 May 2026 16:50:04 INFO  epoch 50 evaluating [time: 2.19s, valid_score: 0.128100]
+Wed 06 May 2026 16:50:04 INFO  valid result: 
+recall@10 : 0.1281    precision@10 : 0.0476    ndcg@10 : 0.0922    genderndcg@10 : 0.0219    genderrecall@10 : 0.0253    provideritemcoverage@10 : 0.1441    providermeanexposure@10 : 4.9535    upstreamitemcoverage@10 : 0.1397    upstreammeanexposure@10 : 3.9754    systemitemcoverage@10 : 0.1733    systemmeanexposure@10 : 5.2735    systemginiindex@10 : 0.8582    itemcoverage@10 : 0.1527    giniindex@10 : 0.9534    shannonentropy@10 : 4.6622    tailpercentage@10 : 0.0136
+Wed 06 May 2026 16:50:04 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:50:04 INFO  epoch 51 training [time: 0.09s, train loss: 247.3111]
+Wed 06 May 2026 16:50:06 INFO  epoch 51 evaluating [time: 1.84s, valid_score: 0.128500]
+Wed 06 May 2026 16:50:06 INFO  valid result: 
+recall@10 : 0.1285    precision@10 : 0.0481    ndcg@10 : 0.0921    genderndcg@10 : 0.0216    genderrecall@10 : 0.0214    provideritemcoverage@10 : 0.1464    providermeanexposure@10 : 4.9558    upstreamitemcoverage@10 : 0.146    upstreammeanexposure@10 : 3.947    systemitemcoverage@10 : 0.1853    systemmeanexposure@10 : 5.291    systemginiindex@10 : 0.8587    itemcoverage@10 : 0.1598    giniindex@10 : 0.953    shannonentropy@10 : 4.6695    tailpercentage@10 : 0.0151
+Wed 06 May 2026 16:50:06 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:50:06 INFO  epoch 52 training [time: 0.11s, train loss: 247.0171]
+Wed 06 May 2026 16:50:08 INFO  epoch 52 evaluating [time: 1.93s, valid_score: 0.126100]
+Wed 06 May 2026 16:50:08 INFO  valid result: 
+recall@10 : 0.1261    precision@10 : 0.0476    ndcg@10 : 0.0903    genderndcg@10 : 0.0242    genderrecall@10 : 0.0217    provideritemcoverage@10 : 0.1489    providermeanexposure@10 : 4.9388    upstreamitemcoverage@10 : 0.1476    upstreammeanexposure@10 : 3.9364    systemitemcoverage@10 : 0.1874    systemmeanexposure@10 : 5.3171    systemginiindex@10 : 0.859    itemcoverage@10 : 0.161    giniindex@10 : 0.9527    shannonentropy@10 : 4.6758    tailpercentage@10 : 0.0163
+Wed 06 May 2026 16:50:08 INFO  epoch 53 training [time: 0.14s, train loss: 246.8458]
+Wed 06 May 2026 16:50:10 INFO  epoch 53 evaluating [time: 2.02s, valid_score: 0.128000]
+Wed 06 May 2026 16:50:10 INFO  valid result: 
+recall@10 : 0.128    precision@10 : 0.0484    ndcg@10 : 0.0904    genderndcg@10 : 0.0212    genderrecall@10 : 0.0156    provideritemcoverage@10 : 0.1498    providermeanexposure@10 : 4.9328    upstreamitemcoverage@10 : 0.1471    upstreammeanexposure@10 : 3.9115    systemitemcoverage@10 : 0.1835    systemmeanexposure@10 : 5.3711    systemginiindex@10 : 0.8588    itemcoverage@10 : 0.161    giniindex@10 : 0.9523    shannonentropy@10 : 4.6829    tailpercentage@10 : 0.0172
+Wed 06 May 2026 16:50:10 INFO  epoch 54 training [time: 0.12s, train loss: 246.5100]
+Wed 06 May 2026 16:50:12 INFO  epoch 54 evaluating [time: 2.10s, valid_score: 0.131800]
+Wed 06 May 2026 16:50:12 INFO  valid result: 
+recall@10 : 0.1318    precision@10 : 0.0497    ndcg@10 : 0.0922    genderndcg@10 : 0.0224    genderrecall@10 : 0.0137    provideritemcoverage@10 : 0.148    providermeanexposure@10 : 4.9338    upstreamitemcoverage@10 : 0.1493    upstreammeanexposure@10 : 3.9079    systemitemcoverage@10 : 0.1872    systemmeanexposure@10 : 5.4521    systemginiindex@10 : 0.8585    itemcoverage@10 : 0.1616    giniindex@10 : 0.9517    shannonentropy@10 : 4.693    tailpercentage@10 : 0.0188
+Wed 06 May 2026 16:50:12 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:50:12 INFO  epoch 55 training [time: 0.13s, train loss: 246.1806]
+Wed 06 May 2026 16:50:15 INFO  epoch 55 evaluating [time: 2.62s, valid_score: 0.129800]
+Wed 06 May 2026 16:50:15 INFO  valid result: 
+recall@10 : 0.1298    precision@10 : 0.0494    ndcg@10 : 0.0924    genderndcg@10 : 0.0204    genderrecall@10 : 0.0106    provideritemcoverage@10 : 0.156    providermeanexposure@10 : 4.9333    upstreamitemcoverage@10 : 0.1546    upstreammeanexposure@10 : 3.8927    systemitemcoverage@10 : 0.1911    systemmeanexposure@10 : 5.5443    systemginiindex@10 : 0.8578    itemcoverage@10 : 0.1664    giniindex@10 : 0.9512    shannonentropy@10 : 4.7022    tailpercentage@10 : 0.0206
+Wed 06 May 2026 16:50:15 INFO  epoch 56 training [time: 0.16s, train loss: 245.9217]
+Wed 06 May 2026 16:50:18 INFO  epoch 56 evaluating [time: 2.57s, valid_score: 0.131700]
+Wed 06 May 2026 16:50:18 INFO  valid result: 
+recall@10 : 0.1317    precision@10 : 0.0498    ndcg@10 : 0.0932    genderndcg@10 : 0.0197    genderrecall@10 : 0.016    provideritemcoverage@10 : 0.1569    providermeanexposure@10 : 4.9681    upstreamitemcoverage@10 : 0.156    upstreammeanexposure@10 : 3.8931    systemitemcoverage@10 : 0.1894    systemmeanexposure@10 : 5.612    systemginiindex@10 : 0.8573    itemcoverage@10 : 0.1682    giniindex@10 : 0.9509    shannonentropy@10 : 4.7084    tailpercentage@10 : 0.0217
+Wed 06 May 2026 16:50:18 INFO  epoch 57 training [time: 0.10s, train loss: 245.5564]
+Wed 06 May 2026 16:50:20 INFO  epoch 57 evaluating [time: 1.97s, valid_score: 0.130200]
+Wed 06 May 2026 16:50:20 INFO  valid result: 
+recall@10 : 0.1302    precision@10 : 0.0492    ndcg@10 : 0.0937    genderndcg@10 : 0.02    genderrecall@10 : 0.0189    provideritemcoverage@10 : 0.1593    providermeanexposure@10 : 4.9803    upstreamitemcoverage@10 : 0.1589    upstreammeanexposure@10 : 3.9013    systemitemcoverage@10 : 0.1852    systemmeanexposure@10 : 5.6106    systemginiindex@10 : 0.8569    itemcoverage@10 : 0.1705    giniindex@10 : 0.9505    shannonentropy@10 : 4.7159    tailpercentage@10 : 0.0235
+Wed 06 May 2026 16:50:20 INFO  epoch 58 training [time: 0.13s, train loss: 245.2469]
+Wed 06 May 2026 16:50:22 INFO  epoch 58 evaluating [time: 2.48s, valid_score: 0.132100]
+Wed 06 May 2026 16:50:22 INFO  valid result: 
+recall@10 : 0.1321    precision@10 : 0.0503    ndcg@10 : 0.0948    genderndcg@10 : 0.0231    genderrecall@10 : 0.0226    provideritemcoverage@10 : 0.163    providermeanexposure@10 : 4.9983    upstreamitemcoverage@10 : 0.1624    upstreammeanexposure@10 : 3.9155    systemitemcoverage@10 : 0.2038    systemmeanexposure@10 : 5.6521    systemginiindex@10 : 0.8565    itemcoverage@10 : 0.1735    giniindex@10 : 0.9498    shannonentropy@10 : 4.7302    tailpercentage@10 : 0.0248
+Wed 06 May 2026 16:50:22 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:50:23 INFO  epoch 59 training [time: 0.09s, train loss: 244.7907]
+Wed 06 May 2026 16:50:25 INFO  epoch 59 evaluating [time: 2.14s, valid_score: 0.131300]
+Wed 06 May 2026 16:50:25 INFO  valid result: 
+recall@10 : 0.1313    precision@10 : 0.0498    ndcg@10 : 0.0946    genderndcg@10 : 0.0242    genderrecall@10 : 0.0227    provideritemcoverage@10 : 0.1635    providermeanexposure@10 : 4.9845    upstreamitemcoverage@10 : 0.1648    upstreammeanexposure@10 : 3.93    systemitemcoverage@10 : 0.1785    systemmeanexposure@10 : 5.6925    systemginiindex@10 : 0.857    itemcoverage@10 : 0.1771    giniindex@10 : 0.9494    shannonentropy@10 : 4.7361    tailpercentage@10 : 0.026
+Wed 06 May 2026 16:50:25 INFO  epoch 60 training [time: 0.12s, train loss: 244.6947]
+Wed 06 May 2026 16:50:27 INFO  epoch 60 evaluating [time: 2.09s, valid_score: 0.132200]
+Wed 06 May 2026 16:50:27 INFO  valid result: 
+recall@10 : 0.1322    precision@10 : 0.0496    ndcg@10 : 0.0944    genderndcg@10 : 0.0201    genderrecall@10 : 0.0133    provideritemcoverage@10 : 0.1672    providermeanexposure@10 : 4.9895    upstreamitemcoverage@10 : 0.1697    upstreammeanexposure@10 : 3.9532    systemitemcoverage@10 : 0.1831    systemmeanexposure@10 : 5.7117    systemginiindex@10 : 0.8567    itemcoverage@10 : 0.1806    giniindex@10 : 0.949    shannonentropy@10 : 4.7428    tailpercentage@10 : 0.0274
+Wed 06 May 2026 16:50:27 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:50:27 INFO  epoch 61 training [time: 0.13s, train loss: 244.4334]
+Wed 06 May 2026 16:50:29 INFO  epoch 61 evaluating [time: 2.02s, valid_score: 0.132100]
+Wed 06 May 2026 16:50:29 INFO  valid result: 
+recall@10 : 0.1321    precision@10 : 0.049    ndcg@10 : 0.0935    genderndcg@10 : 0.0215    genderrecall@10 : 0.017    provideritemcoverage@10 : 0.1672    providermeanexposure@10 : 4.978    upstreamitemcoverage@10 : 0.173    upstreammeanexposure@10 : 3.9724    systemitemcoverage@10 : 0.184    systemmeanexposure@10 : 5.7288    systemginiindex@10 : 0.857    itemcoverage@10 : 0.1842    giniindex@10 : 0.948    shannonentropy@10 : 4.7623    tailpercentage@10 : 0.0291
+Wed 06 May 2026 16:50:29 INFO  epoch 62 training [time: 0.08s, train loss: 244.0811]
+Wed 06 May 2026 16:50:31 INFO  epoch 62 evaluating [time: 2.23s, valid_score: 0.135100]
+Wed 06 May 2026 16:50:31 INFO  valid result: 
+recall@10 : 0.1351    precision@10 : 0.0497    ndcg@10 : 0.095    genderndcg@10 : 0.0199    genderrecall@10 : 0.0086    provideritemcoverage@10 : 0.1684    providermeanexposure@10 : 4.9516    upstreamitemcoverage@10 : 0.1754    upstreammeanexposure@10 : 3.9732    systemitemcoverage@10 : 0.1888    systemmeanexposure@10 : 5.7202    systemginiindex@10 : 0.8571    itemcoverage@10 : 0.186    giniindex@10 : 0.9472    shannonentropy@10 : 4.778    tailpercentage@10 : 0.0303
+Wed 06 May 2026 16:50:31 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:50:32 INFO  epoch 63 training [time: 0.10s, train loss: 243.7705]
+Wed 06 May 2026 16:50:34 INFO  epoch 63 evaluating [time: 1.95s, valid_score: 0.136600]
+Wed 06 May 2026 16:50:34 INFO  valid result: 
+recall@10 : 0.1366    precision@10 : 0.05    ndcg@10 : 0.0967    genderndcg@10 : 0.0226    genderrecall@10 : 0.0177    provideritemcoverage@10 : 0.1691    providermeanexposure@10 : 4.9504    upstreamitemcoverage@10 : 0.1762    upstreammeanexposure@10 : 3.9689    systemitemcoverage@10 : 0.1978    systemmeanexposure@10 : 5.6605    systemginiindex@10 : 0.8569    itemcoverage@10 : 0.1884    giniindex@10 : 0.9464    shannonentropy@10 : 4.7932    tailpercentage@10 : 0.0317
+Wed 06 May 2026 16:50:34 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:50:34 INFO  epoch 64 training [time: 0.11s, train loss: 243.4577]
+Wed 06 May 2026 16:50:36 INFO  epoch 64 evaluating [time: 2.00s, valid_score: 0.135300]
+Wed 06 May 2026 16:50:36 INFO  valid result: 
+recall@10 : 0.1353    precision@10 : 0.0505    ndcg@10 : 0.0969    genderndcg@10 : 0.0228    genderrecall@10 : 0.0202    provideritemcoverage@10 : 0.1723    providermeanexposure@10 : 4.9418    upstreamitemcoverage@10 : 0.1793    upstreammeanexposure@10 : 3.9535    systemitemcoverage@10 : 0.2006    systemmeanexposure@10 : 5.6234    systemginiindex@10 : 0.8575    itemcoverage@10 : 0.1919    giniindex@10 : 0.9454    shannonentropy@10 : 4.8113    tailpercentage@10 : 0.034
+Wed 06 May 2026 16:50:36 INFO  epoch 65 training [time: 0.13s, train loss: 243.4373]
+Wed 06 May 2026 16:50:38 INFO  epoch 65 evaluating [time: 2.13s, valid_score: 0.135500]
+Wed 06 May 2026 16:50:38 INFO  valid result: 
+recall@10 : 0.1355    precision@10 : 0.0513    ndcg@10 : 0.0975    genderndcg@10 : 0.0238    genderrecall@10 : 0.0226    provideritemcoverage@10 : 0.172    providermeanexposure@10 : 4.9371    upstreamitemcoverage@10 : 0.1758    upstreammeanexposure@10 : 3.9487    systemitemcoverage@10 : 0.194    systemmeanexposure@10 : 5.5698    systemginiindex@10 : 0.8576    itemcoverage@10 : 0.1889    giniindex@10 : 0.9442    shannonentropy@10 : 4.8321    tailpercentage@10 : 0.0354
+Wed 06 May 2026 16:50:38 INFO  epoch 66 training [time: 0.09s, train loss: 243.1464]
+Wed 06 May 2026 16:50:40 INFO  epoch 66 evaluating [time: 2.33s, valid_score: 0.134400]
+Wed 06 May 2026 16:50:40 INFO  valid result: 
+recall@10 : 0.1344    precision@10 : 0.051    ndcg@10 : 0.0968    genderndcg@10 : 0.0204    genderrecall@10 : 0.0161    provideritemcoverage@10 : 0.1745    providermeanexposure@10 : 4.9514    upstreamitemcoverage@10 : 0.1791    upstreammeanexposure@10 : 3.966    systemitemcoverage@10 : 0.2158    systemmeanexposure@10 : 5.5289    systemginiindex@10 : 0.8571    itemcoverage@10 : 0.1925    giniindex@10 : 0.9429    shannonentropy@10 : 4.8548    tailpercentage@10 : 0.0374
+Wed 06 May 2026 16:50:40 INFO  epoch 67 training [time: 0.10s, train loss: 242.8682]
+Wed 06 May 2026 16:50:43 INFO  epoch 67 evaluating [time: 2.44s, valid_score: 0.136100]
+Wed 06 May 2026 16:50:43 INFO  valid result: 
+recall@10 : 0.1361    precision@10 : 0.0513    ndcg@10 : 0.0972    genderndcg@10 : 0.0204    genderrecall@10 : 0.013    provideritemcoverage@10 : 0.1745    providermeanexposure@10 : 4.9676    upstreamitemcoverage@10 : 0.1789    upstreammeanexposure@10 : 3.9818    systemitemcoverage@10 : 0.2136    systemmeanexposure@10 : 5.4864    systemginiindex@10 : 0.8575    itemcoverage@10 : 0.1943    giniindex@10 : 0.942    shannonentropy@10 : 4.8679    tailpercentage@10 : 0.038
+Wed 06 May 2026 16:50:45 INFO  epoch 68 training [time: 2.16s, train loss: 242.6645]
+Wed 06 May 2026 16:50:48 INFO  epoch 68 evaluating [time: 2.46s, valid_score: 0.135400]
+Wed 06 May 2026 16:50:48 INFO  valid result: 
+recall@10 : 0.1354    precision@10 : 0.0506    ndcg@10 : 0.0974    genderndcg@10 : 0.0223    genderrecall@10 : 0.0188    provideritemcoverage@10 : 0.181    providermeanexposure@10 : 4.9818    upstreamitemcoverage@10 : 0.1846    upstreammeanexposure@10 : 3.9701    systemitemcoverage@10 : 0.2156    systemmeanexposure@10 : 5.5573    systemginiindex@10 : 0.8574    itemcoverage@10 : 0.2008    giniindex@10 : 0.9411    shannonentropy@10 : 4.8837    tailpercentage@10 : 0.0389
+Wed 06 May 2026 16:50:48 INFO  epoch 69 training [time: 0.15s, train loss: 242.5605]
+Wed 06 May 2026 16:50:50 INFO  epoch 69 evaluating [time: 2.30s, valid_score: 0.136200]
+Wed 06 May 2026 16:50:50 INFO  valid result: 
+recall@10 : 0.1362    precision@10 : 0.0507    ndcg@10 : 0.097    genderndcg@10 : 0.0251    genderrecall@10 : 0.0239    provideritemcoverage@10 : 0.1873    providermeanexposure@10 : 4.9757    upstreamitemcoverage@10 : 0.1875    upstreammeanexposure@10 : 3.9574    systemitemcoverage@10 : 0.2155    systemmeanexposure@10 : 5.5935    systemginiindex@10 : 0.857    itemcoverage@10 : 0.2008    giniindex@10 : 0.9407    shannonentropy@10 : 4.8906    tailpercentage@10 : 0.0386
+Wed 06 May 2026 16:50:50 INFO  epoch 70 training [time: 0.12s, train loss: 242.2582]
+Wed 06 May 2026 16:50:52 INFO  epoch 70 evaluating [time: 1.71s, valid_score: 0.134700]
+Wed 06 May 2026 16:50:52 INFO  valid result: 
+recall@10 : 0.1347    precision@10 : 0.0503    ndcg@10 : 0.0967    genderndcg@10 : 0.0225    genderrecall@10 : 0.0214    provideritemcoverage@10 : 0.1924    providermeanexposure@10 : 4.9852    upstreamitemcoverage@10 : 0.1943    upstreammeanexposure@10 : 3.9648    systemitemcoverage@10 : 0.2111    systemmeanexposure@10 : 5.5983    systemginiindex@10 : 0.8572    itemcoverage@10 : 0.205    giniindex@10 : 0.94    shannonentropy@10 : 4.9017    tailpercentage@10 : 0.0389
+Wed 06 May 2026 16:50:52 INFO  epoch 71 training [time: 0.11s, train loss: 242.2110]
+Wed 06 May 2026 16:50:54 INFO  epoch 71 evaluating [time: 2.04s, valid_score: 0.136900]
+Wed 06 May 2026 16:50:54 INFO  valid result: 
+recall@10 : 0.1369    precision@10 : 0.051    ndcg@10 : 0.0977    genderndcg@10 : 0.0231    genderrecall@10 : 0.0201    provideritemcoverage@10 : 0.1942    providermeanexposure@10 : 4.9655    upstreamitemcoverage@10 : 0.1943    upstreammeanexposure@10 : 3.9677    systemitemcoverage@10 : 0.2099    systemmeanexposure@10 : 5.5762    systemginiindex@10 : 0.8571    itemcoverage@10 : 0.2068    giniindex@10 : 0.9394    shannonentropy@10 : 4.9103    tailpercentage@10 : 0.0389
+Wed 06 May 2026 16:50:54 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:50:54 INFO  epoch 72 training [time: 0.10s, train loss: 241.7972]
+Wed 06 May 2026 16:50:56 INFO  epoch 72 evaluating [time: 1.90s, valid_score: 0.137000]
+Wed 06 May 2026 16:50:56 INFO  valid result: 
+recall@10 : 0.137    precision@10 : 0.0508    ndcg@10 : 0.0968    genderndcg@10 : 0.0207    genderrecall@10 : 0.0171    provideritemcoverage@10 : 0.1946    providermeanexposure@10 : 4.9698    upstreamitemcoverage@10 : 0.1993    upstreammeanexposure@10 : 3.9919    systemitemcoverage@10 : 0.2124    systemmeanexposure@10 : 5.588    systemginiindex@10 : 0.8571    itemcoverage@10 : 0.2086    giniindex@10 : 0.9385    shannonentropy@10 : 4.9236    tailpercentage@10 : 0.0394
+Wed 06 May 2026 16:50:56 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:50:56 INFO  epoch 73 training [time: 0.10s, train loss: 241.8484]
+Wed 06 May 2026 16:50:58 INFO  epoch 73 evaluating [time: 1.92s, valid_score: 0.135400]
+Wed 06 May 2026 16:50:58 INFO  valid result: 
+recall@10 : 0.1354    precision@10 : 0.0512    ndcg@10 : 0.0968    genderndcg@10 : 0.0176    genderrecall@10 : 0.0127    provideritemcoverage@10 : 0.204    providermeanexposure@10 : 5.0019    upstreamitemcoverage@10 : 0.2044    upstreammeanexposure@10 : 4.01    systemitemcoverage@10 : 0.2141    systemmeanexposure@10 : 5.5707    systemginiindex@10 : 0.8567    itemcoverage@10 : 0.2145    giniindex@10 : 0.9373    shannonentropy@10 : 4.9417    tailpercentage@10 : 0.0403
+Wed 06 May 2026 16:50:58 INFO  epoch 74 training [time: 0.09s, train loss: 241.4869]
+Wed 06 May 2026 16:51:00 INFO  epoch 74 evaluating [time: 1.84s, valid_score: 0.135400]
+Wed 06 May 2026 16:51:00 INFO  valid result: 
+recall@10 : 0.1354    precision@10 : 0.0511    ndcg@10 : 0.0972    genderndcg@10 : 0.016    genderrecall@10 : 0.0074    provideritemcoverage@10 : 0.2126    providermeanexposure@10 : 5.0148    upstreamitemcoverage@10 : 0.2061    upstreammeanexposure@10 : 4.0184    systemitemcoverage@10 : 0.2155    systemmeanexposure@10 : 5.5599    systemginiindex@10 : 0.8567    itemcoverage@10 : 0.2169    giniindex@10 : 0.9368    shannonentropy@10 : 4.9497    tailpercentage@10 : 0.0394
+Wed 06 May 2026 16:51:00 INFO  epoch 75 training [time: 0.10s, train loss: 241.3066]
+Wed 06 May 2026 16:51:02 INFO  epoch 75 evaluating [time: 1.86s, valid_score: 0.135900]
+Wed 06 May 2026 16:51:02 INFO  valid result: 
+recall@10 : 0.1359    precision@10 : 0.0505    ndcg@10 : 0.0963    genderndcg@10 : 0.0118    genderrecall@10 : 0.0009    provideritemcoverage@10 : 0.2165    providermeanexposure@10 : 5.0283    upstreamitemcoverage@10 : 0.207    upstreammeanexposure@10 : 4.0328    systemitemcoverage@10 : 0.2245    systemmeanexposure@10 : 5.5258    systemginiindex@10 : 0.8567    itemcoverage@10 : 0.2187    giniindex@10 : 0.9371    shannonentropy@10 : 4.9445    tailpercentage@10 : 0.0392
+Wed 06 May 2026 16:51:02 INFO  epoch 76 training [time: 0.11s, train loss: 241.1864]
+Wed 06 May 2026 16:51:04 INFO  epoch 76 evaluating [time: 1.73s, valid_score: 0.135200]
+Wed 06 May 2026 16:51:04 INFO  valid result: 
+recall@10 : 0.1352    precision@10 : 0.0502    ndcg@10 : 0.0953    genderndcg@10 : 0.0106    genderrecall@10 : 0.0061    provideritemcoverage@10 : 0.2166    providermeanexposure@10 : 5.0303    upstreamitemcoverage@10 : 0.2097    upstreammeanexposure@10 : 4.0468    systemitemcoverage@10 : 0.2244    systemmeanexposure@10 : 5.499    systemginiindex@10 : 0.8567    itemcoverage@10 : 0.221    giniindex@10 : 0.937    shannonentropy@10 : 4.9465    tailpercentage@10 : 0.0386
+Wed 06 May 2026 16:51:04 INFO  epoch 77 training [time: 0.09s, train loss: 241.0354]
+Wed 06 May 2026 16:51:06 INFO  epoch 77 evaluating [time: 1.83s, valid_score: 0.132600]
+Wed 06 May 2026 16:51:06 INFO  valid result: 
+recall@10 : 0.1326    precision@10 : 0.0499    ndcg@10 : 0.0957    genderndcg@10 : 0.0096    genderrecall@10 : 0.0091    provideritemcoverage@10 : 0.2136    providermeanexposure@10 : 5.018    upstreamitemcoverage@10 : 0.2111    upstreammeanexposure@10 : 4.0529    systemitemcoverage@10 : 0.2239    systemmeanexposure@10 : 5.5327    systemginiindex@10 : 0.8566    itemcoverage@10 : 0.2228    giniindex@10 : 0.9365    shannonentropy@10 : 4.9548    tailpercentage@10 : 0.0384
+Wed 06 May 2026 16:51:06 INFO  epoch 78 training [time: 0.10s, train loss: 240.6653]
+Wed 06 May 2026 16:51:08 INFO  epoch 78 evaluating [time: 1.78s, valid_score: 0.134500]
+Wed 06 May 2026 16:51:08 INFO  valid result: 
+recall@10 : 0.1345    precision@10 : 0.0508    ndcg@10 : 0.0968    genderndcg@10 : 0.0109    genderrecall@10 : 0.0043    provideritemcoverage@10 : 0.2171    providermeanexposure@10 : 5.0182    upstreamitemcoverage@10 : 0.2119    upstreammeanexposure@10 : 4.0615    systemitemcoverage@10 : 0.2294    systemmeanexposure@10 : 5.5642    systemginiindex@10 : 0.8565    itemcoverage@10 : 0.2264    giniindex@10 : 0.9353    shannonentropy@10 : 4.9723    tailpercentage@10 : 0.0399
+Wed 06 May 2026 16:51:08 INFO  epoch 79 training [time: 0.10s, train loss: 240.4790]
+Wed 06 May 2026 16:51:09 INFO  epoch 79 evaluating [time: 1.71s, valid_score: 0.135900]
+Wed 06 May 2026 16:51:09 INFO  valid result: 
+recall@10 : 0.1359    precision@10 : 0.0521    ndcg@10 : 0.0978    genderndcg@10 : 0.0122    genderrecall@10 : 0.0013    provideritemcoverage@10 : 0.2171    providermeanexposure@10 : 5.0279    upstreamitemcoverage@10 : 0.2142    upstreammeanexposure@10 : 4.0703    systemitemcoverage@10 : 0.2317    systemmeanexposure@10 : 5.5381    systemginiindex@10 : 0.8561    itemcoverage@10 : 0.2288    giniindex@10 : 0.9343    shannonentropy@10 : 4.9873    tailpercentage@10 : 0.0407
+Wed 06 May 2026 16:51:10 INFO  epoch 80 training [time: 0.13s, train loss: 240.2420]
+Wed 06 May 2026 16:51:12 INFO  epoch 80 evaluating [time: 2.04s, valid_score: 0.139200]
+Wed 06 May 2026 16:51:12 INFO  valid result: 
+recall@10 : 0.1392    precision@10 : 0.0531    ndcg@10 : 0.0997    genderndcg@10 : 0.0134    genderrecall@10 : 0.0028    provideritemcoverage@10 : 0.2205    providermeanexposure@10 : 5.0256    upstreamitemcoverage@10 : 0.22    upstreammeanexposure@10 : 4.0785    systemitemcoverage@10 : 0.2534    systemmeanexposure@10 : 5.5425    systemginiindex@10 : 0.8557    itemcoverage@10 : 0.2329    giniindex@10 : 0.9331    shannonentropy@10 : 5.0046    tailpercentage@10 : 0.0423
+Wed 06 May 2026 16:51:12 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:51:12 INFO  epoch 81 training [time: 0.12s, train loss: 240.2150]
+Wed 06 May 2026 16:51:14 INFO  epoch 81 evaluating [time: 1.88s, valid_score: 0.138400]
+Wed 06 May 2026 16:51:14 INFO  valid result: 
+recall@10 : 0.1384    precision@10 : 0.0538    ndcg@10 : 0.101    genderndcg@10 : 0.0104    genderrecall@10 : 0.0009    provideritemcoverage@10 : 0.2273    providermeanexposure@10 : 5.019    upstreamitemcoverage@10 : 0.2251    upstreammeanexposure@10 : 4.0885    systemitemcoverage@10 : 0.2716    systemmeanexposure@10 : 5.5165    systemginiindex@10 : 0.8552    itemcoverage@10 : 0.2371    giniindex@10 : 0.9325    shannonentropy@10 : 5.0134    tailpercentage@10 : 0.0431
+Wed 06 May 2026 16:51:14 INFO  epoch 82 training [time: 0.09s, train loss: 239.9035]
+Wed 06 May 2026 16:51:16 INFO  epoch 82 evaluating [time: 2.22s, valid_score: 0.140700]
+Wed 06 May 2026 16:51:16 INFO  valid result: 
+recall@10 : 0.1407    precision@10 : 0.0541    ndcg@10 : 0.102    genderndcg@10 : 0.0094    genderrecall@10 : 0.0013    provideritemcoverage@10 : 0.2255    providermeanexposure@10 : 5.0357    upstreamitemcoverage@10 : 0.2224    upstreammeanexposure@10 : 4.0747    systemitemcoverage@10 : 0.2464    systemmeanexposure@10 : 5.4968    systemginiindex@10 : 0.8551    itemcoverage@10 : 0.2371    giniindex@10 : 0.9325    shannonentropy@10 : 5.0119    tailpercentage@10 : 0.0433
+Wed 06 May 2026 16:51:16 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:51:16 INFO  epoch 83 training [time: 0.12s, train loss: 239.6367]
+Wed 06 May 2026 16:51:18 INFO  epoch 83 evaluating [time: 2.17s, valid_score: 0.142500]
+Wed 06 May 2026 16:51:18 INFO  valid result: 
+recall@10 : 0.1425    precision@10 : 0.054    ndcg@10 : 0.1022    genderndcg@10 : 0.0077    genderrecall@10 : 0.001    provideritemcoverage@10 : 0.2253    providermeanexposure@10 : 5.0149    upstreamitemcoverage@10 : 0.2223    upstreammeanexposure@10 : 4.0633    systemitemcoverage@10 : 0.2487    systemmeanexposure@10 : 5.5145    systemginiindex@10 : 0.8551    itemcoverage@10 : 0.2365    giniindex@10 : 0.9327    shannonentropy@10 : 5.0076    tailpercentage@10 : 0.0431
+Wed 06 May 2026 16:51:18 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:51:18 INFO  epoch 84 training [time: 0.11s, train loss: 239.3079]
+Wed 06 May 2026 16:51:20 INFO  epoch 84 evaluating [time: 2.04s, valid_score: 0.144400]
+Wed 06 May 2026 16:51:20 INFO  valid result: 
+recall@10 : 0.1444    precision@10 : 0.0548    ndcg@10 : 0.103    genderndcg@10 : 0.0068    genderrecall@10 : 0.001    provideritemcoverage@10 : 0.227    providermeanexposure@10 : 5.0074    upstreamitemcoverage@10 : 0.2216    upstreammeanexposure@10 : 4.0667    systemitemcoverage@10 : 0.244    systemmeanexposure@10 : 5.5226    systemginiindex@10 : 0.8557    itemcoverage@10 : 0.2359    giniindex@10 : 0.9326    shannonentropy@10 : 5.0076    tailpercentage@10 : 0.0438
+Wed 06 May 2026 16:51:20 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:51:21 INFO  epoch 85 training [time: 0.13s, train loss: 239.2282]
+Wed 06 May 2026 16:51:23 INFO  epoch 85 evaluating [time: 2.06s, valid_score: 0.144300]
+Wed 06 May 2026 16:51:23 INFO  valid result: 
+recall@10 : 0.1443    precision@10 : 0.0538    ndcg@10 : 0.1026    genderndcg@10 : 0.0044    genderrecall@10 : 0.0005    provideritemcoverage@10 : 0.2277    providermeanexposure@10 : 5.041    upstreamitemcoverage@10 : 0.2229    upstreammeanexposure@10 : 4.0615    systemitemcoverage@10 : 0.2399    systemmeanexposure@10 : 5.5243    systemginiindex@10 : 0.8561    itemcoverage@10 : 0.2365    giniindex@10 : 0.9324    shannonentropy@10 : 5.0095    tailpercentage@10 : 0.0439
+Wed 06 May 2026 16:51:23 INFO  epoch 86 training [time: 0.13s, train loss: 239.0117]
+Wed 06 May 2026 16:51:25 INFO  epoch 86 evaluating [time: 2.11s, valid_score: 0.144700]
+Wed 06 May 2026 16:51:25 INFO  valid result: 
+recall@10 : 0.1447    precision@10 : 0.0548    ndcg@10 : 0.1032    genderndcg@10 : 0.003    genderrecall@10 : 0.0023    provideritemcoverage@10 : 0.2329    providermeanexposure@10 : 5.0714    upstreamitemcoverage@10 : 0.2268    upstreammeanexposure@10 : 4.0721    systemitemcoverage@10 : 0.2433    systemmeanexposure@10 : 5.5074    systemginiindex@10 : 0.8556    itemcoverage@10 : 0.24    giniindex@10 : 0.9311    shannonentropy@10 : 5.0262    tailpercentage@10 : 0.0455
+Wed 06 May 2026 16:51:25 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:51:25 INFO  epoch 87 training [time: 0.12s, train loss: 238.8433]
+Wed 06 May 2026 16:51:27 INFO  epoch 87 evaluating [time: 2.19s, valid_score: 0.144300]
+Wed 06 May 2026 16:51:27 INFO  valid result: 
+recall@10 : 0.1443    precision@10 : 0.0552    ndcg@10 : 0.103    genderndcg@10 : 0.0031    genderrecall@10 : 0.0004    provideritemcoverage@10 : 0.2306    providermeanexposure@10 : 5.0578    upstreamitemcoverage@10 : 0.2281    upstreammeanexposure@10 : 4.0787    systemitemcoverage@10 : 0.2674    systemmeanexposure@10 : 5.534    systemginiindex@10 : 0.8552    itemcoverage@10 : 0.2395    giniindex@10 : 0.9303    shannonentropy@10 : 5.0395    tailpercentage@10 : 0.0464
+Wed 06 May 2026 16:51:27 INFO  epoch 88 training [time: 0.10s, train loss: 238.8210]
+Wed 06 May 2026 16:51:29 INFO  epoch 88 evaluating [time: 1.79s, valid_score: 0.145300]
+Wed 06 May 2026 16:51:29 INFO  valid result: 
+recall@10 : 0.1453    precision@10 : 0.0555    ndcg@10 : 0.1033    genderndcg@10 : 0.003    genderrecall@10 : 0.0024    provideritemcoverage@10 : 0.2393    providermeanexposure@10 : 5.0626    upstreamitemcoverage@10 : 0.2347    upstreammeanexposure@10 : 4.0595    systemitemcoverage@10 : 0.2783    systemmeanexposure@10 : 5.5074    systemginiindex@10 : 0.8549    itemcoverage@10 : 0.246    giniindex@10 : 0.9288    shannonentropy@10 : 5.0598    tailpercentage@10 : 0.0477
+Wed 06 May 2026 16:51:29 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:51:29 INFO  epoch 89 training [time: 0.08s, train loss: 238.5450]
+Wed 06 May 2026 16:51:32 INFO  epoch 89 evaluating [time: 2.65s, valid_score: 0.143300]
+Wed 06 May 2026 16:51:32 INFO  valid result: 
+recall@10 : 0.1433    precision@10 : 0.0557    ndcg@10 : 0.103    genderndcg@10 : 0.0032    genderrecall@10 : 0.0018    provideritemcoverage@10 : 0.241    providermeanexposure@10 : 5.0667    upstreamitemcoverage@10 : 0.2338    upstreammeanexposure@10 : 4.038    systemitemcoverage@10 : 0.2803    systemmeanexposure@10 : 5.556    systemginiindex@10 : 0.8546    itemcoverage@10 : 0.2466    giniindex@10 : 0.9281    shannonentropy@10 : 5.0708    tailpercentage@10 : 0.0492
+Wed 06 May 2026 16:51:32 INFO  epoch 90 training [time: 0.10s, train loss: 238.5432]
+Wed 06 May 2026 16:51:34 INFO  epoch 90 evaluating [time: 1.98s, valid_score: 0.145500]
+Wed 06 May 2026 16:51:34 INFO  valid result: 
+recall@10 : 0.1455    precision@10 : 0.0552    ndcg@10 : 0.1028    genderndcg@10 : 0.003    genderrecall@10 : 0.0044    provideritemcoverage@10 : 0.2404    providermeanexposure@10 : 5.059    upstreamitemcoverage@10 : 0.234    upstreammeanexposure@10 : 4.0397    systemitemcoverage@10 : 0.2733    systemmeanexposure@10 : 5.6031    systemginiindex@10 : 0.8546    itemcoverage@10 : 0.246    giniindex@10 : 0.9274    shannonentropy@10 : 5.0805    tailpercentage@10 : 0.05
+Wed 06 May 2026 16:51:34 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:51:34 INFO  epoch 91 training [time: 0.10s, train loss: 238.1296]
+Wed 06 May 2026 16:51:36 INFO  epoch 91 evaluating [time: 1.86s, valid_score: 0.146700]
+Wed 06 May 2026 16:51:36 INFO  valid result: 
+recall@10 : 0.1467    precision@10 : 0.0554    ndcg@10 : 0.1026    genderndcg@10 : 0.0009    genderrecall@10 : 0.0002    provideritemcoverage@10 : 0.2417    providermeanexposure@10 : 5.0882    upstreamitemcoverage@10 : 0.2339    upstreammeanexposure@10 : 4.0619    systemitemcoverage@10 : 0.2807    systemmeanexposure@10 : 5.5987    systemginiindex@10 : 0.8545    itemcoverage@10 : 0.2478    giniindex@10 : 0.9267    shannonentropy@10 : 5.0926    tailpercentage@10 : 0.0515
+Wed 06 May 2026 16:51:36 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:51:36 INFO  epoch 92 training [time: 0.09s, train loss: 238.0200]
+Wed 06 May 2026 16:51:38 INFO  epoch 92 evaluating [time: 2.24s, valid_score: 0.147400]
+Wed 06 May 2026 16:51:38 INFO  valid result: 
+recall@10 : 0.1474    precision@10 : 0.0558    ndcg@10 : 0.102    genderndcg@10 : 0.0015    genderrecall@10 : 0.0001    provideritemcoverage@10 : 0.2458    providermeanexposure@10 : 5.0882    upstreamitemcoverage@10 : 0.237    upstreammeanexposure@10 : 4.0794    systemitemcoverage@10 : 0.2836    systemmeanexposure@10 : 5.5527    systemginiindex@10 : 0.8545    itemcoverage@10 : 0.2519    giniindex@10 : 0.9261    shannonentropy@10 : 5.1001    tailpercentage@10 : 0.0522
+Wed 06 May 2026 16:51:38 INFO  Saving current: saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:51:38 INFO  epoch 93 training [time: 0.08s, train loss: 237.9667]
+Wed 06 May 2026 16:51:40 INFO  epoch 93 evaluating [time: 1.99s, valid_score: 0.145400]
+Wed 06 May 2026 16:51:40 INFO  valid result: 
+recall@10 : 0.1454    precision@10 : 0.0551    ndcg@10 : 0.101    genderndcg@10 : 0.0001    genderrecall@10 : 0.0039    provideritemcoverage@10 : 0.247    providermeanexposure@10 : 5.1161    upstreamitemcoverage@10 : 0.2393    upstreammeanexposure@10 : 4.1165    systemitemcoverage@10 : 0.2871    systemmeanexposure@10 : 5.5425    systemginiindex@10 : 0.855    itemcoverage@10 : 0.2537    giniindex@10 : 0.9257    shannonentropy@10 : 5.1063    tailpercentage@10 : 0.0525
+Wed 06 May 2026 16:51:41 INFO  epoch 94 training [time: 0.12s, train loss: 237.8287]
+Wed 06 May 2026 16:51:42 INFO  epoch 94 evaluating [time: 1.96s, valid_score: 0.144600]
+Wed 06 May 2026 16:51:42 INFO  valid result: 
+recall@10 : 0.1446    precision@10 : 0.0544    ndcg@10 : 0.1009    genderndcg@10 : 0.0017    genderrecall@10 : 0.0032    provideritemcoverage@10 : 0.2504    providermeanexposure@10 : 5.1444    upstreamitemcoverage@10 : 0.2426    upstreammeanexposure@10 : 4.1342    systemitemcoverage@10 : 0.2881    systemmeanexposure@10 : 5.539    systemginiindex@10 : 0.8545    itemcoverage@10 : 0.2573    giniindex@10 : 0.9243    shannonentropy@10 : 5.1231    tailpercentage@10 : 0.0546
+Wed 06 May 2026 16:51:43 INFO  epoch 95 training [time: 0.11s, train loss: 237.7983]
+Wed 06 May 2026 16:51:45 INFO  epoch 95 evaluating [time: 2.74s, valid_score: 0.147100]
+Wed 06 May 2026 16:51:45 INFO  valid result: 
+recall@10 : 0.1471    precision@10 : 0.0553    ndcg@10 : 0.1022    genderndcg@10 : 0.0017    genderrecall@10 : 0.0035    provideritemcoverage@10 : 0.2527    providermeanexposure@10 : 5.1661    upstreamitemcoverage@10 : 0.2456    upstreammeanexposure@10 : 4.1371    systemitemcoverage@10 : 0.2889    systemmeanexposure@10 : 5.5614    systemginiindex@10 : 0.8539    itemcoverage@10 : 0.2597    giniindex@10 : 0.9237    shannonentropy@10 : 5.1307    tailpercentage@10 : 0.0558
+Wed 06 May 2026 16:51:45 INFO  epoch 96 training [time: 0.10s, train loss: 237.6631]
+Wed 06 May 2026 16:51:47 INFO  epoch 96 evaluating [time: 1.86s, valid_score: 0.144800]
+Wed 06 May 2026 16:51:47 INFO  valid result: 
+recall@10 : 0.1448    precision@10 : 0.0548    ndcg@10 : 0.1018    genderndcg@10 : 0.0044    genderrecall@10 : 0.0028    provideritemcoverage@10 : 0.2539    providermeanexposure@10 : 5.1228    upstreamitemcoverage@10 : 0.2477    upstreammeanexposure@10 : 4.1244    systemitemcoverage@10 : 0.295    systemmeanexposure@10 : 5.6042    systemginiindex@10 : 0.8535    itemcoverage@10 : 0.2608    giniindex@10 : 0.9233    shannonentropy@10 : 5.1339    tailpercentage@10 : 0.0582
+Wed 06 May 2026 16:51:47 INFO  epoch 97 training [time: 0.12s, train loss: 237.2212]
+Wed 06 May 2026 16:51:49 INFO  epoch 97 evaluating [time: 2.04s, valid_score: 0.145600]
+Wed 06 May 2026 16:51:49 INFO  valid result: 
+recall@10 : 0.1456    precision@10 : 0.0547    ndcg@10 : 0.1022    genderndcg@10 : 0.002    genderrecall@10 : 0.0025    provideritemcoverage@10 : 0.252    providermeanexposure@10 : 5.1081    upstreamitemcoverage@10 : 0.2484    upstreammeanexposure@10 : 4.1263    systemitemcoverage@10 : 0.2892    systemmeanexposure@10 : 5.6716    systemginiindex@10 : 0.8538    itemcoverage@10 : 0.262    giniindex@10 : 0.923    shannonentropy@10 : 5.1369    tailpercentage@10 : 0.0584
+Wed 06 May 2026 16:51:50 INFO  epoch 98 training [time: 0.10s, train loss: 237.1577]
+Wed 06 May 2026 16:51:52 INFO  epoch 98 evaluating [time: 2.40s, valid_score: 0.145100]
+Wed 06 May 2026 16:51:52 INFO  valid result: 
+recall@10 : 0.1451    precision@10 : 0.055    ndcg@10 : 0.1024    genderndcg@10 : 0.0037    genderrecall@10 : 0.0084    provideritemcoverage@10 : 0.2499    providermeanexposure@10 : 5.0785    upstreamitemcoverage@10 : 0.2446    upstreammeanexposure@10 : 4.104    systemitemcoverage@10 : 0.2664    systemmeanexposure@10 : 5.6453    systemginiindex@10 : 0.8543    itemcoverage@10 : 0.2597    giniindex@10 : 0.9238    shannonentropy@10 : 5.1248    tailpercentage@10 : 0.0561
+Wed 06 May 2026 16:51:52 INFO  epoch 99 training [time: 0.15s, train loss: 236.8388]
+Wed 06 May 2026 16:51:54 INFO  epoch 99 evaluating [time: 1.80s, valid_score: 0.141300]
+Wed 06 May 2026 16:51:54 INFO  valid result: 
+recall@10 : 0.1413    precision@10 : 0.0538    ndcg@10 : 0.1008    genderndcg@10 : 0.0013    genderrecall@10 : 0.0031    provideritemcoverage@10 : 0.2473    providermeanexposure@10 : 5.0623    upstreamitemcoverage@10 : 0.2398    upstreammeanexposure@10 : 4.0773    systemitemcoverage@10 : 0.2676    systemmeanexposure@10 : 5.6449    systemginiindex@10 : 0.8552    itemcoverage@10 : 0.2579    giniindex@10 : 0.9249    shannonentropy@10 : 5.112    tailpercentage@10 : 0.0537
+Wed 06 May 2026 16:51:54 INFO  epoch 100 training [time: 0.09s, train loss: 236.5332]
+Wed 06 May 2026 16:51:56 INFO  epoch 100 evaluating [time: 1.99s, valid_score: 0.140700]
+Wed 06 May 2026 16:51:56 INFO  valid result: 
+recall@10 : 0.1407    precision@10 : 0.0535    ndcg@10 : 0.1003    genderndcg@10 : 0.0013    genderrecall@10 : 0.0064    provideritemcoverage@10 : 0.2469    providermeanexposure@10 : 5.0746    upstreamitemcoverage@10 : 0.2397    upstreammeanexposure@10 : 4.0851    systemitemcoverage@10 : 0.2913    systemmeanexposure@10 : 5.5811    systemginiindex@10 : 0.8553    itemcoverage@10 : 0.2579    giniindex@10 : 0.9247    shannonentropy@10 : 5.1151    tailpercentage@10 : 0.0525
+Wed 06 May 2026 16:51:56 INFO  epoch 101 training [time: 0.14s, train loss: 236.5466]
+Wed 06 May 2026 16:51:58 INFO  epoch 101 evaluating [time: 2.03s, valid_score: 0.144400]
+Wed 06 May 2026 16:51:58 INFO  valid result: 
+recall@10 : 0.1444    precision@10 : 0.055    ndcg@10 : 0.1023    genderndcg@10 : 0.0017    genderrecall@10 : 0.0066    provideritemcoverage@10 : 0.2533    providermeanexposure@10 : 5.0892    upstreamitemcoverage@10 : 0.2421    upstreammeanexposure@10 : 4.089    systemitemcoverage@10 : 0.2939    systemmeanexposure@10 : 5.5265    systemginiindex@10 : 0.8545    itemcoverage@10 : 0.2597    giniindex@10 : 0.9236    shannonentropy@10 : 5.1307    tailpercentage@10 : 0.053
+Wed 06 May 2026 16:51:58 INFO  epoch 102 training [time: 0.12s, train loss: 236.3443]
+Wed 06 May 2026 16:52:00 INFO  epoch 102 evaluating [time: 2.14s, valid_score: 0.142500]
+Wed 06 May 2026 16:52:00 INFO  valid result: 
+recall@10 : 0.1425    precision@10 : 0.0553    ndcg@10 : 0.1018    genderndcg@10 : 0.0004    genderrecall@10 : 0.0034    provideritemcoverage@10 : 0.2582    providermeanexposure@10 : 5.0748    upstreamitemcoverage@10 : 0.2502    upstreammeanexposure@10 : 4.116    systemitemcoverage@10 : 0.294    systemmeanexposure@10 : 5.5224    systemginiindex@10 : 0.8534    itemcoverage@10 : 0.2662    giniindex@10 : 0.9216    shannonentropy@10 : 5.1574    tailpercentage@10 : 0.0566
+Wed 06 May 2026 16:52:01 INFO  epoch 103 training [time: 0.11s, train loss: 236.0770]
+Wed 06 May 2026 16:52:03 INFO  epoch 103 evaluating [time: 2.08s, valid_score: 0.143000]
+Wed 06 May 2026 16:52:03 INFO  valid result: 
+recall@10 : 0.143    precision@10 : 0.0551    ndcg@10 : 0.1011    genderndcg@10 : 0.0002    genderrecall@10 : 0.0063    provideritemcoverage@10 : 0.2657    providermeanexposure@10 : 5.0776    upstreamitemcoverage@10 : 0.2556    upstreammeanexposure@10 : 4.146    systemitemcoverage@10 : 0.2983    systemmeanexposure@10 : 5.516    systemginiindex@10 : 0.8526    itemcoverage@10 : 0.2715    giniindex@10 : 0.9192    shannonentropy@10 : 5.1875    tailpercentage@10 : 0.0607
+Wed 06 May 2026 16:52:03 INFO  Finished training, best eval result in epoch 92
+Wed 06 May 2026 16:52:03 INFO  Loading model structure and parameters from saved\MultiVAE-May-06-2026_16-48-19.pth
+Wed 06 May 2026 16:52:06 INFO  The running environment of this training is as follows:
++-------------+----------------+
+| Environment |     Usage      |
++=============+================+
+| CPU         |    41.40 %     |
++-------------+----------------+
+| GPU         |   0.0 / 0.0    |
++-------------+----------------+
+| Memory      | 0.50 G/15.37 G |
++-------------+----------------+
+Wed 06 May 2026 16:52:06 INFO  best valid : OrderedDict([('recall@10', 0.1474), ('precision@10', 0.0558), ('ndcg@10', 0.102), ('genderndcg@10', 0.0015), ('genderrecall@10', 0.0001), ('provideritemcoverage@10', 0.2458), ('providermeanexposure@10', 5.0882), ('upstreamitemcoverage@10', 0.237), ('upstreammeanexposure@10', 4.0794), ('systemitemcoverage@10', 0.2836), ('systemmeanexposure@10', 5.5527), ('systemginiindex@10', 0.8545), ('itemcoverage@10', 0.2519), ('giniindex@10', 0.9261), ('shannonentropy@10', 5.1001), ('tailpercentage@10', 0.0522)])
+Wed 06 May 2026 16:52:06 INFO  test result: OrderedDict([('recall@10', 0.1188), ('precision@10', 0.095), ('ndcg@10', 0.128), ('genderndcg@10', 0.0035), ('genderrecall@10', 0.0307), ('provideritemcoverage@10', 0.252), ('providermeanexposure@10', 5.0887), ('upstreamitemcoverage@10', 0.2412), ('upstreammeanexposure@10', 4.1014), ('systemitemcoverage@10', 0.2931), ('systemmeanexposure@10', 5.5603), ('systemginiindex@10', 0.8548), ('itemcoverage@10', 0.2579), ('giniindex@10', 0.9244), ('shannonentropy@10', 5.1232), ('tailpercentage@10', 0.0539)])

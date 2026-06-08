@@ -1,0 +1,289 @@
+Wed 22 Apr 2026 12:22:51 INFO  ['c:/Users/kaiak/Master/dataset/experiments/run_recbole.py']
+Wed 22 Apr 2026 12:22:51 INFO  
+General Hyper Parameters:
+gpu_id = 0
+use_gpu = True
+seed = 2020
+state = INFO
+reproducibility = True
+data_path = ../dataset/output/recbole\ml100k_imdb
+checkpoint_dir = saved
+show_progress = True
+save_dataset = False
+dataset_save_path = None
+save_dataloaders = False
+dataloaders_save_path = None
+log_wandb = False
+
+Training Hyper Parameters:
+epochs = 300
+train_batch_size = 2048
+learner = adam
+learning_rate = 0.001
+train_neg_sample_args = {'distribution': 'uniform', 'sample_num': 1, 'alpha': 1.0, 'dynamic': False, 'candidate_num': 0}
+eval_step = 1
+stopping_step = 10
+clip_grad_norm = None
+weight_decay = 0.0
+loss_decimal_place = 4
+
+Evaluation Hyper Parameters:
+eval_args = {'split': {'RS': [0.7, 0.1, 0.2]}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}
+repeatable = False
+metrics = ['Recall', 'Precision', 'NDCG', 'OccupationNDCG', 'GenderNDCG', 'OccupationRecall', 'GenderRecall', 'ProviderCoverage', 'ProviderItemCoverage', 'ProviderDTR', 'ProviderMeanExposure', 'UpstreamCoverage', 'UpstreamItemCoverage', 'UpstreamDTR', 'UpstreamMeanExposure', 'SystemCoverage', 'MoviePlatformItemCoverage', 'MoviePlatformDTR', 'MoviePlatformMeanExposure', 'SystemGiniIndex', 'ItemCoverage', 'GiniIndex', 'ShannonEntropy', 'TailPercentage']
+topk = [10]
+valid_metric = Recall@10
+valid_metric_bigger = True
+eval_batch_size = 4096
+metric_decimal_place = 4
+
+Dataset Hyper Parameters:
+field_separator = 	
+seq_separator = |
+USER_ID_FIELD = user_id
+ITEM_ID_FIELD = item_id
+RATING_FIELD = rating
+TIME_FIELD = timestamp
+seq_len = None
+LABEL_FIELD = label
+threshold = None
+NEG_PREFIX = neg_
+load_col = {'inter': ['user_id', 'item_id', 'rating', 'timestamp'], 'item': ['item_id', 'title', 'year', 'genres', 'director_id_list', 'writer_id_list', 'tmdb_id', 'producer_id_list', 'system_id_list', 'production_id_list', 'actor_id_list'], 'user': ['user_id', 'age', 'gender', 'occupation', 'zip']}
+unload_col = None
+unused_col = None
+additional_feat_suffix = None
+rm_dup_inter = None
+val_interval = None
+filter_inter_by_user_or_item = True
+user_inter_num_interval = [0,inf)
+item_inter_num_interval = [0,inf)
+alias_of_user_id = None
+alias_of_item_id = None
+alias_of_entity_id = None
+alias_of_relation_id = None
+preload_weight = None
+normalize_field = None
+normalize_all = None
+ITEM_LIST_LENGTH_FIELD = item_length
+LIST_SUFFIX = _list
+MAX_ITEM_LIST_LENGTH = 50
+POSITION_FIELD = position_id
+HEAD_ENTITY_ID_FIELD = head_id
+TAIL_ENTITY_ID_FIELD = tail_id
+RELATION_ID_FIELD = relation_id
+ENTITY_ID_FIELD = entity_id
+benchmark_filename = None
+
+Other Hyper Parameters: 
+worker = 0
+wandb_project = recbole
+shuffle = True
+require_pow = False
+enable_amp = False
+enable_scaler = False
+transform = None
+embedding_size = 64
+n_layers = 2
+reg_weight = 1e-05
+numerical_features = []
+discretization = None
+kg_reverse_r = False
+entity_kg_num_interval = [0,inf)
+relation_kg_num_interval = [0,inf)
+MODEL_TYPE = ModelType.GENERAL
+tail_ratio = 0.8
+MODEL_INPUT_TYPE = InputType.PAIRWISE
+eval_type = EvaluatorType.RANKING
+single_spec = True
+local_rank = 0
+device = cpu
+valid_neg_sample_args = {'distribution': 'uniform', 'sample_num': 'none'}
+test_neg_sample_args = {'distribution': 'uniform', 'sample_num': 'none'}
+
+
+Wed 22 Apr 2026 12:22:51 INFO  ml100k_imdb
+The number of users: 944
+Average actions of users: 106.04453870625663
+The number of items: 1683
+Average actions of items: 59.45303210463734
+The number of inters: 100000
+The sparsity of the dataset: 93.70575143257098%
+Remain Fields: ['user_id', 'item_id', 'rating', 'timestamp', 'age', 'gender', 'occupation', 'zip', 'title', 'year', 'genres', 'director_id_list', 'writer_id_list', 'tmdb_id', 'producer_id_list', 'system_id_list', 'production_id_list', 'actor_id_list']
+Wed 22 Apr 2026 12:22:52 INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'uniform', 'sample_num': 1, 'alpha': 1.0, 'dynamic': False, 'candidate_num': 0}]
+Wed 22 Apr 2026 12:22:52 INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'RS': [0.7, 0.1, 0.2]}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+Wed 22 Apr 2026 12:22:53 INFO  LightGCN(
+  (user_embedding): Embedding(944, 64)
+  (item_embedding): Embedding(1683, 64)
+  (mf_loss): BPRLoss()
+  (reg_loss): EmbLoss()
+)
+Trainable parameters: 168128
+Wed 22 Apr 2026 12:22:53 INFO  FLOPs: 0.0
+Wed 22 Apr 2026 12:22:59 INFO  epoch 0 training [time: 3.29s, train loss: 24.1655]
+Wed 22 Apr 2026 12:23:01 INFO  epoch 0 evaluating [time: 2.57s, valid_score: 0.073000]
+Wed 22 Apr 2026 12:23:01 INFO  valid result: 
+recall@10 : 0.073    precision@10 : 0.0446    ndcg@10 : 0.0664    occupationndcg@10 : 0.083    genderndcg@10 : 0.0025    occupationrecall@10 : 0.0941    genderrecall@10 : 0.0048    providercoverage@10 : 0.0918    provideritemcoverage@10 : 0.0456    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3105    upstreamcoverage@10 : 0.0904    upstreamitemcoverage@10 : 0.043    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.8428    systemcoverage@10 : 0.4621    movieplatformitemcoverage@10 : 0.0828    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 7.0945    systemginiindex@10 : 0.8633    itemcoverage@10 : 0.0553    giniindex@10 : 0.9851    shannonentropy@10 : 3.5129    tailpercentage@10 : 0.0002
+Wed 22 Apr 2026 12:23:01 INFO  Saving current: saved\LightGCN-Apr-22-2026_12-22-53.pth
+Wed 22 Apr 2026 12:23:04 INFO  epoch 1 training [time: 3.23s, train loss: 22.7285]
+Wed 22 Apr 2026 12:23:07 INFO  epoch 1 evaluating [time: 2.59s, valid_score: 0.069800]
+Wed 22 Apr 2026 12:23:07 INFO  valid result: 
+recall@10 : 0.0698    precision@10 : 0.0418    ndcg@10 : 0.0642    occupationndcg@10 : 0.1027    genderndcg@10 : 0.0121    occupationrecall@10 : 0.1132    genderrecall@10 : 0.0132    providercoverage@10 : 0.0684    provideritemcoverage@10 : 0.033    providerdtr@10 : 0.0    providermeanexposure@10 : 4.4437    upstreamcoverage@10 : 0.0707    upstreamitemcoverage@10 : 0.031    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.7318    systemcoverage@10 : 0.4167    movieplatformitemcoverage@10 : 0.0673    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 6.5327    systemginiindex@10 : 0.8673    itemcoverage@10 : 0.0422    giniindex@10 : 0.988    shannonentropy@10 : 3.2536    tailpercentage@10 : 0.0003
+Wed 22 Apr 2026 12:23:10 INFO  epoch 2 training [time: 3.30s, train loss: 18.6487]
+Wed 22 Apr 2026 12:23:13 INFO  epoch 2 evaluating [time: 2.59s, valid_score: 0.064700]
+Wed 22 Apr 2026 12:23:13 INFO  valid result: 
+recall@10 : 0.0647    precision@10 : 0.0399    ndcg@10 : 0.0599    occupationndcg@10 : 0.0952    genderndcg@10 : 0.011    occupationrecall@10 : 0.1088    genderrecall@10 : 0.0107    providercoverage@10 : 0.0635    provideritemcoverage@10 : 0.0291    providerdtr@10 : 0.0    providermeanexposure@10 : 4.4402    upstreamcoverage@10 : 0.0712    upstreamitemcoverage@10 : 0.0339    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.6874    systemcoverage@10 : 0.4167    movieplatformitemcoverage@10 : 0.062    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 6.5868    systemginiindex@10 : 0.8667    itemcoverage@10 : 0.0416    giniindex@10 : 0.9882    shannonentropy@10 : 3.2299    tailpercentage@10 : 0.001
+Wed 22 Apr 2026 12:23:16 INFO  epoch 3 training [time: 3.26s, train loss: 14.5144]
+Wed 22 Apr 2026 12:23:19 INFO  epoch 3 evaluating [time: 2.48s, valid_score: 0.066000]
+Wed 22 Apr 2026 12:23:19 INFO  valid result: 
+recall@10 : 0.066    precision@10 : 0.0399    ndcg@10 : 0.0594    occupationndcg@10 : 0.0913    genderndcg@10 : 0.0132    occupationrecall@10 : 0.1111    genderrecall@10 : 0.0154    providercoverage@10 : 0.0659    provideritemcoverage@10 : 0.0319    providerdtr@10 : 0.0    providermeanexposure@10 : 4.4463    upstreamcoverage@10 : 0.0707    upstreamitemcoverage@10 : 0.0331    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.7158    systemcoverage@10 : 0.4167    movieplatformitemcoverage@10 : 0.0612    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 6.4996    systemginiindex@10 : 0.8672    itemcoverage@10 : 0.0422    giniindex@10 : 0.9883    shannonentropy@10 : 3.2196    tailpercentage@10 : 0.001
+Wed 22 Apr 2026 12:23:22 INFO  epoch 4 training [time: 3.33s, train loss: 12.2624]
+Wed 22 Apr 2026 12:23:24 INFO  epoch 4 evaluating [time: 2.48s, valid_score: 0.065600]
+Wed 22 Apr 2026 12:23:24 INFO  valid result: 
+recall@10 : 0.0656    precision@10 : 0.0409    ndcg@10 : 0.0616    occupationndcg@10 : 0.1039    genderndcg@10 : 0.0126    occupationrecall@10 : 0.1088    genderrecall@10 : 0.0132    providercoverage@10 : 0.0665    provideritemcoverage@10 : 0.0324    providerdtr@10 : 0.0    providermeanexposure@10 : 4.4501    upstreamcoverage@10 : 0.0685    upstreamitemcoverage@10 : 0.0298    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.6608    systemcoverage@10 : 0.3939    movieplatformitemcoverage@10 : 0.0638    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 6.6094    systemginiindex@10 : 0.8662    itemcoverage@10 : 0.0416    giniindex@10 : 0.9882    shannonentropy@10 : 3.2363    tailpercentage@10 : 0.0002
+Wed 22 Apr 2026 12:23:28 INFO  epoch 5 training [time: 3.28s, train loss: 11.3731]
+Wed 22 Apr 2026 12:23:30 INFO  epoch 5 evaluating [time: 2.50s, valid_score: 0.065700]
+Wed 22 Apr 2026 12:23:30 INFO  valid result: 
+recall@10 : 0.0657    precision@10 : 0.0418    ndcg@10 : 0.0627    occupationndcg@10 : 0.1041    genderndcg@10 : 0.0144    occupationrecall@10 : 0.1095    genderrecall@10 : 0.0117    providercoverage@10 : 0.0696    provideritemcoverage@10 : 0.033    providerdtr@10 : 0.0    providermeanexposure@10 : 4.4182    upstreamcoverage@10 : 0.0709    upstreamitemcoverage@10 : 0.0316    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.6385    systemcoverage@10 : 0.4015    movieplatformitemcoverage@10 : 0.0691    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 6.618    systemginiindex@10 : 0.8656    itemcoverage@10 : 0.0434    giniindex@10 : 0.9881    shannonentropy@10 : 3.2478    tailpercentage@10 : 0.0002
+Wed 22 Apr 2026 12:23:33 INFO  epoch 6 training [time: 3.25s, train loss: 10.9474]
+Wed 22 Apr 2026 12:23:36 INFO  epoch 6 evaluating [time: 2.51s, valid_score: 0.068100]
+Wed 22 Apr 2026 12:23:36 INFO  valid result: 
+recall@10 : 0.0681    precision@10 : 0.0429    ndcg@10 : 0.0642    occupationndcg@10 : 0.1043    genderndcg@10 : 0.0141    occupationrecall@10 : 0.1165    genderrecall@10 : 0.0113    providercoverage@10 : 0.0696    provideritemcoverage@10 : 0.033    providerdtr@10 : 0.0    providermeanexposure@10 : 4.4245    upstreamcoverage@10 : 0.0721    upstreamitemcoverage@10 : 0.032    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.6527    systemcoverage@10 : 0.4015    movieplatformitemcoverage@10 : 0.0694    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 6.6497    systemginiindex@10 : 0.8658    itemcoverage@10 : 0.044    giniindex@10 : 0.9879    shannonentropy@10 : 3.2604    tailpercentage@10 : 0.0002
+Wed 22 Apr 2026 12:23:39 INFO  epoch 7 training [time: 3.53s, train loss: 10.6178]
+Wed 22 Apr 2026 12:23:42 INFO  epoch 7 evaluating [time: 2.48s, valid_score: 0.070600]
+Wed 22 Apr 2026 12:23:42 INFO  valid result: 
+recall@10 : 0.0706    precision@10 : 0.0443    ndcg@10 : 0.0663    occupationndcg@10 : 0.11    genderndcg@10 : 0.0147    occupationrecall@10 : 0.1303    genderrecall@10 : 0.0152    providercoverage@10 : 0.0721    provideritemcoverage@10 : 0.0353    providerdtr@10 : 0.0    providermeanexposure@10 : 4.5049    upstreamcoverage@10 : 0.0754    upstreamitemcoverage@10 : 0.0334    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.6571    systemcoverage@10 : 0.4015    movieplatformitemcoverage@10 : 0.0707    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 6.8986    systemginiindex@10 : 0.8648    itemcoverage@10 : 0.0463    giniindex@10 : 0.9877    shannonentropy@10 : 3.2839    tailpercentage@10 : 0.0002
+Wed 22 Apr 2026 12:23:45 INFO  epoch 8 training [time: 3.33s, train loss: 10.5785]
+Wed 22 Apr 2026 12:23:48 INFO  epoch 8 evaluating [time: 2.55s, valid_score: 0.072400]
+Wed 22 Apr 2026 12:23:48 INFO  valid result: 
+recall@10 : 0.0724    precision@10 : 0.0466    ndcg@10 : 0.0693    occupationndcg@10 : 0.1193    genderndcg@10 : 0.0134    occupationrecall@10 : 0.1343    genderrecall@10 : 0.0137    providercoverage@10 : 0.0758    provideritemcoverage@10 : 0.0369    providerdtr@10 : 0.0    providermeanexposure@10 : 4.4992    upstreamcoverage@10 : 0.0778    upstreamitemcoverage@10 : 0.0344    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.6419    systemcoverage@10 : 0.4242    movieplatformitemcoverage@10 : 0.0746    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 7.1581    systemginiindex@10 : 0.8635    itemcoverage@10 : 0.0475    giniindex@10 : 0.9874    shannonentropy@10 : 3.3197    tailpercentage@10 : 0.0002
+Wed 22 Apr 2026 12:23:51 INFO  epoch 9 training [time: 3.24s, train loss: 10.4136]
+Wed 22 Apr 2026 12:23:54 INFO  epoch 9 evaluating [time: 2.54s, valid_score: 0.076300]
+Wed 22 Apr 2026 12:23:54 INFO  valid result: 
+recall@10 : 0.0763    precision@10 : 0.0479    ndcg@10 : 0.0723    occupationndcg@10 : 0.1113    genderndcg@10 : 0.0128    occupationrecall@10 : 0.1052    genderrecall@10 : 0.0158    providercoverage@10 : 0.0776    provideritemcoverage@10 : 0.0367    providerdtr@10 : 0.0    providermeanexposure@10 : 4.4681    upstreamcoverage@10 : 0.0812    upstreamitemcoverage@10 : 0.036    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.6442    systemcoverage@10 : 0.4394    movieplatformitemcoverage@10 : 0.0747    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 7.2167    systemginiindex@10 : 0.8635    itemcoverage@10 : 0.0499    giniindex@10 : 0.9869    shannonentropy@10 : 3.3681    tailpercentage@10 : 0.0002
+Wed 22 Apr 2026 12:23:54 INFO  Saving current: saved\LightGCN-Apr-22-2026_12-22-53.pth
+Wed 22 Apr 2026 12:23:57 INFO  epoch 10 training [time: 3.25s, train loss: 10.3215]
+Wed 22 Apr 2026 12:23:59 INFO  epoch 10 evaluating [time: 2.57s, valid_score: 0.080600]
+Wed 22 Apr 2026 12:23:59 INFO  valid result: 
+recall@10 : 0.0806    precision@10 : 0.0505    ndcg@10 : 0.0749    occupationndcg@10 : 0.115    genderndcg@10 : 0.0124    occupationrecall@10 : 0.1122    genderrecall@10 : 0.0154    providercoverage@10 : 0.0869    provideritemcoverage@10 : 0.0424    providerdtr@10 : 0.0    providermeanexposure@10 : 4.4504    upstreamcoverage@10 : 0.0881    upstreamitemcoverage@10 : 0.0401    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.6522    systemcoverage@10 : 0.447    movieplatformitemcoverage@10 : 0.0867    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 7.163    systemginiindex@10 : 0.8634    itemcoverage@10 : 0.0541    giniindex@10 : 0.9862    shannonentropy@10 : 3.4252    tailpercentage@10 : 0.0002
+Wed 22 Apr 2026 12:23:59 INFO  Saving current: saved\LightGCN-Apr-22-2026_12-22-53.pth
+Wed 22 Apr 2026 12:24:03 INFO  epoch 11 training [time: 3.35s, train loss: 10.0019]
+Wed 22 Apr 2026 12:24:06 INFO  epoch 11 evaluating [time: 2.91s, valid_score: 0.083000]
+Wed 22 Apr 2026 12:24:06 INFO  valid result: 
+recall@10 : 0.083    precision@10 : 0.0523    ndcg@10 : 0.0772    occupationndcg@10 : 0.117    genderndcg@10 : 0.0112    occupationrecall@10 : 0.1173    genderrecall@10 : 0.0133    providercoverage@10 : 0.093    provideritemcoverage@10 : 0.0474    providerdtr@10 : 0.0    providermeanexposure@10 : 4.4019    upstreamcoverage@10 : 0.0938    upstreamitemcoverage@10 : 0.044    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.693    systemcoverage@10 : 0.447    movieplatformitemcoverage@10 : 0.0872    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 7.1981    systemginiindex@10 : 0.8629    itemcoverage@10 : 0.057    giniindex@10 : 0.9856    shannonentropy@10 : 3.4746    tailpercentage@10 : 0.0004
+Wed 22 Apr 2026 12:24:06 INFO  Saving current: saved\LightGCN-Apr-22-2026_12-22-53.pth
+Wed 22 Apr 2026 12:24:09 INFO  epoch 12 training [time: 3.25s, train loss: 9.9547]
+Wed 22 Apr 2026 12:24:11 INFO  epoch 12 evaluating [time: 2.51s, valid_score: 0.083900]
+Wed 22 Apr 2026 12:24:11 INFO  valid result: 
+recall@10 : 0.0839    precision@10 : 0.0528    ndcg@10 : 0.0781    occupationndcg@10 : 0.1146    genderndcg@10 : 0.0114    occupationrecall@10 : 0.1133    genderrecall@10 : 0.018    providercoverage@10 : 0.101    provideritemcoverage@10 : 0.0516    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3378    upstreamcoverage@10 : 0.1033    upstreamitemcoverage@10 : 0.0504    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.7229    systemcoverage@10 : 0.4697    movieplatformitemcoverage@10 : 0.0932    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 7.1121    systemginiindex@10 : 0.8632    itemcoverage@10 : 0.063    giniindex@10 : 0.9849    shannonentropy@10 : 3.5239    tailpercentage@10 : 0.0005
+Wed 22 Apr 2026 12:24:12 INFO  Saving current: saved\LightGCN-Apr-22-2026_12-22-53.pth
+Wed 22 Apr 2026 12:24:15 INFO  epoch 13 training [time: 3.33s, train loss: 9.7287]
+Wed 22 Apr 2026 12:24:17 INFO  epoch 13 evaluating [time: 2.47s, valid_score: 0.086300]
+Wed 22 Apr 2026 12:24:17 INFO  valid result: 
+recall@10 : 0.0863    precision@10 : 0.0549    ndcg@10 : 0.0799    occupationndcg@10 : 0.1145    genderndcg@10 : 0.009    occupationrecall@10 : 0.1104    genderrecall@10 : 0.0134    providercoverage@10 : 0.106    provideritemcoverage@10 : 0.0567    providerdtr@10 : 0.0    providermeanexposure@10 : 4.2675    upstreamcoverage@10 : 0.109    upstreamitemcoverage@10 : 0.054    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.7619    systemcoverage@10 : 0.4697    movieplatformitemcoverage@10 : 0.0931    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 7.147    systemginiindex@10 : 0.8628    itemcoverage@10 : 0.0665    giniindex@10 : 0.984    shannonentropy@10 : 3.583    tailpercentage@10 : 0.0005
+Wed 22 Apr 2026 12:24:17 INFO  Saving current: saved\LightGCN-Apr-22-2026_12-22-53.pth
+Wed 22 Apr 2026 12:24:21 INFO  epoch 14 training [time: 3.27s, train loss: 9.6813]
+Wed 22 Apr 2026 12:24:23 INFO  epoch 14 evaluating [time: 2.51s, valid_score: 0.088400]
+Wed 22 Apr 2026 12:24:23 INFO  valid result: 
+recall@10 : 0.0884    precision@10 : 0.0562    ndcg@10 : 0.0821    occupationndcg@10 : 0.1233    genderndcg@10 : 0.005    occupationrecall@10 : 0.1133    genderrecall@10 : 0.0096    providercoverage@10 : 0.1128    provideritemcoverage@10 : 0.0613    providerdtr@10 : 0.0    providermeanexposure@10 : 4.2134    upstreamcoverage@10 : 0.1149    upstreamitemcoverage@10 : 0.0581    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.7975    systemcoverage@10 : 0.4697    movieplatformitemcoverage@10 : 0.0935    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 7.2219    systemginiindex@10 : 0.8614    itemcoverage@10 : 0.0707    giniindex@10 : 0.983    shannonentropy@10 : 3.6465    tailpercentage@10 : 0.0006
+Wed 22 Apr 2026 12:24:23 INFO  Saving current: saved\LightGCN-Apr-22-2026_12-22-53.pth
+Wed 22 Apr 2026 12:24:26 INFO  epoch 15 training [time: 3.38s, train loss: 9.5150]
+Wed 22 Apr 2026 12:24:29 INFO  epoch 15 evaluating [time: 2.50s, valid_score: 0.087300]
+Wed 22 Apr 2026 12:24:29 INFO  valid result: 
+recall@10 : 0.0873    precision@10 : 0.0568    ndcg@10 : 0.0829    occupationndcg@10 : 0.1236    genderndcg@10 : 0.0086    occupationrecall@10 : 0.1133    genderrecall@10 : 0.0143    providercoverage@10 : 0.1165    provideritemcoverage@10 : 0.0636    providerdtr@10 : 0.0    providermeanexposure@10 : 4.1847    upstreamcoverage@10 : 0.1164    upstreamitemcoverage@10 : 0.059    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.8222    systemcoverage@10 : 0.4697    movieplatformitemcoverage@10 : 0.096    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 7.4124    systemginiindex@10 : 0.8607    itemcoverage@10 : 0.0725    giniindex@10 : 0.982    shannonentropy@10 : 3.7087    tailpercentage@10 : 0.0006
+Wed 22 Apr 2026 12:24:32 INFO  epoch 16 training [time: 3.31s, train loss: 9.4040]
+Wed 22 Apr 2026 12:24:35 INFO  epoch 16 evaluating [time: 2.69s, valid_score: 0.088000]
+Wed 22 Apr 2026 12:24:35 INFO  valid result: 
+recall@10 : 0.088    precision@10 : 0.0578    ndcg@10 : 0.0842    occupationndcg@10 : 0.125    genderndcg@10 : 0.006    occupationrecall@10 : 0.1133    genderrecall@10 : 0.011    providercoverage@10 : 0.1201    provideritemcoverage@10 : 0.0671    providerdtr@10 : 0.0    providermeanexposure@10 : 4.2101    upstreamcoverage@10 : 0.1192    upstreamitemcoverage@10 : 0.0611    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.8481    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.0967    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 7.6091    systemginiindex@10 : 0.8599    itemcoverage@10 : 0.0743    giniindex@10 : 0.9809    shannonentropy@10 : 3.7719    tailpercentage@10 : 0.0007
+Wed 22 Apr 2026 12:24:38 INFO  epoch 17 training [time: 3.27s, train loss: 9.2367]
+Wed 22 Apr 2026 12:24:41 INFO  epoch 17 evaluating [time: 2.59s, valid_score: 0.090400]
+Wed 22 Apr 2026 12:24:41 INFO  valid result: 
+recall@10 : 0.0904    precision@10 : 0.0586    ndcg@10 : 0.0856    occupationndcg@10 : 0.1289    genderndcg@10 : 0.0059    occupationrecall@10 : 0.1173    genderrecall@10 : 0.0114    providercoverage@10 : 0.1208    provideritemcoverage@10 : 0.0676    providerdtr@10 : 0.0    providermeanexposure@10 : 4.2578    upstreamcoverage@10 : 0.1211    upstreamitemcoverage@10 : 0.0625    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.877    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.0969    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 7.7131    systemginiindex@10 : 0.8592    itemcoverage@10 : 0.0755    giniindex@10 : 0.9797    shannonentropy@10 : 3.8305    tailpercentage@10 : 0.0007
+Wed 22 Apr 2026 12:24:41 INFO  Saving current: saved\LightGCN-Apr-22-2026_12-22-53.pth
+Wed 22 Apr 2026 12:24:45 INFO  epoch 18 training [time: 3.91s, train loss: 9.1048]
+Wed 22 Apr 2026 12:24:48 INFO  epoch 18 evaluating [time: 2.86s, valid_score: 0.092600]
+Wed 22 Apr 2026 12:24:48 INFO  valid result: 
+recall@10 : 0.0926    precision@10 : 0.0602    ndcg@10 : 0.0877    occupationndcg@10 : 0.1249    genderndcg@10 : 0.0025    occupationrecall@10 : 0.1404    genderrecall@10 : 0.0031    providercoverage@10 : 0.1189    provideritemcoverage@10 : 0.0662    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3062    upstreamcoverage@10 : 0.1216    upstreamitemcoverage@10 : 0.0624    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.889    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1014    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 7.8322    systemginiindex@10 : 0.8586    itemcoverage@10 : 0.0755    giniindex@10 : 0.9785    shannonentropy@10 : 3.8891    tailpercentage@10 : 0.0008
+Wed 22 Apr 2026 12:24:48 INFO  Saving current: saved\LightGCN-Apr-22-2026_12-22-53.pth
+Wed 22 Apr 2026 12:24:51 INFO  epoch 19 training [time: 3.47s, train loss: 8.8821]
+Wed 22 Apr 2026 12:24:54 INFO  epoch 19 evaluating [time: 2.85s, valid_score: 0.092400]
+Wed 22 Apr 2026 12:24:54 INFO  valid result: 
+recall@10 : 0.0924    precision@10 : 0.0598    ndcg@10 : 0.0872    occupationndcg@10 : 0.1253    genderndcg@10 : 0.003    occupationrecall@10 : 0.1404    genderrecall@10 : 0.0032    providercoverage@10 : 0.122    provideritemcoverage@10 : 0.0691    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3464    upstreamcoverage@10 : 0.1254    upstreamitemcoverage@10 : 0.0647    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.9122    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1034    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 7.9389    systemginiindex@10 : 0.8582    itemcoverage@10 : 0.0778    giniindex@10 : 0.9775    shannonentropy@10 : 3.9364    tailpercentage@10 : 0.001
+Wed 22 Apr 2026 12:24:57 INFO  epoch 20 training [time: 3.41s, train loss: 8.8697]
+Wed 22 Apr 2026 12:25:00 INFO  epoch 20 evaluating [time: 2.97s, valid_score: 0.091100]
+Wed 22 Apr 2026 12:25:00 INFO  valid result: 
+recall@10 : 0.0911    precision@10 : 0.0593    ndcg@10 : 0.0862    occupationndcg@10 : 0.1179    genderndcg@10 : 0.0021    occupationrecall@10 : 0.1404    genderrecall@10 : 0.0055    providercoverage@10 : 0.1263    provideritemcoverage@10 : 0.0724    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3555    upstreamcoverage@10 : 0.1302    upstreamitemcoverage@10 : 0.0677    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.9489    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1047    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.0348    systemginiindex@10 : 0.858    itemcoverage@10 : 0.0808    giniindex@10 : 0.9766    shannonentropy@10 : 3.9744    tailpercentage@10 : 0.0011
+Wed 22 Apr 2026 12:25:04 INFO  epoch 21 training [time: 3.62s, train loss: 8.7202]
+Wed 22 Apr 2026 12:25:07 INFO  epoch 21 evaluating [time: 2.87s, valid_score: 0.091700]
+Wed 22 Apr 2026 12:25:07 INFO  valid result: 
+recall@10 : 0.0917    precision@10 : 0.0597    ndcg@10 : 0.0873    occupationndcg@10 : 0.1179    genderndcg@10 : 0.001    occupationrecall@10 : 0.1404    genderrecall@10 : 0.0048    providercoverage@10 : 0.1263    provideritemcoverage@10 : 0.0723    providerdtr@10 : 0.0    providermeanexposure@10 : 4.4069    upstreamcoverage@10 : 0.1295    upstreamitemcoverage@10 : 0.0669    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 3.9775    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1058    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.1707    systemginiindex@10 : 0.8571    itemcoverage@10 : 0.0808    giniindex@10 : 0.9759    shannonentropy@10 : 4.0036    tailpercentage@10 : 0.0011
+Wed 22 Apr 2026 12:25:10 INFO  epoch 22 training [time: 3.30s, train loss: 8.6457]
+Wed 22 Apr 2026 12:25:13 INFO  epoch 22 evaluating [time: 2.74s, valid_score: 0.091700]
+Wed 22 Apr 2026 12:25:13 INFO  valid result: 
+recall@10 : 0.0917    precision@10 : 0.0596    ndcg@10 : 0.0869    occupationndcg@10 : 0.1203    genderndcg@10 : 0.0006    occupationrecall@10 : 0.1548    genderrecall@10 : 0.0069    providercoverage@10 : 0.1269    provideritemcoverage@10 : 0.0733    providerdtr@10 : 0.0    providermeanexposure@10 : 4.398    upstreamcoverage@10 : 0.1318    upstreamitemcoverage@10 : 0.0685    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.0131    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.105    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.2284    systemginiindex@10 : 0.857    itemcoverage@10 : 0.082    giniindex@10 : 0.975    shannonentropy@10 : 4.0409    tailpercentage@10 : 0.0012
+Wed 22 Apr 2026 12:25:16 INFO  epoch 23 training [time: 3.53s, train loss: 8.6555]
+Wed 22 Apr 2026 12:25:19 INFO  epoch 23 evaluating [time: 2.92s, valid_score: 0.092500]
+Wed 22 Apr 2026 12:25:19 INFO  valid result: 
+recall@10 : 0.0925    precision@10 : 0.0607    ndcg@10 : 0.0874    occupationndcg@10 : 0.1218    genderndcg@10 : 0.0009    occupationrecall@10 : 0.1566    genderrecall@10 : 0.0078    providercoverage@10 : 0.13    provideritemcoverage@10 : 0.0757    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3665    upstreamcoverage@10 : 0.1356    upstreamitemcoverage@10 : 0.0714    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.0312    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1079    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.2519    systemginiindex@10 : 0.8569    itemcoverage@10 : 0.085    giniindex@10 : 0.9743    shannonentropy@10 : 4.0654    tailpercentage@10 : 0.0011
+Wed 22 Apr 2026 12:25:23 INFO  epoch 24 training [time: 3.44s, train loss: 8.4246]
+Wed 22 Apr 2026 12:25:26 INFO  epoch 24 evaluating [time: 2.76s, valid_score: 0.092600]
+Wed 22 Apr 2026 12:25:26 INFO  valid result: 
+recall@10 : 0.0926    precision@10 : 0.0607    ndcg@10 : 0.0878    occupationndcg@10 : 0.129    genderndcg@10 : 0.0008    occupationrecall@10 : 0.1566    genderrecall@10 : 0.0059    providercoverage@10 : 0.1325    provideritemcoverage@10 : 0.0781    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3975    upstreamcoverage@10 : 0.1366    upstreamitemcoverage@10 : 0.0725    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.0537    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1085    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.4337    systemginiindex@10 : 0.856    itemcoverage@10 : 0.0862    giniindex@10 : 0.9736    shannonentropy@10 : 4.0931    tailpercentage@10 : 0.0011
+Wed 22 Apr 2026 12:25:26 INFO  Saving current: saved\LightGCN-Apr-22-2026_12-22-53.pth
+Wed 22 Apr 2026 12:25:29 INFO  epoch 25 training [time: 3.39s, train loss: 8.4498]
+Wed 22 Apr 2026 12:25:32 INFO  epoch 25 evaluating [time: 2.76s, valid_score: 0.092300]
+Wed 22 Apr 2026 12:25:32 INFO  valid result: 
+recall@10 : 0.0923    precision@10 : 0.0603    ndcg@10 : 0.0873    occupationndcg@10 : 0.1298    genderndcg@10 : 0.0012    occupationrecall@10 : 0.1476    genderrecall@10 : 0.0053    providercoverage@10 : 0.1368    provideritemcoverage@10 : 0.0814    providerdtr@10 : 0.0    providermeanexposure@10 : 4.4001    upstreamcoverage@10 : 0.1423    upstreamitemcoverage@10 : 0.0768    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.0588    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1084    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.4173    systemginiindex@10 : 0.8558    itemcoverage@10 : 0.0897    giniindex@10 : 0.9731    shannonentropy@10 : 4.1116    tailpercentage@10 : 0.0012
+Wed 22 Apr 2026 12:25:36 INFO  epoch 26 training [time: 3.84s, train loss: 8.3219]
+Wed 22 Apr 2026 12:25:39 INFO  epoch 26 evaluating [time: 3.17s, valid_score: 0.090300]
+Wed 22 Apr 2026 12:25:39 INFO  valid result: 
+recall@10 : 0.0903    precision@10 : 0.0594    ndcg@10 : 0.086    occupationndcg@10 : 0.1364    genderndcg@10 : 0.0007    occupationrecall@10 : 0.1476    genderrecall@10 : 0.008    providercoverage@10 : 0.1392    provideritemcoverage@10 : 0.0829    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3685    upstreamcoverage@10 : 0.143    upstreamitemcoverage@10 : 0.0775    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.0705    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1086    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.4346    systemginiindex@10 : 0.8559    itemcoverage@10 : 0.0903    giniindex@10 : 0.9728    shannonentropy@10 : 4.1225    tailpercentage@10 : 0.0012
+Wed 22 Apr 2026 12:25:43 INFO  epoch 27 training [time: 3.88s, train loss: 8.3700]
+Wed 22 Apr 2026 12:25:45 INFO  epoch 27 evaluating [time: 2.57s, valid_score: 0.090400]
+Wed 22 Apr 2026 12:25:45 INFO  valid result: 
+recall@10 : 0.0904    precision@10 : 0.0589    ndcg@10 : 0.0862    occupationndcg@10 : 0.1366    genderndcg@10 : 0.0001    occupationrecall@10 : 0.1476    genderrecall@10 : 0.0072    providercoverage@10 : 0.1417    provideritemcoverage@10 : 0.0853    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3539    upstreamcoverage@10 : 0.1452    upstreamitemcoverage@10 : 0.0791    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.0883    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1097    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.3564    systemginiindex@10 : 0.856    itemcoverage@10 : 0.0921    giniindex@10 : 0.9725    shannonentropy@10 : 4.1333    tailpercentage@10 : 0.0012
+Wed 22 Apr 2026 12:25:48 INFO  epoch 28 training [time: 3.31s, train loss: 8.1571]
+Wed 22 Apr 2026 12:25:51 INFO  epoch 28 evaluating [time: 2.55s, valid_score: 0.089700]
+Wed 22 Apr 2026 12:25:51 INFO  valid result: 
+recall@10 : 0.0897    precision@10 : 0.0591    ndcg@10 : 0.086    occupationndcg@10 : 0.1272    genderndcg@10 : 0.0006    occupationrecall@10 : 0.1476    genderrecall@10 : 0.0095    providercoverage@10 : 0.1417    provideritemcoverage@10 : 0.0854    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3928    upstreamcoverage@10 : 0.1445    upstreamitemcoverage@10 : 0.0785    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.0974    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1093    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.4937    systemginiindex@10 : 0.856    itemcoverage@10 : 0.0915    giniindex@10 : 0.9723    shannonentropy@10 : 4.1419    tailpercentage@10 : 0.0012
+Wed 22 Apr 2026 12:25:54 INFO  epoch 29 training [time: 3.24s, train loss: 8.2437]
+Wed 22 Apr 2026 12:25:57 INFO  epoch 29 evaluating [time: 2.52s, valid_score: 0.090100]
+Wed 22 Apr 2026 12:25:57 INFO  valid result: 
+recall@10 : 0.0901    precision@10 : 0.0591    ndcg@10 : 0.0861    occupationndcg@10 : 0.1272    genderndcg@10 : 0.0004    occupationrecall@10 : 0.1476    genderrecall@10 : 0.009    providercoverage@10 : 0.1423    provideritemcoverage@10 : 0.0855    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3827    upstreamcoverage@10 : 0.1445    upstreamitemcoverage@10 : 0.0788    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.1061    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1095    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.457    systemginiindex@10 : 0.8559    itemcoverage@10 : 0.0915    giniindex@10 : 0.972    shannonentropy@10 : 4.1518    tailpercentage@10 : 0.0012
+Wed 22 Apr 2026 12:26:00 INFO  epoch 30 training [time: 3.31s, train loss: 8.1140]
+Wed 22 Apr 2026 12:26:03 INFO  epoch 30 evaluating [time: 2.56s, valid_score: 0.090400]
+Wed 22 Apr 2026 12:26:03 INFO  valid result: 
+recall@10 : 0.0904    precision@10 : 0.0595    ndcg@10 : 0.0861    occupationndcg@10 : 0.1202    genderndcg@10 : 0.0017    occupationrecall@10 : 0.1476    genderrecall@10 : 0.0087    providercoverage@10 : 0.1423    provideritemcoverage@10 : 0.0858    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3725    upstreamcoverage@10 : 0.1461    upstreamitemcoverage@10 : 0.0799    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.1117    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1098    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.4182    systemginiindex@10 : 0.8556    itemcoverage@10 : 0.0927    giniindex@10 : 0.9717    shannonentropy@10 : 4.1636    tailpercentage@10 : 0.0012
+Wed 22 Apr 2026 12:26:06 INFO  epoch 31 training [time: 3.24s, train loss: 8.1374]
+Wed 22 Apr 2026 12:26:09 INFO  epoch 31 evaluating [time: 2.66s, valid_score: 0.091900]
+Wed 22 Apr 2026 12:26:09 INFO  valid result: 
+recall@10 : 0.0919    precision@10 : 0.0598    ndcg@10 : 0.0864    occupationndcg@10 : 0.1211    genderndcg@10 : 0.0023    occupationrecall@10 : 0.1552    genderrecall@10 : 0.0113    providercoverage@10 : 0.1448    provideritemcoverage@10 : 0.0873    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3472    upstreamcoverage@10 : 0.1471    upstreamitemcoverage@10 : 0.0809    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.1188    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1103    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.3414    systemginiindex@10 : 0.8562    itemcoverage@10 : 0.0939    giniindex@10 : 0.9717    shannonentropy@10 : 4.1643    tailpercentage@10 : 0.0012
+Wed 22 Apr 2026 12:26:12 INFO  epoch 32 training [time: 3.20s, train loss: 8.1034]
+Wed 22 Apr 2026 12:26:14 INFO  epoch 32 evaluating [time: 2.58s, valid_score: 0.091400]
+Wed 22 Apr 2026 12:26:14 INFO  valid result: 
+recall@10 : 0.0914    precision@10 : 0.0596    ndcg@10 : 0.0861    occupationndcg@10 : 0.1235    genderndcg@10 : 0.0027    occupationrecall@10 : 0.1552    genderrecall@10 : 0.0121    providercoverage@10 : 0.1466    provideritemcoverage@10 : 0.0886    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3223    upstreamcoverage@10 : 0.1475    upstreamitemcoverage@10 : 0.0806    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.1281    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1105    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.3472    systemginiindex@10 : 0.8563    itemcoverage@10 : 0.0945    giniindex@10 : 0.9714    shannonentropy@10 : 4.1753    tailpercentage@10 : 0.0013
+Wed 22 Apr 2026 12:26:18 INFO  epoch 33 training [time: 3.26s, train loss: 7.8590]
+Wed 22 Apr 2026 12:26:20 INFO  epoch 33 evaluating [time: 2.56s, valid_score: 0.090100]
+Wed 22 Apr 2026 12:26:20 INFO  valid result: 
+recall@10 : 0.0901    precision@10 : 0.0589    ndcg@10 : 0.0857    occupationndcg@10 : 0.1239    genderndcg@10 : 0.0022    occupationrecall@10 : 0.1552    genderrecall@10 : 0.011    providercoverage@10 : 0.146    provideritemcoverage@10 : 0.0886    providerdtr@10 : 0.0    providermeanexposure@10 : 4.3096    upstreamcoverage@10 : 0.1461    upstreamitemcoverage@10 : 0.0801    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.1461    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1111    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.3194    systemginiindex@10 : 0.8567    itemcoverage@10 : 0.0939    giniindex@10 : 0.9713    shannonentropy@10 : 4.1781    tailpercentage@10 : 0.0012
+Wed 22 Apr 2026 12:26:23 INFO  epoch 34 training [time: 3.25s, train loss: 7.9102]
+Wed 22 Apr 2026 12:26:26 INFO  epoch 34 evaluating [time: 2.48s, valid_score: 0.091600]
+Wed 22 Apr 2026 12:26:26 INFO  valid result: 
+recall@10 : 0.0916    precision@10 : 0.0599    ndcg@10 : 0.087    occupationndcg@10 : 0.1239    genderndcg@10 : 0.0003    occupationrecall@10 : 0.1552    genderrecall@10 : 0.0108    providercoverage@10 : 0.1491    provideritemcoverage@10 : 0.0904    providerdtr@10 : 0.0    providermeanexposure@10 : 4.2493    upstreamcoverage@10 : 0.1478    upstreamitemcoverage@10 : 0.0812    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.147    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1137    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.3432    systemginiindex@10 : 0.8564    itemcoverage@10 : 0.0957    giniindex@10 : 0.9709    shannonentropy@10 : 4.19    tailpercentage@10 : 0.0013
+Wed 22 Apr 2026 12:26:29 INFO  epoch 35 training [time: 3.32s, train loss: 7.8213]
+Wed 22 Apr 2026 12:26:32 INFO  epoch 35 evaluating [time: 2.49s, valid_score: 0.090900]
+Wed 22 Apr 2026 12:26:32 INFO  valid result: 
+recall@10 : 0.0909    precision@10 : 0.06    ndcg@10 : 0.0871    occupationndcg@10 : 0.121    genderndcg@10 : 0.0007    occupationrecall@10 : 0.1552    genderrecall@10 : 0.0081    providercoverage@10 : 0.1522    provideritemcoverage@10 : 0.0929    providerdtr@10 : 0.0    providermeanexposure@10 : 4.2093    upstreamcoverage@10 : 0.1497    upstreamitemcoverage@10 : 0.0823    upstreamdtr@10 : 0.0    upstreammeanexposure@10 : 4.1632    systemcoverage@10 : 0.4773    movieplatformitemcoverage@10 : 0.1144    movieplatformdtr@10 : 0.0    movieplatformmeanexposure@10 : 8.4708    systemginiindex@10 : 0.8564    itemcoverage@10 : 0.098    giniindex@10 : 0.9708    shannonentropy@10 : 4.1959    tailpercentage@10 : 0.0015
+Wed 22 Apr 2026 12:26:32 INFO  Finished training, best eval result in epoch 24
+Wed 22 Apr 2026 12:26:32 INFO  Loading model structure and parameters from saved\LightGCN-Apr-22-2026_12-22-53.pth
+Wed 22 Apr 2026 12:26:35 INFO  The running environment of this training is as follows:
++-------------+----------------+
+| Environment |     Usage      |
++=============+================+
+| CPU         |     7.00 %     |
++-------------+----------------+
+| GPU         |   0.0 / 0.0    |
++-------------+----------------+
+| Memory      | 0.44 G/15.37 G |
++-------------+----------------+
+Wed 22 Apr 2026 12:26:35 INFO  best valid : OrderedDict([('recall@10', 0.0926), ('precision@10', 0.0607), ('ndcg@10', 0.0878), ('occupationndcg@10', 0.129), ('genderndcg@10', 0.0008), ('occupationrecall@10', 0.1566), ('genderrecall@10', 0.0059), ('providercoverage@10', 0.1325), ('provideritemcoverage@10', 0.0781), ('providerdtr@10', 0.0), ('providermeanexposure@10', 4.3975), ('upstreamcoverage@10', 0.1366), ('upstreamitemcoverage@10', 0.0725), ('upstreamdtr@10', 0.0), ('upstreammeanexposure@10', 4.0537), ('systemcoverage@10', 0.4773), ('movieplatformitemcoverage@10', 0.1085), ('movieplatformdtr@10', 0.0), ('movieplatformmeanexposure@10', 8.4337), ('systemginiindex@10', 0.856), ('itemcoverage@10', 0.0862), ('giniindex@10', 0.9736), ('shannonentropy@10', 4.0931), ('tailpercentage@10', 0.0011)])
+Wed 22 Apr 2026 12:26:35 INFO  test result: OrderedDict([('recall@10', 0.0874), ('precision@10', 0.1207), ('ndcg@10', 0.1414), ('occupationndcg@10', 0.1703), ('genderndcg@10', 0.0147), ('occupationrecall@10', 0.1302), ('genderrecall@10', 0.0135), ('providercoverage@10', 0.1466), ('provideritemcoverage@10', 0.0882), ('providerdtr@10', 0.0), ('providermeanexposure@10', 4.4542), ('upstreamcoverage@10', 0.1447), ('upstreamitemcoverage@10', 0.0773), ('upstreamdtr@10', 0.0), ('upstreammeanexposure@10', 4.0709), ('systemcoverage@10', 0.4848), ('movieplatformitemcoverage@10', 0.1063), ('movieplatformdtr@10', 0.0), ('movieplatformmeanexposure@10', 8.3456), ('systemginiindex@10', 0.8557), ('itemcoverage@10', 0.0915), ('giniindex@10', 0.972), ('shannonentropy@10', 4.1562), ('tailpercentage@10', 0.0018)])

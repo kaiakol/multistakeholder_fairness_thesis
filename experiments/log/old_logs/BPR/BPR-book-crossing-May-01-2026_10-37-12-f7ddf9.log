@@ -1,0 +1,387 @@
+Fri 01 May 2026 10:37:12 INFO  ['c:/Users/kaiak/Master/dataset/experiments/run_recbole.py']
+Fri 01 May 2026 10:37:12 INFO  
+General Hyper Parameters:
+gpu_id = 0
+use_gpu = True
+seed = 2020
+state = INFO
+reproducibility = True
+data_path = ../dataset/output/recbole\book-crossing
+checkpoint_dir = saved
+show_progress = True
+save_dataset = False
+dataset_save_path = None
+save_dataloaders = False
+dataloaders_save_path = None
+log_wandb = False
+
+Training Hyper Parameters:
+epochs = 300
+train_batch_size = 2048
+learner = adam
+learning_rate = 0.001
+train_neg_sample_args = {'distribution': 'uniform', 'sample_num': 1, 'alpha': 1.0, 'dynamic': False, 'candidate_num': 0}
+eval_step = 1
+stopping_step = 10
+clip_grad_norm = None
+weight_decay = 0.0
+loss_decimal_place = 4
+
+Evaluation Hyper Parameters:
+eval_args = {'split': {'RS': [0.7, 0.1, 0.2]}, 'order': 'RO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}
+repeatable = False
+metrics = ['Recall', 'Precision', 'NDCG', 'GiniIndex', 'ShannonEntropy', 'TailPercentage', 'ItemCoverage']
+topk = [10]
+valid_metric = Recall@10
+valid_metric_bigger = True
+eval_batch_size = 4096
+metric_decimal_place = 4
+
+Dataset Hyper Parameters:
+field_separator = 	
+seq_separator =  
+USER_ID_FIELD = user_id
+ITEM_ID_FIELD = item_id
+RATING_FIELD = rating
+TIME_FIELD = timestamp
+seq_len = None
+LABEL_FIELD = label
+threshold = None
+NEG_PREFIX = neg_
+load_col = {'inter': ['user_id', 'item_id', 'rating'], 'item': ['item_id', 'title', 'author', 'year', 'publisher', 'category'], 'user': ['user_id', 'age', 'age_group', 'location']}
+unload_col = None
+unused_col = None
+additional_feat_suffix = None
+rm_dup_inter = None
+val_interval = None
+filter_inter_by_user_or_item = True
+user_inter_num_interval = [0,inf)
+item_inter_num_interval = [0,inf)
+alias_of_user_id = None
+alias_of_item_id = None
+alias_of_entity_id = None
+alias_of_relation_id = None
+preload_weight = None
+normalize_field = None
+normalize_all = None
+ITEM_LIST_LENGTH_FIELD = item_length
+LIST_SUFFIX = _list
+MAX_ITEM_LIST_LENGTH = 50
+POSITION_FIELD = position_id
+HEAD_ENTITY_ID_FIELD = head_id
+TAIL_ENTITY_ID_FIELD = tail_id
+RELATION_ID_FIELD = relation_id
+ENTITY_ID_FIELD = entity_id
+benchmark_filename = None
+
+Other Hyper Parameters: 
+worker = 0
+wandb_project = recbole
+shuffle = True
+require_pow = False
+enable_amp = False
+enable_scaler = False
+transform = None
+embedding_size = 64
+numerical_features = []
+discretization = None
+kg_reverse_r = False
+entity_kg_num_interval = [0,inf)
+relation_kg_num_interval = [0,inf)
+MODEL_TYPE = ModelType.GENERAL
+tail_ratio = 0.8
+MODEL_INPUT_TYPE = InputType.PAIRWISE
+eval_type = EvaluatorType.RANKING
+single_spec = True
+local_rank = 0
+device = cpu
+valid_neg_sample_args = {'distribution': 'uniform', 'sample_num': 'none'}
+test_neg_sample_args = {'distribution': 'uniform', 'sample_num': 'none'}
+
+
+Fri 01 May 2026 10:37:12 INFO  book-crossing
+The number of users: 4421
+Average actions of users: 16.137454710144926
+The number of items: 6103
+Average actions of items: 11.678629957391019
+The number of inters: 71263
+The sparsity of the dataset: 99.73588065213755%
+Remain Fields: ['user_id', 'item_id', 'rating', 'age', 'age_group', 'location', 'title', 'author', 'year', 'publisher', 'category']
+Fri 01 May 2026 10:37:13 INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'uniform', 'sample_num': 1, 'alpha': 1.0, 'dynamic': False, 'candidate_num': 0}]
+Fri 01 May 2026 10:37:13 INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'RS': [0.7, 0.1, 0.2]}, 'order': 'RO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+Fri 01 May 2026 10:37:13 INFO  BPR(
+  (user_embedding): Embedding(4421, 64)
+  (item_embedding): Embedding(6103, 64)
+  (loss): BPRLoss()
+)
+Trainable parameters: 673536
+Fri 01 May 2026 10:37:13 INFO  FLOPs: 128.0
+Fri 01 May 2026 10:37:16 INFO  epoch 0 training [time: 0.47s, train loss: 17.3290]
+Fri 01 May 2026 10:37:22 INFO  epoch 0 evaluating [time: 6.02s, valid_score: 0.001800]
+Fri 01 May 2026 10:37:22 INFO  valid result: 
+recall@10 : 0.0018    precision@10 : 0.0003    ndcg@10 : 0.0009    giniindex@10 : 0.4835    shannonentropy@10 : 8.3149    tailpercentage@10 : 0.7992    itemcoverage@10 : 0.9189
+Fri 01 May 2026 10:37:22 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:37:22 INFO  epoch 1 training [time: 0.42s, train loss: 17.2918]
+Fri 01 May 2026 10:37:28 INFO  epoch 1 evaluating [time: 6.12s, valid_score: 0.002600]
+Fri 01 May 2026 10:37:28 INFO  valid result: 
+recall@10 : 0.0026    precision@10 : 0.0004    ndcg@10 : 0.0012    giniindex@10 : 0.491    shannonentropy@10 : 8.3019    tailpercentage@10 : 0.7512    itemcoverage@10 : 0.915
+Fri 01 May 2026 10:37:28 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:37:29 INFO  epoch 2 training [time: 0.41s, train loss: 17.2520]
+Fri 01 May 2026 10:37:38 INFO  epoch 2 evaluating [time: 8.68s, valid_score: 0.003600]
+Fri 01 May 2026 10:37:38 INFO  valid result: 
+recall@10 : 0.0036    precision@10 : 0.0005    ndcg@10 : 0.0019    giniindex@10 : 0.5326    shannonentropy@10 : 8.2176    tailpercentage@10 : 0.6467    itemcoverage@10 : 0.8997
+Fri 01 May 2026 10:37:38 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:37:38 INFO  epoch 3 training [time: 0.45s, train loss: 17.1951]
+Fri 01 May 2026 10:37:47 INFO  epoch 3 evaluating [time: 8.91s, valid_score: 0.005000]
+Fri 01 May 2026 10:37:47 INFO  valid result: 
+recall@10 : 0.005    precision@10 : 0.0009    ndcg@10 : 0.0028    giniindex@10 : 0.6156    shannonentropy@10 : 8.0063    tailpercentage@10 : 0.5067    itemcoverage@10 : 0.8489
+Fri 01 May 2026 10:37:47 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:37:48 INFO  epoch 4 training [time: 0.90s, train loss: 17.1129]
+Fri 01 May 2026 10:37:56 INFO  epoch 4 evaluating [time: 7.89s, valid_score: 0.009100]
+Fri 01 May 2026 10:37:56 INFO  valid result: 
+recall@10 : 0.0091    precision@10 : 0.0015    ndcg@10 : 0.0054    giniindex@10 : 0.7094    shannonentropy@10 : 7.6933    tailpercentage@10 : 0.3673    itemcoverage@10 : 0.7721
+Fri 01 May 2026 10:37:56 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:37:56 INFO  epoch 5 training [time: 0.43s, train loss: 16.9896]
+Fri 01 May 2026 10:38:04 INFO  epoch 5 evaluating [time: 7.76s, valid_score: 0.014900]
+Fri 01 May 2026 10:38:04 INFO  valid result: 
+recall@10 : 0.0149    precision@10 : 0.0024    ndcg@10 : 0.0092    giniindex@10 : 0.789    shannonentropy@10 : 7.3311    tailpercentage@10 : 0.2495    itemcoverage@10 : 0.6682
+Fri 01 May 2026 10:38:04 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:38:04 INFO  epoch 6 training [time: 0.47s, train loss: 16.8162]
+Fri 01 May 2026 10:38:12 INFO  epoch 6 evaluating [time: 7.76s, valid_score: 0.018100]
+Fri 01 May 2026 10:38:12 INFO  valid result: 
+recall@10 : 0.0181    precision@10 : 0.0031    ndcg@10 : 0.0122    giniindex@10 : 0.8451    shannonentropy@10 : 6.985    tailpercentage@10 : 0.1723    itemcoverage@10 : 0.5809
+Fri 01 May 2026 10:38:12 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:38:13 INFO  epoch 7 training [time: 0.46s, train loss: 16.5783]
+Fri 01 May 2026 10:38:21 INFO  epoch 7 evaluating [time: 8.01s, valid_score: 0.024600]
+Fri 01 May 2026 10:38:21 INFO  valid result: 
+recall@10 : 0.0246    precision@10 : 0.0039    ndcg@10 : 0.0157    giniindex@10 : 0.8805    shannonentropy@10 : 6.6948    tailpercentage@10 : 0.1241    itemcoverage@10 : 0.5055
+Fri 01 May 2026 10:38:21 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:38:21 INFO  epoch 8 training [time: 0.63s, train loss: 16.2663]
+Fri 01 May 2026 10:38:29 INFO  epoch 8 evaluating [time: 7.67s, valid_score: 0.028300]
+Fri 01 May 2026 10:38:29 INFO  valid result: 
+recall@10 : 0.0283    precision@10 : 0.0044    ndcg@10 : 0.0189    giniindex@10 : 0.9033    shannonentropy@10 : 6.4573    tailpercentage@10 : 0.0999    itemcoverage@10 : 0.448
+Fri 01 May 2026 10:38:29 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:38:30 INFO  epoch 9 training [time: 0.71s, train loss: 15.8676]
+Fri 01 May 2026 10:38:40 INFO  epoch 9 evaluating [time: 10.42s, valid_score: 0.030700]
+Fri 01 May 2026 10:38:40 INFO  valid result: 
+recall@10 : 0.0307    precision@10 : 0.0048    ndcg@10 : 0.0203    giniindex@10 : 0.9193    shannonentropy@10 : 6.2506    tailpercentage@10 : 0.0838    itemcoverage@10 : 0.41
+Fri 01 May 2026 10:38:40 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:38:41 INFO  epoch 10 training [time: 0.59s, train loss: 15.3951]
+Fri 01 May 2026 10:38:49 INFO  epoch 10 evaluating [time: 8.67s, valid_score: 0.032000]
+Fri 01 May 2026 10:38:49 INFO  valid result: 
+recall@10 : 0.032    precision@10 : 0.0051    ndcg@10 : 0.0213    giniindex@10 : 0.9293    shannonentropy@10 : 6.0996    tailpercentage@10 : 0.0755    itemcoverage@10 : 0.3833
+Fri 01 May 2026 10:38:49 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:38:50 INFO  epoch 11 training [time: 0.42s, train loss: 14.8431]
+Fri 01 May 2026 10:38:58 INFO  epoch 11 evaluating [time: 8.42s, valid_score: 0.034800]
+Fri 01 May 2026 10:38:58 INFO  valid result: 
+recall@10 : 0.0348    precision@10 : 0.0055    ndcg@10 : 0.0231    giniindex@10 : 0.936    shannonentropy@10 : 5.9803    tailpercentage@10 : 0.0703    itemcoverage@10 : 0.3636
+Fri 01 May 2026 10:38:58 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:38:59 INFO  epoch 12 training [time: 0.87s, train loss: 14.2318]
+Fri 01 May 2026 10:39:07 INFO  epoch 12 evaluating [time: 8.36s, valid_score: 0.035900]
+Fri 01 May 2026 10:39:07 INFO  valid result: 
+recall@10 : 0.0359    precision@10 : 0.0056    ndcg@10 : 0.0236    giniindex@10 : 0.9409    shannonentropy@10 : 5.8872    tailpercentage@10 : 0.0668    itemcoverage@10 : 0.3474
+Fri 01 May 2026 10:39:07 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:39:08 INFO  epoch 13 training [time: 0.44s, train loss: 13.5818]
+Fri 01 May 2026 10:39:18 INFO  epoch 13 evaluating [time: 9.62s, valid_score: 0.038700]
+Fri 01 May 2026 10:39:18 INFO  valid result: 
+recall@10 : 0.0387    precision@10 : 0.006    ndcg@10 : 0.0249    giniindex@10 : 0.9441    shannonentropy@10 : 5.8094    tailpercentage@10 : 0.0657    itemcoverage@10 : 0.3382
+Fri 01 May 2026 10:39:18 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:39:18 INFO  epoch 14 training [time: 0.54s, train loss: 12.9082]
+Fri 01 May 2026 10:39:26 INFO  epoch 14 evaluating [time: 8.28s, valid_score: 0.040500]
+Fri 01 May 2026 10:39:26 INFO  valid result: 
+recall@10 : 0.0405    precision@10 : 0.0061    ndcg@10 : 0.0257    giniindex@10 : 0.9464    shannonentropy@10 : 5.7602    tailpercentage@10 : 0.0645    itemcoverage@10 : 0.3331
+Fri 01 May 2026 10:39:26 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:39:27 INFO  epoch 15 training [time: 0.56s, train loss: 12.2285]
+Fri 01 May 2026 10:39:34 INFO  epoch 15 evaluating [time: 7.16s, valid_score: 0.040900]
+Fri 01 May 2026 10:39:34 INFO  valid result: 
+recall@10 : 0.0409    precision@10 : 0.0061    ndcg@10 : 0.0259    giniindex@10 : 0.9473    shannonentropy@10 : 5.7313    tailpercentage@10 : 0.0644    itemcoverage@10 : 0.3344
+Fri 01 May 2026 10:39:34 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:39:35 INFO  epoch 16 training [time: 0.43s, train loss: 11.5797]
+Fri 01 May 2026 10:39:42 INFO  epoch 16 evaluating [time: 7.39s, valid_score: 0.041900]
+Fri 01 May 2026 10:39:42 INFO  valid result: 
+recall@10 : 0.0419    precision@10 : 0.0063    ndcg@10 : 0.0266    giniindex@10 : 0.9486    shannonentropy@10 : 5.7046    tailpercentage@10 : 0.0643    itemcoverage@10 : 0.33
+Fri 01 May 2026 10:39:42 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:39:42 INFO  epoch 17 training [time: 0.41s, train loss: 10.9190]
+Fri 01 May 2026 10:39:50 INFO  epoch 17 evaluating [time: 7.45s, valid_score: 0.041800]
+Fri 01 May 2026 10:39:50 INFO  valid result: 
+recall@10 : 0.0418    precision@10 : 0.0064    ndcg@10 : 0.0269    giniindex@10 : 0.9491    shannonentropy@10 : 5.6928    tailpercentage@10 : 0.0646    itemcoverage@10 : 0.3271
+Fri 01 May 2026 10:39:51 INFO  epoch 18 training [time: 0.83s, train loss: 10.3185]
+Fri 01 May 2026 10:39:59 INFO  epoch 18 evaluating [time: 8.12s, valid_score: 0.042600]
+Fri 01 May 2026 10:39:59 INFO  valid result: 
+recall@10 : 0.0426    precision@10 : 0.0064    ndcg@10 : 0.0268    giniindex@10 : 0.9489    shannonentropy@10 : 5.6942    tailpercentage@10 : 0.0653    itemcoverage@10 : 0.3264
+Fri 01 May 2026 10:39:59 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:39:59 INFO  epoch 19 training [time: 0.42s, train loss: 9.7499]
+Fri 01 May 2026 10:40:08 INFO  epoch 19 evaluating [time: 8.57s, valid_score: 0.042800]
+Fri 01 May 2026 10:40:08 INFO  valid result: 
+recall@10 : 0.0428    precision@10 : 0.0065    ndcg@10 : 0.0269    giniindex@10 : 0.9485    shannonentropy@10 : 5.7033    tailpercentage@10 : 0.0656    itemcoverage@10 : 0.3298
+Fri 01 May 2026 10:40:08 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:40:08 INFO  epoch 20 training [time: 0.43s, train loss: 9.1756]
+Fri 01 May 2026 10:40:19 INFO  epoch 20 evaluating [time: 10.43s, valid_score: 0.043500]
+Fri 01 May 2026 10:40:19 INFO  valid result: 
+recall@10 : 0.0435    precision@10 : 0.0066    ndcg@10 : 0.0272    giniindex@10 : 0.9477    shannonentropy@10 : 5.7173    tailpercentage@10 : 0.0669    itemcoverage@10 : 0.3333
+Fri 01 May 2026 10:40:19 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:40:19 INFO  epoch 21 training [time: 0.46s, train loss: 8.6852]
+Fri 01 May 2026 10:40:27 INFO  epoch 21 evaluating [time: 8.27s, valid_score: 0.043600]
+Fri 01 May 2026 10:40:27 INFO  valid result: 
+recall@10 : 0.0436    precision@10 : 0.0065    ndcg@10 : 0.0271    giniindex@10 : 0.947    shannonentropy@10 : 5.7316    tailpercentage@10 : 0.0674    itemcoverage@10 : 0.3346
+Fri 01 May 2026 10:40:27 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:40:28 INFO  epoch 22 training [time: 0.45s, train loss: 8.1971]
+Fri 01 May 2026 10:40:35 INFO  epoch 22 evaluating [time: 7.29s, valid_score: 0.043700]
+Fri 01 May 2026 10:40:35 INFO  valid result: 
+recall@10 : 0.0437    precision@10 : 0.0066    ndcg@10 : 0.0276    giniindex@10 : 0.9463    shannonentropy@10 : 5.744    tailpercentage@10 : 0.0681    itemcoverage@10 : 0.338
+Fri 01 May 2026 10:40:35 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:40:36 INFO  epoch 23 training [time: 0.43s, train loss: 7.7489]
+Fri 01 May 2026 10:40:43 INFO  epoch 23 evaluating [time: 7.17s, valid_score: 0.043400]
+Fri 01 May 2026 10:40:43 INFO  valid result: 
+recall@10 : 0.0434    precision@10 : 0.0066    ndcg@10 : 0.0274    giniindex@10 : 0.9454    shannonentropy@10 : 5.7626    tailpercentage@10 : 0.0686    itemcoverage@10 : 0.3436
+Fri 01 May 2026 10:40:43 INFO  epoch 24 training [time: 0.45s, train loss: 7.3274]
+Fri 01 May 2026 10:40:51 INFO  epoch 24 evaluating [time: 7.32s, valid_score: 0.045000]
+Fri 01 May 2026 10:40:51 INFO  valid result: 
+recall@10 : 0.045    precision@10 : 0.0067    ndcg@10 : 0.0279    giniindex@10 : 0.9438    shannonentropy@10 : 5.7896    tailpercentage@10 : 0.0702    itemcoverage@10 : 0.3498
+Fri 01 May 2026 10:40:51 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:40:51 INFO  epoch 25 training [time: 0.41s, train loss: 6.9585]
+Fri 01 May 2026 10:40:58 INFO  epoch 25 evaluating [time: 7.22s, valid_score: 0.045600]
+Fri 01 May 2026 10:40:58 INFO  valid result: 
+recall@10 : 0.0456    precision@10 : 0.0069    ndcg@10 : 0.028    giniindex@10 : 0.9423    shannonentropy@10 : 5.8165    tailpercentage@10 : 0.0713    itemcoverage@10 : 0.3557
+Fri 01 May 2026 10:40:58 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:40:59 INFO  epoch 26 training [time: 0.41s, train loss: 6.5697]
+Fri 01 May 2026 10:41:06 INFO  epoch 26 evaluating [time: 7.54s, valid_score: 0.045900]
+Fri 01 May 2026 10:41:06 INFO  valid result: 
+recall@10 : 0.0459    precision@10 : 0.0069    ndcg@10 : 0.0282    giniindex@10 : 0.9413    shannonentropy@10 : 5.8408    tailpercentage@10 : 0.0724    itemcoverage@10 : 0.3564
+Fri 01 May 2026 10:41:06 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:41:07 INFO  epoch 27 training [time: 0.46s, train loss: 6.2400]
+Fri 01 May 2026 10:41:14 INFO  epoch 27 evaluating [time: 7.09s, valid_score: 0.046800]
+Fri 01 May 2026 10:41:14 INFO  valid result: 
+recall@10 : 0.0468    precision@10 : 0.0071    ndcg@10 : 0.0291    giniindex@10 : 0.94    shannonentropy@10 : 5.8644    tailpercentage@10 : 0.074    itemcoverage@10 : 0.3595
+Fri 01 May 2026 10:41:14 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:41:14 INFO  epoch 28 training [time: 0.42s, train loss: 5.9479]
+Fri 01 May 2026 10:41:21 INFO  epoch 28 evaluating [time: 7.15s, valid_score: 0.047500]
+Fri 01 May 2026 10:41:21 INFO  valid result: 
+recall@10 : 0.0475    precision@10 : 0.0071    ndcg@10 : 0.0294    giniindex@10 : 0.9383    shannonentropy@10 : 5.8916    tailpercentage@10 : 0.0756    itemcoverage@10 : 0.3674
+Fri 01 May 2026 10:41:21 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:41:22 INFO  epoch 29 training [time: 0.41s, train loss: 5.6179]
+Fri 01 May 2026 10:41:29 INFO  epoch 29 evaluating [time: 6.96s, valid_score: 0.046800]
+Fri 01 May 2026 10:41:29 INFO  valid result: 
+recall@10 : 0.0468    precision@10 : 0.0071    ndcg@10 : 0.0293    giniindex@10 : 0.9366    shannonentropy@10 : 5.9214    tailpercentage@10 : 0.0767    itemcoverage@10 : 0.3724
+Fri 01 May 2026 10:41:29 INFO  epoch 30 training [time: 0.45s, train loss: 5.3521]
+Fri 01 May 2026 10:41:36 INFO  epoch 30 evaluating [time: 7.27s, valid_score: 0.046800]
+Fri 01 May 2026 10:41:36 INFO  valid result: 
+recall@10 : 0.0468    precision@10 : 0.0071    ndcg@10 : 0.0292    giniindex@10 : 0.9352    shannonentropy@10 : 5.947    tailpercentage@10 : 0.0775    itemcoverage@10 : 0.3765
+Fri 01 May 2026 10:41:37 INFO  epoch 31 training [time: 0.45s, train loss: 5.0980]
+Fri 01 May 2026 10:41:44 INFO  epoch 31 evaluating [time: 7.20s, valid_score: 0.047200]
+Fri 01 May 2026 10:41:44 INFO  valid result: 
+recall@10 : 0.0472    precision@10 : 0.0072    ndcg@10 : 0.0295    giniindex@10 : 0.9334    shannonentropy@10 : 5.9779    tailpercentage@10 : 0.079    itemcoverage@10 : 0.3828
+Fri 01 May 2026 10:41:45 INFO  epoch 32 training [time: 0.97s, train loss: 4.8476]
+Fri 01 May 2026 10:41:54 INFO  epoch 32 evaluating [time: 9.26s, valid_score: 0.047000]
+Fri 01 May 2026 10:41:54 INFO  valid result: 
+recall@10 : 0.047    precision@10 : 0.0072    ndcg@10 : 0.0296    giniindex@10 : 0.9318    shannonentropy@10 : 6.0035    tailpercentage@10 : 0.0803    itemcoverage@10 : 0.3888
+Fri 01 May 2026 10:41:55 INFO  epoch 33 training [time: 0.44s, train loss: 4.6132]
+Fri 01 May 2026 10:42:02 INFO  epoch 33 evaluating [time: 7.04s, valid_score: 0.046900]
+Fri 01 May 2026 10:42:02 INFO  valid result: 
+recall@10 : 0.0469    precision@10 : 0.0071    ndcg@10 : 0.0295    giniindex@10 : 0.9304    shannonentropy@10 : 6.0265    tailpercentage@10 : 0.0813    itemcoverage@10 : 0.3906
+Fri 01 May 2026 10:42:02 INFO  epoch 34 training [time: 0.42s, train loss: 4.4209]
+Fri 01 May 2026 10:42:09 INFO  epoch 34 evaluating [time: 7.06s, valid_score: 0.047700]
+Fri 01 May 2026 10:42:09 INFO  valid result: 
+recall@10 : 0.0477    precision@10 : 0.0072    ndcg@10 : 0.0297    giniindex@10 : 0.9287    shannonentropy@10 : 6.054    tailpercentage@10 : 0.0824    itemcoverage@10 : 0.3967
+Fri 01 May 2026 10:42:09 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:42:10 INFO  epoch 35 training [time: 0.42s, train loss: 4.1908]
+Fri 01 May 2026 10:42:17 INFO  epoch 35 evaluating [time: 7.03s, valid_score: 0.048100]
+Fri 01 May 2026 10:42:17 INFO  valid result: 
+recall@10 : 0.0481    precision@10 : 0.0072    ndcg@10 : 0.0298    giniindex@10 : 0.9269    shannonentropy@10 : 6.0815    tailpercentage@10 : 0.0837    itemcoverage@10 : 0.4026
+Fri 01 May 2026 10:42:17 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:42:17 INFO  epoch 36 training [time: 0.44s, train loss: 4.0066]
+Fri 01 May 2026 10:42:25 INFO  epoch 36 evaluating [time: 7.63s, valid_score: 0.048700]
+Fri 01 May 2026 10:42:25 INFO  valid result: 
+recall@10 : 0.0487    precision@10 : 0.0073    ndcg@10 : 0.0301    giniindex@10 : 0.9251    shannonentropy@10 : 6.1061    tailpercentage@10 : 0.0856    itemcoverage@10 : 0.4085
+Fri 01 May 2026 10:42:25 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:42:25 INFO  epoch 37 training [time: 0.49s, train loss: 3.8314]
+Fri 01 May 2026 10:42:36 INFO  epoch 37 evaluating [time: 10.18s, valid_score: 0.048200]
+Fri 01 May 2026 10:42:36 INFO  valid result: 
+recall@10 : 0.0482    precision@10 : 0.0073    ndcg@10 : 0.0299    giniindex@10 : 0.9235    shannonentropy@10 : 6.1296    tailpercentage@10 : 0.0872    itemcoverage@10 : 0.4121
+Fri 01 May 2026 10:42:36 INFO  epoch 38 training [time: 0.56s, train loss: 3.6404]
+Fri 01 May 2026 10:42:47 INFO  epoch 38 evaluating [time: 11.19s, valid_score: 0.049000]
+Fri 01 May 2026 10:42:47 INFO  valid result: 
+recall@10 : 0.049    precision@10 : 0.0074    ndcg@10 : 0.0305    giniindex@10 : 0.9221    shannonentropy@10 : 6.1498    tailpercentage@10 : 0.0885    itemcoverage@10 : 0.4141
+Fri 01 May 2026 10:42:47 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:42:49 INFO  epoch 39 training [time: 1.26s, train loss: 3.4914]
+Fri 01 May 2026 10:42:59 INFO  epoch 39 evaluating [time: 10.61s, valid_score: 0.049200]
+Fri 01 May 2026 10:42:59 INFO  valid result: 
+recall@10 : 0.0492    precision@10 : 0.0074    ndcg@10 : 0.0306    giniindex@10 : 0.9207    shannonentropy@10 : 6.1713    tailpercentage@10 : 0.0894    itemcoverage@10 : 0.4203
+Fri 01 May 2026 10:42:59 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:43:00 INFO  epoch 40 training [time: 0.46s, train loss: 3.3319]
+Fri 01 May 2026 10:43:09 INFO  epoch 40 evaluating [time: 8.94s, valid_score: 0.048700]
+Fri 01 May 2026 10:43:09 INFO  valid result: 
+recall@10 : 0.0487    precision@10 : 0.0074    ndcg@10 : 0.0305    giniindex@10 : 0.9193    shannonentropy@10 : 6.1925    tailpercentage@10 : 0.091    itemcoverage@10 : 0.4218
+Fri 01 May 2026 10:43:09 INFO  epoch 41 training [time: 0.41s, train loss: 3.1807]
+Fri 01 May 2026 10:43:17 INFO  epoch 41 evaluating [time: 7.66s, valid_score: 0.049300]
+Fri 01 May 2026 10:43:17 INFO  valid result: 
+recall@10 : 0.0493    precision@10 : 0.0074    ndcg@10 : 0.0307    giniindex@10 : 0.9177    shannonentropy@10 : 6.2126    tailpercentage@10 : 0.0923    itemcoverage@10 : 0.4277
+Fri 01 May 2026 10:43:17 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:43:17 INFO  epoch 42 training [time: 0.47s, train loss: 3.0851]
+Fri 01 May 2026 10:43:25 INFO  epoch 42 evaluating [time: 7.43s, valid_score: 0.049900]
+Fri 01 May 2026 10:43:25 INFO  valid result: 
+recall@10 : 0.0499    precision@10 : 0.0076    ndcg@10 : 0.031    giniindex@10 : 0.9162    shannonentropy@10 : 6.2334    tailpercentage@10 : 0.094    itemcoverage@10 : 0.4336
+Fri 01 May 2026 10:43:25 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:43:25 INFO  epoch 43 training [time: 0.43s, train loss: 2.9384]
+Fri 01 May 2026 10:43:33 INFO  epoch 43 evaluating [time: 7.55s, valid_score: 0.050000]
+Fri 01 May 2026 10:43:33 INFO  valid result: 
+recall@10 : 0.05    precision@10 : 0.0076    ndcg@10 : 0.0312    giniindex@10 : 0.9145    shannonentropy@10 : 6.255    tailpercentage@10 : 0.0956    itemcoverage@10 : 0.4377
+Fri 01 May 2026 10:43:33 INFO  Saving current: saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:43:33 INFO  epoch 44 training [time: 0.81s, train loss: 2.8283]
+Fri 01 May 2026 10:43:42 INFO  epoch 44 evaluating [time: 8.55s, valid_score: 0.049400]
+Fri 01 May 2026 10:43:42 INFO  valid result: 
+recall@10 : 0.0494    precision@10 : 0.0075    ndcg@10 : 0.031    giniindex@10 : 0.913    shannonentropy@10 : 6.275    tailpercentage@10 : 0.0966    itemcoverage@10 : 0.4429
+Fri 01 May 2026 10:43:42 INFO  epoch 45 training [time: 0.49s, train loss: 2.7194]
+Fri 01 May 2026 10:43:50 INFO  epoch 45 evaluating [time: 7.48s, valid_score: 0.049000]
+Fri 01 May 2026 10:43:50 INFO  valid result: 
+recall@10 : 0.049    precision@10 : 0.0074    ndcg@10 : 0.0307    giniindex@10 : 0.9116    shannonentropy@10 : 6.2953    tailpercentage@10 : 0.0983    itemcoverage@10 : 0.4467
+Fri 01 May 2026 10:43:50 INFO  epoch 46 training [time: 0.44s, train loss: 2.6138]
+Fri 01 May 2026 10:43:59 INFO  epoch 46 evaluating [time: 8.17s, valid_score: 0.049100]
+Fri 01 May 2026 10:43:59 INFO  valid result: 
+recall@10 : 0.0491    precision@10 : 0.0075    ndcg@10 : 0.0307    giniindex@10 : 0.9101    shannonentropy@10 : 6.3131    tailpercentage@10 : 0.0993    itemcoverage@10 : 0.4519
+Fri 01 May 2026 10:43:59 INFO  epoch 47 training [time: 0.42s, train loss: 2.5212]
+Fri 01 May 2026 10:44:06 INFO  epoch 47 evaluating [time: 7.31s, valid_score: 0.048500]
+Fri 01 May 2026 10:44:06 INFO  valid result: 
+recall@10 : 0.0485    precision@10 : 0.0074    ndcg@10 : 0.0306    giniindex@10 : 0.9085    shannonentropy@10 : 6.331    tailpercentage@10 : 0.1007    itemcoverage@10 : 0.457
+Fri 01 May 2026 10:44:07 INFO  epoch 48 training [time: 0.44s, train loss: 2.4053]
+Fri 01 May 2026 10:44:14 INFO  epoch 48 evaluating [time: 7.44s, valid_score: 0.048700]
+Fri 01 May 2026 10:44:14 INFO  valid result: 
+recall@10 : 0.0487    precision@10 : 0.0074    ndcg@10 : 0.0307    giniindex@10 : 0.9068    shannonentropy@10 : 6.3496    tailpercentage@10 : 0.1019    itemcoverage@10 : 0.4617
+Fri 01 May 2026 10:44:15 INFO  epoch 49 training [time: 0.42s, train loss: 2.3429]
+Fri 01 May 2026 10:44:24 INFO  epoch 49 evaluating [time: 9.30s, valid_score: 0.048900]
+Fri 01 May 2026 10:44:24 INFO  valid result: 
+recall@10 : 0.0489    precision@10 : 0.0074    ndcg@10 : 0.031    giniindex@10 : 0.9052    shannonentropy@10 : 6.3674    tailpercentage@10 : 0.1031    itemcoverage@10 : 0.4658
+Fri 01 May 2026 10:44:24 INFO  epoch 50 training [time: 0.52s, train loss: 2.2279]
+Fri 01 May 2026 10:44:32 INFO  epoch 50 evaluating [time: 7.26s, valid_score: 0.048800]
+Fri 01 May 2026 10:44:32 INFO  valid result: 
+recall@10 : 0.0488    precision@10 : 0.0074    ndcg@10 : 0.0309    giniindex@10 : 0.904    shannonentropy@10 : 6.383    tailpercentage@10 : 0.104    itemcoverage@10 : 0.4673
+Fri 01 May 2026 10:44:32 INFO  epoch 51 training [time: 0.46s, train loss: 2.1483]
+Fri 01 May 2026 10:44:40 INFO  epoch 51 evaluating [time: 7.81s, valid_score: 0.049000]
+Fri 01 May 2026 10:44:40 INFO  valid result: 
+recall@10 : 0.049    precision@10 : 0.0074    ndcg@10 : 0.031    giniindex@10 : 0.9022    shannonentropy@10 : 6.403    tailpercentage@10 : 0.1056    itemcoverage@10 : 0.473
+Fri 01 May 2026 10:44:40 INFO  epoch 52 training [time: 0.46s, train loss: 2.0772]
+Fri 01 May 2026 10:44:49 INFO  epoch 52 evaluating [time: 8.21s, valid_score: 0.049900]
+Fri 01 May 2026 10:44:49 INFO  valid result: 
+recall@10 : 0.0499    precision@10 : 0.0075    ndcg@10 : 0.0313    giniindex@10 : 0.9009    shannonentropy@10 : 6.4178    tailpercentage@10 : 0.107    itemcoverage@10 : 0.4755
+Fri 01 May 2026 10:44:49 INFO  epoch 53 training [time: 0.50s, train loss: 1.9957]
+Fri 01 May 2026 10:44:57 INFO  epoch 53 evaluating [time: 7.90s, valid_score: 0.049600]
+Fri 01 May 2026 10:44:57 INFO  valid result: 
+recall@10 : 0.0496    precision@10 : 0.0075    ndcg@10 : 0.0311    giniindex@10 : 0.899    shannonentropy@10 : 6.4383    tailpercentage@10 : 0.109    itemcoverage@10 : 0.4804
+Fri 01 May 2026 10:44:57 INFO  epoch 54 training [time: 0.46s, train loss: 1.9310]
+Fri 01 May 2026 10:45:04 INFO  epoch 54 evaluating [time: 7.01s, valid_score: 0.049600]
+Fri 01 May 2026 10:45:04 INFO  valid result: 
+recall@10 : 0.0496    precision@10 : 0.0075    ndcg@10 : 0.0309    giniindex@10 : 0.8973    shannonentropy@10 : 6.4547    tailpercentage@10 : 0.1103    itemcoverage@10 : 0.4866
+Fri 01 May 2026 10:45:04 INFO  Finished training, best eval result in epoch 43
+Fri 01 May 2026 10:45:04 INFO  Loading model structure and parameters from saved\BPR-May-01-2026_10-37-13.pth
+Fri 01 May 2026 10:45:13 INFO  The running environment of this training is as follows:
++-------------+----------------+
+| Environment |     Usage      |
++=============+================+
+| CPU         |    19.40 %     |
++-------------+----------------+
+| GPU         |   0.0 / 0.0    |
++-------------+----------------+
+| Memory      | 0.46 G/15.37 G |
++-------------+----------------+
+Fri 01 May 2026 10:45:13 INFO  best valid : OrderedDict([('recall@10', 0.05), ('precision@10', 0.0076), ('ndcg@10', 0.0312), ('giniindex@10', 0.9145), ('shannonentropy@10', 6.255), ('tailpercentage@10', 0.0956), ('itemcoverage@10', 0.4377)])
+Fri 01 May 2026 10:45:13 INFO  test result: OrderedDict([('recall@10', 0.0585), ('precision@10', 0.0146), ('ndcg@10', 0.0422), ('giniindex@10', 0.9138), ('shannonentropy@10', 6.2627), ('tailpercentage@10', 0.0965), ('itemcoverage@10', 0.4403)])
